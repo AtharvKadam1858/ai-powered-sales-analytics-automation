@@ -1,0 +1,1501 @@
+order_id,order_date,customer_name,customer_city,region,category,product_name,quantity,unit_price,discount_percent,revenue,cost,profit,payment_method,order_status
+10001,2025-04-15,Oviya Bera,Raurkela Industrial Township,Central,Electronics,Laptop,5,4512,5,21432.0,12595.06,8836.94,UPI,Delivered
+10002,2025-01-28,Ayaan Gera,Bharatpur,Central,Electronics,Laptop,2,4082,5,7755.8,5323.94,2431.86,Credit Card,Delivered
+10003,2025-01-07,Ekalinga Gulati,Katni,South,Sports,Dumbbell Set,4,7859,20,25148.8,15720.8,9428.0,Cash on Delivery,Delivered
+10004,2026-01-03,Frado Mann,Aligarh,East,Fashion,Jeans,6,2174,0,13044.0,8512.26,4531.74,Net Banking,Delivered
+10005,2026-01-06,Neelima Kale,Satara,Central,Electronics,Smartwatch,2,6701,0,13402.0,9368.68,4033.32,Credit Card,Delivered
+10006,2026-01-25,Victor Nazareth,Barasat,East,Electronics,Smartphone,5,1807,5,8583.25,6728.84,1854.41,Cash on Delivery,Delivered
+10007,2025-03-15,Oscar Dara,Dhule,Central,Home & Kitchen,Cookware Set,6,6320,5,36024.0,26331.65,9692.35,Credit Card,Delivered
+10008,2025-08-13,Yauvani Date,Alappuzha,East,Fashion,Jeans,8,6716,10,48355.2,39514.48,8840.72,UPI,Delivered
+10009,2025-11-19,Wridesh Bhatt,Katihar,South,Electronics,Headphones,7,4886,0,34202.0,20759.43,13442.57,Cash on Delivery,Delivered
+10010,2025-09-27,Umang Thaman,Nanded,Central,Office Supplies,Printer,5,2787,5,13238.25,9943.87,3294.38,Cash on Delivery,Cancelled
+10011,2025-02-18,Daksh Borra,Unknown,North,Office Supplies,Pen Set,4,2766,20,8851.2,6047.58,2803.62,Credit Card,Delivered
+10012,2026-04-25,Alka Kant,Dehradun,Central,Office Supplies,Office Chair,2,6804,15,11566.8,8222.72,3344.08,Debit Card,Returned
+10013,2026-03-22,Pallavi Ravel,Phagwara,South,Electronics,Laptop,5,13092,10,58914.0,34177.14,24736.86,Cash on Delivery,Delivered
+10014,2025-11-02,Faraj Kapadia,Rourkela,Central,Home & Kitchen,Lamp,3,8817,0,26451.0,20765.09,5685.91,Net Banking,Delivered
+10015,2025-04-25,Yuvraj Sachdev,Ambattur,East,Home & Kitchen,Cookware Set,1,10313,10,9281.7,6329.41,2952.29,Debit Card,Delivered
+10016,2025-05-09,Qabil Kulkarni,Barasat,South,Fashion,Backpack,2,1903,15,3235.1,2492.08,743.02,Cash on Delivery,Returned
+10017,2025-07-25,Ladli Bala,Ujjain,East,Fashion,Shoes,7,3970,20,22232.0,16761.19,5470.81,Cash on Delivery,Returned
+10018,2025-12-13,Laban Hari,Mumbai,North,Home & Kitchen,Chair,8,2482,5,18863.2,11519.16,7344.04,Net Banking,Delivered
+10019,2025-02-02,Urvashi Mani,Bareilly,East,Sports,Football,1,1663,0,1663.0,1017.45,645.55,UPI,Delivered
+10020,2026-04-30,Rachana Khare,Singrauli,South,Home & Kitchen,Chair,4,9334,5,35469.2,26435.38,9033.82,Cash on Delivery,Delivered
+10021,2026-02-25,Nirja Halder,Munger,West,Fashion,T-Shirt,2,11296,15,19203.2,12398.74,6804.46,UPI,Delivered
+10022,2025-04-22,Amara Sarin,Anantapur,South,Electronics,Laptop,7,12431,10,78315.3,60002.05,18313.25,Credit Card,Delivered
+10023,2025-03-19,Daniel Korpal,Gaya,West,Office Supplies,Printer,7,3506,10,22087.8,14907.27,7180.53,Net Banking,Delivered
+10024,2026-05-13,Gunbir Mani,Gurgaon,West,Sports,Cricket Bat,2,12846,5,24407.4,14520.06,9887.34,Credit Card,Cancelled
+10025,2026-04-11,Meghana Parsa,Adoni,East,Electronics,Smartphone,7,535,15,3183.25,1978.72,1204.53,Cash on Delivery,Delivered
+10026,2025-03-01,Oscar Wagle,Jaunpur,Central,Sports,Dumbbell Set,3,3611,10,9749.7,5935.41,3814.29,Unknown,Delivered
+10027,2025-06-11,Frado Mukhopadhyay,Junagadh,North,Home & Kitchen,Mixer,1,10071,15,8560.35,5870.43,2689.92,Net Banking,Delivered
+10028,2025-09-10,Dhriti Bhatia,Unnao,Central,Fashion,T-Shirt,2,11562,5,21967.8,14477.21,7490.59,Net Banking,Delivered
+10029,2025-11-18,Rachita Nagi,Jaunpur,South,Electronics,Smartwatch,6,4772,5,27200.4,19878.76,7321.64,Debit Card,Delivered
+10030,2025-04-13,Dalbir Mangal,Bihar Sharif,North,Home & Kitchen,Chair,6,12818,0,76908.0,42492.84,34415.16,Net Banking,Delivered
+10031,2026-01-14,Urvi Bal,Visakhapatnam,East,Home & Kitchen,Cookware Set,6,14932,0,89592.0,70545.01,19046.99,Credit Card,Delivered
+10032,2025-04-17,Tejas Dhillon,Pimpri-Chinchwad,South,Sports,Yoga Mat,1,11442,20,9153.6,5774.39,3379.21,Debit Card,Delivered
+10033,2025-12-18,Manthan Nagy,Varanasi,South,Electronics,Tablet,3,4962,10,13397.4,9556.42,3840.98,Debit Card,Delivered
+10034,2025-02-15,Rehaan Nori,Jorhat,North,Home & Kitchen,Mixer,2,10892,15,18516.4,14330.29,4186.11,Debit Card,Delivered
+10035,2025-04-25,Naksh Verma,Kochi,North,Home & Kitchen,Cookware Set,8,9538,15,64858.4,45494.59,19363.81,Credit Card,Delivered
+10036,2026-01-09,Upadhriti Doctor,Panvel,North,Home & Kitchen,Lamp,3,7541,5,21491.85,12063.24,9428.61,Debit Card,Delivered
+10037,2026-02-21,Gaurav Atwal,Tenali,Central,Fashion,T-Shirt,6,13281,20,63748.8,50279.72,13469.08,Credit Card,Cancelled
+10038,2025-12-07,Harsh Garde,Guwahati,West,Fashion,Jeans,3,14941,15,38099.55,21209.73,16889.82,Credit Card,Delivered
+10039,2026-04-17,Girish Setty,Kozhikode,East,Electronics,Smartwatch,1,14567,15,12381.95,7553.7,4828.25,Debit Card,Delivered
+10040,2025-10-13,Rohan Kapadia,Loni,North,Fashion,Jeans,1,11313,5,10747.35,7067.3,3680.05,Debit Card,Delivered
+10041,2025-09-25,Raghav Kaur,Chennai,South,Sports,Dumbbell Set,6,952,0,5712.0,4494.2,0.0,Net Banking,Returned
+10042,2025-11-18,Nirja Jhaveri,Kozhikode,West,Home & Kitchen,Mixer,2,10274,15,17465.8,11236.37,6229.43,Net Banking,Returned
+10043,2025-01-02,Lohit Patla,Kottayam,Central,Electronics,Smartwatch,4,4673,0,18692.0,13857.73,4834.27,Net Banking,Delivered
+10044,2025-05-08,Urvi Balasubramanian,Munger,East,Fashion,Shoes,7,1646,10,10369.8,7448.13,2921.67,Net Banking,Delivered
+10045,2025-07-16,Pratyush Keer,Mango,West,Office Supplies,Pen Set,7,11923,10,75114.9,52557.25,22557.65,Cash on Delivery,Delivered
+10046,2025-11-08,Raksha Gulati,Mau,East,Fashion,Backpack,5,7153,20,28612.0,22177.33,6434.67,Credit Card,Delivered
+10047,2025-08-07,Umang Mohanty,Meerut,Central,Sports,Sports Shoes,6,8118,15,41401.8,27713.67,13688.13,Cash on Delivery,Delivered
+10048,2025-08-29,Praneel Madan,Miryalaguda,East,Fashion,T-Shirt,5,8945,20,35780.0,22917.12,12862.88,Credit Card,Delivered
+10049,2025-03-16,Naksh Nadig,Rewa,West,Fashion,T-Shirt,1,4511,15,3834.35,2741.73,1092.62,Cash on Delivery,Cancelled
+10050,2025-01-06,Jagvi Modi,Raebareli,North,Sports,Football,7,8599,15,51164.05,31510.7,19653.35,Cash on Delivery,Delivered
+10051,2025-05-05,Michael Sastry,Ratlam,West,Sports,Dumbbell Set,1,9632,5,9150.4,7299.43,1850.97,Credit Card,Delivered
+10052,2026-06-01,Advay Sur,Ghaziabad,West,Sports,Sports Shoes,6,12874,15,65657.4,46972.36,18685.04,Net Banking,Delivered
+10053,2025-10-11,Gavin Gulati,Alappuzha,Central,Fashion,Jacket,8,4746,5,36069.6,28017.53,8052.07,Cash on Delivery,Delivered
+10054,2025-12-10,Tripti Gala,Shahjahanpur,East,Home & Kitchen,Chair,2,12190,10,21942.0,13457.32,8484.68,Net Banking,Delivered
+10055,2025-03-07,Aarnav Suresh,Junagadh,West,Fashion,Jeans,7,11869,5,78928.85,58465.22,20463.63,Cash on Delivery,Delivered
+10056,2025-01-21,Jhalak Bhasin,Ahmedabad,Central,Office Supplies,Desk Organizer,1,3888,15,3304.8,2165.17,1139.63,Cash on Delivery,Delivered
+10057,2025-08-14,Vamakshi Nair,Jorhat,West,Home & Kitchen,Water Bottle,7,14482,15,86167.9,59914.23,26253.67,Credit Card,Delivered
+10058,2026-04-24,Yauvani Hegde,Agartala,South,Office Supplies,Notebook,7,6007,15,35741.65,26646.44,9095.21,Net Banking,Delivered
+10059,2026-04-18,Vedhika Rattan,Patiala,South,Office Supplies,Office Chair,1,1875,15,1593.75,934.96,658.79,UPI,Delivered
+10060,2026-01-24,Urmi Nagy,Agartala,East,Home & Kitchen,Cookware Set,8,5855,10,42156.0,31850.21,10305.79,Cash on Delivery,Delivered
+10061,2025-12-25,Tripti Sengupta,Imphal,South,Electronics,Smartwatch,1,12772,20,10217.6,5763.37,4454.23,UPI,Delivered
+10062,2025-09-02,Tanveer Krishnamurthy,Kavali,South,Electronics,Laptop,4,3766,0,15064.0,10812.35,4251.65,Cash on Delivery,Delivered
+10063,2025-06-21,Hema Korpal,Berhampur,Central,Sports,Football,8,11960,10,86112.0,65192.16,20919.84,Net Banking,Returned
+10064,2025-11-16,Chakrika Thakur,Nizamabad,Central,Electronics,Smartphone,5,2271,20,9084.0,5059.18,4024.82,Cash on Delivery,Delivered
+10065,2025-05-04,Yochana Acharya,Kulti,Central,Fashion,T-Shirt,4,2169,10,7808.4,6087.27,1721.13,UPI,Delivered
+10066,2026-03-07,Chasmum Malhotra,Muzaffarpur,West,Office Supplies,Pen Set,2,8789,10,15820.2,8755.15,7065.05,UPI,Delivered
+10067,2025-10-04,Qabil Narain,Sagar,Central,Home & Kitchen,Chair,3,7635,5,21759.75,16279.01,5480.74,Net Banking,Delivered
+10068,2025-03-30,Ekiya Dhar,Aizawl,East,Office Supplies,Desk Organizer,5,5780,5,27455.0,21258.33,6196.67,Cash on Delivery,Delivered
+10069,2025-11-29,Lopa Sarna,Gopalpur,South,Office Supplies,Office Chair,7,6011,0,42077.0,28758.06,13318.94,Cash on Delivery,Delivered
+10070,2025-10-10,Hemani Zacharia,Kamarhati,Central,Home & Kitchen,Water Bottle,5,14923,20,59692.0,44131.47,15560.53,UPI,Delivered
+10071,2025-09-04,Ethan Dara,Barasat,West,Fashion,T-Shirt,4,12297,15,41809.8,28510.77,13299.03,Cash on Delivery,Delivered
+10072,2025-11-10,Henry Subramanian,Meerut,Central,Electronics,Laptop,5,4130,15,17552.5,12932.38,4620.12,Debit Card,Delivered
+10073,2026-04-10,Zehaan Sem,Munger,East,Sports,Yoga Mat,7,12721,20,71237.6,45543.17,25694.43,Debit Card,Delivered
+10074,2025-07-09,Tanvi Shukla,Hosur,South,Electronics,Smartphone,6,2458,20,11798.4,9518.21,2280.19,Credit Card,Delivered
+10075,2026-01-05,Agastya Tata,Madanapalle,South,Home & Kitchen,Lamp,5,2147,5,10198.25,6424.76,3773.49,Debit Card,Delivered
+10076,2025-05-10,Jhalak Lala,Bettiah,West,Sports,Football,5,1245,0,6225.0,4353.81,1871.19,UPI,Cancelled
+10077,2025-02-22,William Ray,Proddatur,East,Sports,Yoga Mat,8,8343,15,56732.4,36421.67,20310.73,Cash on Delivery,Delivered
+10078,2025-02-24,Bina Sant,Buxar,South,Electronics,Smartwatch,8,1713,20,10963.2,7892.96,3070.24,Credit Card,Delivered
+10079,2025-08-20,Saumya Chaudhary,Bhilwara,Central,Home & Kitchen,Mixer,4,2440,20,7808.0,5905.97,1902.03,Cash on Delivery,Delivered
+10080,2025-04-12,Hemangini Nanda,Guna,South,Office Supplies,Pen Set,7,5503,20,30816.8,22116.52,8700.28,Credit Card,Delivered
+10081,2025-01-03,Arjun Nagar,Vasai-Virar,West,Electronics,Smartphone,4,3347,20,10710.4,6107.79,4602.61,Cash on Delivery,Delivered
+10082,2026-04-10,Mitesh Bhavsar,Gandhidham,North,Office Supplies,Pen Set,1,4292,10,3862.8,2861.86,1000.94,Credit Card,Cancelled
+10083,2025-06-02,Ira Brahmbhatt,Adoni,East,Sports,Football,7,2380,20,13328.0,8139.39,5188.61,Credit Card,Delivered
+10084,2025-11-08,Nirja Nayak,Maheshtala,West,Fashion,Shoes,5,7695,0,38475.0,26030.2,12444.8,Debit Card,Delivered
+10085,2025-11-27,Yoshita Balasubramanian,Proddatur,Central,Office Supplies,Desk Organizer,2,10298,0,20596.0,16273.81,4322.19,Debit Card,Delivered
+10086,2025-06-29,Yochana Ganesh,Tiruvottiyur,West,Fashion,Backpack,1,13029,10,11726.1,8273.78,3452.32,Net Banking,Delivered
+10087,2026-04-27,Ucchal Prashad,Singrauli,East,Home & Kitchen,Cookware Set,7,10900,15,64855.0,52639.23,12215.77,Cash on Delivery,Delivered
+10088,2026-02-15,Jairaj Ahuja,Bareilly,Central,Electronics,Smartphone,6,7244,15,36944.4,23194.39,13750.01,UPI,Delivered
+10089,2025-01-02,Amol Raghavan,Kulti,Central,Home & Kitchen,Water Bottle,6,2399,15,12234.9,9586.36,2648.54,Cash on Delivery,Delivered
+10090,2025-02-22,Avni Sagar,Bardhaman,South,Fashion,Backpack,6,10701,15,54575.1,39231.88,15343.22,Debit Card,Delivered
+10091,2025-09-03,Ayush Konda,Agartala,South,Home & Kitchen,Chair,8,2489,0,19912.0,16183.47,3728.53,Debit Card,Delivered
+10092,2025-05-01,Upasna Anand,Purnia,South,Sports,Dumbbell Set,2,4181,0,8362.0,5640.93,2721.07,Cash on Delivery,Returned
+10093,2025-09-07,Ranbir Chaudry,Sangli-Miraj & Kupwad,West,Home & Kitchen,Lamp,5,7307,15,31054.75,25299.25,5755.5,Net Banking,Delivered
+10094,2026-03-01,Ishaan Saha,Secunderabad,East,Fashion,Backpack,3,14656,0,43968.0,27461.83,16506.17,Net Banking,Delivered
+10095,2026-05-17,Omaja Raju,Gopalpur,South,Electronics,Headphones,5,14221,20,56884.0,40193.06,16690.94,Cash on Delivery,Delivered
+10096,2025-09-02,Amrita Vohra,Jehanabad,Central,Home & Kitchen,Water Bottle,7,7960,10,50148.0,39355.77,10792.23,Cash on Delivery,Delivered
+10097,2026-01-26,Gaurav Choudhry,Coimbatore,West,Office Supplies,Notebook,6,12701,15,64775.1,47960.23,16814.87,Credit Card,Delivered
+10098,2026-03-27,Sachi Kapadia,Gangtok,North,Electronics,Smartphone,6,14749,0,88494.0,69559.06,18934.94,Net Banking,Cancelled
+10099,2025-09-29,Victor Parikh,Maheshtala,East,Electronics,Smartphone,7,14769,5,98213.85,56001.89,42211.96,Net Banking,Delivered
+10100,2025-02-06,Nisha Brahmbhatt,Bangalore,Central,Electronics,Headphones,7,5688,15,33843.6,26585.62,7257.98,UPI,Delivered
+10101,2025-04-13,Baghyawati Pant,Purnia,West,Home & Kitchen,Cookware Set,2,7610,0,15220.0,11495.66,3724.34,Credit Card,Delivered
+10102,2026-01-19,Zaid Kashyap,Nanded,West,Electronics,Laptop,6,13544,0,81264.0,51132.06,30131.94,Credit Card,Delivered
+10103,2026-01-27,Jackson Roy,Kalyan-Dombivli,Central,Office Supplies,Office Chair,3,3285,5,9362.25,5348.85,4013.4,Credit Card,Delivered
+10104,2025-01-10,Udarsh Chowdhury,Parbhani,West,Sports,Football,4,8055,10,28998.0,19547.09,9450.91,Debit Card,Delivered
+10105,2026-03-11,Krishna Krishna,Ramgarh,East,Fashion,T-Shirt,8,6161,20,39430.4,24871.58,14558.82,Cash on Delivery,Delivered
+10106,2026-01-03,Nathan Tailor,Kollam,Central,Fashion,Jacket,8,2247,5,17077.2,11150.87,5926.33,Debit Card,Returned
+10107,2025-02-20,Rehaan Zacharia,Agra,Central,Home & Kitchen,Mixer,7,4997,0,34979.0,24583.27,10395.73,Cash on Delivery,Delivered
+10108,2025-05-21,Jasmit Brahmbhatt,Machilipatnam,North,Home & Kitchen,Cookware Set,6,4088,5,23301.6,16722.17,6579.43,UPI,Delivered
+10109,2025-10-30,Gautami Shetty,Phagwara,East,Office Supplies,Notebook,6,12498,5,71238.6,40914.89,30323.71,Cash on Delivery,Delivered
+10110,2025-06-18,Reva Nadig,Sambhal,East,Fashion,Backpack,6,9197,20,44145.6,35168.22,8977.38,Cash on Delivery,Returned
+10111,2025-08-20,Qushi Basu,Karaikudi,West,Home & Kitchen,Water Bottle,2,8173,0,16346.0,9611.52,6734.48,Net Banking,Delivered
+10112,2025-09-26,Chaitanya Rau,Darbhanga,Central,Office Supplies,Notebook,5,9291,0,46455.0,31254.56,15200.44,Cash on Delivery,Delivered
+10113,2025-12-02,Ucchal Pandit,Gudivada,Central,Home & Kitchen,Mixer,4,8224,0,32896.0,23595.57,9300.43,Credit Card,Delivered
+10114,2025-02-08,Bhanumati Sundaram,Moradabad,East,Office Supplies,Pen Set,7,2411,5,16033.15,9014.54,7018.61,Cash on Delivery,Delivered
+10115,2026-03-06,Shivani Butala,Morena,Central,Fashion,Backpack,3,6867,15,17510.85,11385.08,6125.77,Credit Card,Cancelled
+10116,2025-08-11,Ronith Dugal,Saharsa,West,Electronics,Smartwatch,7,5083,0,35581.0,26200.99,9380.01,Cash on Delivery,Returned
+10117,2025-10-10,Samar Walla,Buxar,South,Home & Kitchen,Mixer,6,9420,10,50868.0,28809.02,22058.98,UPI,Returned
+10118,2025-02-21,Christopher Venkatesh,Jalandhar,East,Office Supplies,Notebook,4,11013,20,35241.6,28623.06,6618.54,Credit Card,Returned
+10119,2025-08-10,Raghav Banerjee,Kozhikode,South,Sports,Football,2,14095,20,22552.0,13664.99,8887.01,Debit Card,Delivered
+10120,2025-09-14,Eiravati Dayal,Hubli–Dharwad,South,Sports,Cricket Bat,5,14564,5,69179.0,56493.81,12685.19,UPI,Delivered
+10121,2025-01-17,Madhavi Palan,Alwar,South,Electronics,Smartphone,1,6369,5,6050.55,4289.78,1760.77,Debit Card,Delivered
+10122,2026-01-06,Anvi Dada,Cuttack,Central,Office Supplies,Office Chair,2,12716,0,25432.0,17257.81,8174.19,Net Banking,Delivered
+10123,2025-02-01,Aadhya Kalita,Navi Mumbai,North,Sports,Football,1,12415,20,9932.0,6271.46,3660.54,Cash on Delivery,Delivered
+10124,2025-03-24,Girik Dua,Jamalpur,East,Office Supplies,Notebook,8,12171,15,82762.8,47161.76,35601.04,Net Banking,Delivered
+10125,2026-04-10,Oeshi Saxena,Thoothukudi,Central,Fashion,Shoes,6,6740,20,32352.0,22428.04,9923.96,Net Banking,Delivered
+10126,2026-02-28,Indali Devi,Dehri,East,Electronics,Tablet,4,7546,15,25656.4,20263.03,5393.37,Cash on Delivery,Delivered
+10127,2025-06-06,Sai Modi,Noida,West,Electronics,Headphones,7,5620,10,35406.0,23051.48,12354.52,UPI,Delivered
+10128,2025-03-03,Leena Solanki,Hyderabad,Central,Electronics,Laptop,7,2082,10,13116.6,10089.0,3027.6,Net Banking,Delivered
+10129,2025-02-22,David Pai,Jalgaon,East,Electronics,Smartwatch,6,14813,15,75546.3,59257.38,16288.92,Net Banking,Delivered
+10130,2025-04-21,Abhiram Sen,Indore,East,Electronics,Tablet,4,3035,15,10319.0,6300.23,4018.77,Net Banking,Delivered
+10131,2025-01-27,Yadavi Ratta,Thane,Central,Home & Kitchen,Lamp,4,13725,15,46665.0,36314.32,10350.68,Debit Card,Delivered
+10132,2025-05-27,Yauvani Bahl,Serampore,Central,Home & Kitchen,Water Bottle,6,6251,0,37506.0,22465.33,15040.67,Cash on Delivery,Delivered
+10133,2025-06-11,Omya Shukla,Dewas,East,Electronics,Laptop,4,6663,15,22654.2,15234.6,7419.6,Debit Card,Delivered
+10134,2025-02-20,Tanveer Bains,Bhiwani,North,Sports,Sports Shoes,2,14972,0,29944.0,17727.04,12216.96,Debit Card,Delivered
+10135,2026-06-09,Mugdha Bahl,Singrauli,North,Office Supplies,Desk Organizer,8,7285,10,52452.0,31901.5,20550.5,Debit Card,Delivered
+10136,2026-02-09,Urvi Vora,Tirupati,Central,Home & Kitchen,Lamp,8,9133,10,65757.6,36973.04,28784.56,UPI,Delivered
+10137,2025-05-03,Jatin Bhalla,Surat,North,Home & Kitchen,Cookware Set,3,13020,10,35154.0,22082.01,13071.99,Cash on Delivery,Delivered
+10138,2025-12-29,Mohammed Kanda,Katihar,North,Fashion,Jeans,7,9225,5,61346.25,42026.53,19319.72,Cash on Delivery,Cancelled
+10139,2026-03-16,Kamala Sundaram,Nagaon,Central,Electronics,Smartwatch,1,8032,0,8032.0,6287.21,1744.79,Cash on Delivery,Delivered
+10140,2025-06-25,Ekavir Kapoor,Raichur,Central,Office Supplies,Pen Set,2,7136,0,14272.0,11572.79,2699.21,Cash on Delivery,Delivered
+10141,2026-02-15,Jack Viswanathan,Dewas,Central,Home & Kitchen,Mixer,7,14336,0,100352.0,61786.27,38565.73,UPI,Delivered
+10142,2025-04-27,Chameli Kota,Ballia,Central,Home & Kitchen,Water Bottle,4,5956,5,22632.8,12914.78,9718.02,Net Banking,Delivered
+10143,2025-07-22,Luke Bal,Morena,South,Home & Kitchen,Water Bottle,3,4371,0,13113.0,7730.64,5382.36,Net Banking,Delivered
+10144,2026-04-05,Yuvraj Chana,Tadepalligudem,Central,Electronics,Smartphone,8,8101,20,51846.4,39152.68,12693.72,Net Banking,Delivered
+10145,2025-11-07,Niharika Sachar,Bhilwara,East,Home & Kitchen,Cookware Set,8,1618,15,11002.4,7364.96,3637.44,Net Banking,Delivered
+10146,2026-01-13,Priya Rama,Baranagar,East,Sports,Cricket Bat,5,8065,15,34276.25,19199.98,15076.27,UPI,Delivered
+10147,2025-02-12,Aahana Rastogi,Ulhasnagar,West,Electronics,Tablet,7,8081,20,45253.6,31662.38,13591.22,Net Banking,Delivered
+10148,2026-04-07,Mohini Bhat,Satara,North,Home & Kitchen,Lamp,8,8714,5,66226.4,53549.68,12676.72,Debit Card,Returned
+10149,2026-03-26,Qushi Chaudhuri,Bangalore,Central,Electronics,Tablet,3,1141,5,3251.85,2409.81,842.04,Net Banking,Delivered
+10150,2025-02-23,Oeshi Krishna,Bhilai,East,Home & Kitchen,Water Bottle,5,6847,15,29099.75,22089.78,7009.97,UPI,Delivered
+10151,2025-12-08,Dalbir Karan,Nadiad,North,Sports,Dumbbell Set,5,4628,20,18512.0,14546.46,3965.54,Net Banking,Delivered
+10152,2025-03-28,Atharv Nagy,Pune,East,Home & Kitchen,Water Bottle,7,2612,20,14627.2,10844.39,3782.81,Net Banking,Delivered
+10153,2025-01-19,Neha Mammen,Haridwar,East,Home & Kitchen,Cookware Set,2,11084,15,18842.8,12950.5,5892.3,Debit Card,Delivered
+10154,2025-06-08,William Gole,Shahjahanpur,North,Fashion,Shoes,8,3645,5,27702.0,22715.47,4986.53,Debit Card,Delivered
+10155,2025-05-15,Gabriel Comar,Amaravati,Central,Electronics,Tablet,1,11345,10,10210.5,8031.85,2178.65,Cash on Delivery,Delivered
+10156,2026-01-09,Anmol Das,Jalgaon,South,Fashion,Backpack,3,12315,15,31403.25,17642.25,13761.0,Cash on Delivery,Delivered
+10157,2025-07-18,Reyansh Deshpande,Bidar,East,Office Supplies,Printer,4,5570,15,18938.0,15038.16,3899.84,Net Banking,Returned
+10158,2025-06-15,Forum Iyer,Shimla,South,Office Supplies,Pen Set,7,8739,20,48938.4,32448.04,16490.36,Net Banking,Delivered
+10159,2025-04-16,Bishakha Bhalla,Etawah,Central,Home & Kitchen,Mixer,8,14821,10,106711.2,74668.6,32042.6,UPI,Delivered
+10160,2025-04-04,Jonathan Kumer,Morbi,South,Fashion,Shoes,8,8910,5,67716.0,52438.09,15277.91,Cash on Delivery,Cancelled
+10161,2026-01-31,Divya Bhasin,Siliguri,North,Electronics,Smartwatch,1,6995,20,5596.0,3642.83,1953.17,Debit Card,Delivered
+10162,2025-10-21,Yuvraj Rau,Navi Mumbai,West,Home & Kitchen,Mixer,6,13465,5,76750.5,45064.2,31686.3,Credit Card,Delivered
+10163,2025-06-03,Gayathri Prabhu,Srinagar,Central,Office Supplies,Desk Organizer,1,1798,0,1798.0,1113.14,684.86,Net Banking,Delivered
+10164,2026-03-06,Chandran Raval,Mirzapur,Central,Electronics,Headphones,4,5434,0,21736.0,12235.03,9500.97,Cash on Delivery,Delivered
+10165,2025-05-28,Anusha Reddy,Gopalpur,East,Office Supplies,Office Chair,1,10853,20,8682.4,6123.37,2559.03,Cash on Delivery,Delivered
+10166,2026-01-05,Ishwar Merchant,Gurgaon,North,Home & Kitchen,Cookware Set,7,3568,0,24976.0,17266.93,7709.07,Net Banking,Delivered
+10167,2026-02-01,Hritik Bhagat,Rohtak,East,Sports,Sports Shoes,1,6897,15,5862.45,3293.26,2569.19,Debit Card,Delivered
+10168,2025-12-07,Dipta Rai,Mau,South,Home & Kitchen,Mixer,6,4450,0,26700.0,20246.75,6453.25,UPI,Delivered
+10169,2025-05-19,Warhi Dhawan,Karnal,North,Home & Kitchen,Cookware Set,8,11893,15,80872.4,58274.12,22598.28,Cash on Delivery,Delivered
+10170,2026-06-12,Yachana Khare,North Dumdum,West,Fashion,T-Shirt,4,1186,10,4269.6,3424.26,845.34,Net Banking,Delivered
+10171,2025-12-06,Caleb Oak,Sagar,East,Electronics,Smartphone,5,6348,0,31740.0,24876.72,6863.28,UPI,Delivered
+10172,2026-05-24,Rudra Chahal,Jaipur,West,Office Supplies,Desk Organizer,8,6834,10,49204.8,39998.85,9205.95,Debit Card,Cancelled
+10173,2025-07-04,Lila Dugar,Chennai,Central,Sports,Yoga Mat,2,12412,15,21100.4,12054.88,9045.52,Debit Card,Delivered
+10174,2026-03-13,Forum Minhas,Phagwara,South,Electronics,Headphones,5,5521,15,23464.25,16723.15,6741.1,Cash on Delivery,Delivered
+10175,2026-02-20,Sathvik Lal,Buxar,East,Electronics,Headphones,7,4998,0,34986.0,19951.16,15034.84,Net Banking,Delivered
+10176,2026-03-25,Deepa Palla,Ludhiana,North,Fashion,T-Shirt,3,14404,20,34569.6,25342.42,9227.18,Credit Card,Delivered
+10177,2026-04-06,Qabil Ben,Aligarh,East,Home & Kitchen,Water Bottle,7,9793,0,68551.0,48902.61,19648.39,Debit Card,Delivered
+10178,2025-10-13,Reyansh Divan,Purnia,South,Electronics,Tablet,3,9174,10,24769.8,16285.38,8484.42,UPI,Delivered
+10179,2025-09-24,Mahika Chaudhuri,Rajahmundry,West,Fashion,Jacket,7,9702,0,67914.0,42152.84,25761.16,Credit Card,Returned
+10180,2026-04-08,Kabir Singh,Bhalswa Jahangir Pur,South,Home & Kitchen,Chair,4,2509,5,9534.2,7439.18,2095.02,Cash on Delivery,Returned
+10181,2025-11-04,Ayushman Murthy,Bhiwandi,South,Home & Kitchen,Water Bottle,2,9511,20,15217.6,9562.71,5654.89,Credit Card,Delivered
+10182,2026-05-21,Zaitra Batta,Jodhpur,North,Sports,Football,2,3792,5,7204.8,4423.16,2781.64,Debit Card,Delivered
+10183,2026-02-12,Balhaar Parikh,Saharanpur,West,Home & Kitchen,Chair,3,10526,0,31578.0,17928.47,13649.53,Net Banking,Delivered
+10184,2026-04-06,Tripti Prakash,Amroha,West,Office Supplies,Office Chair,2,2553,10,4595.4,3324.46,1270.94,Net Banking,Delivered
+10185,2025-02-26,Aryan Atwal,Darbhanga,North,Sports,Sports Shoes,3,13079,5,37275.15,24855.33,12419.82,Net Banking,Delivered
+10186,2026-06-16,Daniel Chandran,Fatehpur,East,Fashion,Jeans,6,12121,5,69089.7,44454.13,24635.57,UPI,Delivered
+10187,2025-04-06,Jagvi Sami,Hazaribagh,Central,Sports,Yoga Mat,3,10740,10,28998.0,20759.54,8238.46,Credit Card,Delivered
+10188,2025-12-12,Bachittar Gara,Bhopal,Central,Sports,Football,3,11292,20,27100.8,20178.47,6922.33,UPI,Delivered
+10189,2025-08-04,Aahana Jaggi,Nagaon,Central,Electronics,Laptop,1,11009,20,8807.2,5473.3,3333.9,Cash on Delivery,Delivered
+10190,2026-02-20,Alexander Chada,Uluberia,East,Electronics,Smartwatch,5,11017,10,49576.5,33731.61,15844.89,Cash on Delivery,Delivered
+10191,2025-12-15,Girish Dar,Secunderabad,Central,Electronics,Smartphone,8,7309,15,49701.2,33568.16,16133.04,Credit Card,Delivered
+10192,2025-04-19,Gaurang Chaudhuri,Ajmer,East,Home & Kitchen,Water Bottle,7,2642,10,16644.6,11468.87,5175.73,Credit Card,Delivered
+10193,2026-01-29,Falguni Balay,Kochi,Central,Home & Kitchen,Chair,4,2808,0,11232.0,6331.07,4900.93,Cash on Delivery,Delivered
+10194,2026-06-12,Agastya Bose,Haridwar,West,Fashion,Shoes,6,3610,5,20577.0,14085.61,6491.39,Cash on Delivery,Cancelled
+10195,2025-09-04,Akshay Shere,Junagadh,South,Office Supplies,Notebook,2,6942,20,11107.2,7480.17,3627.03,Net Banking,Delivered
+10196,2025-01-09,Triya Kibe,Chennai,North,Electronics,Headphones,8,10289,15,69965.2,43878.82,26086.38,Cash on Delivery,Delivered
+10197,2025-07-19,Rushil Kata,Pimpri-Chinchwad,East,Home & Kitchen,Water Bottle,7,6495,0,45465.0,29923.11,15541.89,Net Banking,Delivered
+10198,2025-05-02,Daksha Manne,Kishanganj,South,Office Supplies,Office Chair,8,13023,20,83347.2,52135.72,31211.48,UPI,Delivered
+10199,2026-06-06,Anirudh Rajagopal,Tinsukia,West,Home & Kitchen,Lamp,6,12869,5,73353.3,44286.73,29066.57,Net Banking,Delivered
+10200,2025-06-02,Jagdish Dara,Faridabad,Central,Electronics,Smartphone,6,13672,15,69727.2,48127.1,21600.1,Net Banking,Delivered
+10201,2025-11-03,Arunima Seth,Sasaram,Central,Sports,Yoga Mat,3,6938,20,16651.2,12482.01,4169.19,Debit Card,Delivered
+10202,2025-01-18,Zehaan Kala,North Dumdum,East,Sports,Sports Shoes,8,12111,20,77510.4,48904.68,28605.72,Debit Card,Delivered
+10203,2025-09-29,Chanakya Vyas,Burhanpur,Central,Office Supplies,Office Chair,5,13554,0,67770.0,48195.69,19574.31,Net Banking,Delivered
+10204,2026-01-25,Yashodhara Dash,Mangalore,South,Electronics,Tablet,8,3293,20,21075.2,15170.7,5904.5,Credit Card,Delivered
+10205,2026-02-27,Faraj Bhagat,Belgaum,South,Electronics,Smartphone,1,7725,10,6952.5,4610.0,2342.5,Cash on Delivery,Delivered
+10206,2025-11-29,Zashil Viswanathan,Warangal,West,Sports,Dumbbell Set,1,12063,5,11459.85,7907.81,3552.04,Net Banking,Delivered
+10207,2025-09-28,Gunbir Kothari,Rohtak,Central,Fashion,Jacket,6,9450,10,51030.0,37378.68,13651.32,Cash on Delivery,Delivered
+10208,2025-08-01,Wridesh Dani,Sambhal,West,Fashion,Shoes,5,4184,10,18828.0,14275.71,4552.29,Debit Card,Delivered
+10209,2026-01-24,Nitara Bava,Avadi,West,Sports,Yoga Mat,5,2496,20,9984.0,7315.16,2668.84,Debit Card,Returned
+10210,2026-03-29,Oscar Mistry,Bhiwani,East,Fashion,Shoes,1,5212,0,5212.0,3354.02,1857.98,Cash on Delivery,Delivered
+10211,2025-09-03,Rachit Dewan,Gopalpur,South,Sports,Yoga Mat,5,2749,0,13745.0,9844.62,3900.38,UPI,Delivered
+10212,2026-04-29,Panini Nagi,Rajpur Sonarpur,North,Sports,Football,4,1360,0,5440.0,3599.06,1840.94,Credit Card,Delivered
+10213,2025-07-24,Devika Tripathi,Nanded,East,Sports,Football,7,11196,15,66616.2,45226.48,21389.72,Debit Card,Delivered
+10214,2025-06-29,Warinder Sampath,Mira-Bhayandar,West,Electronics,Laptop,4,9267,0,37068.0,29527.33,7540.67,Credit Card,Returned
+10215,2025-01-10,Jeremiah Halder,Muzaffarpur,East,Electronics,Smartwatch,8,3552,10,25574.4,20119.91,5454.49,Net Banking,Delivered
+10216,2025-05-18,Theodore Venkataraman,Surendranagar Dudhrej,Central,Home & Kitchen,Water Bottle,8,11007,20,70444.8,48717.23,21727.57,Cash on Delivery,Delivered
+10217,2025-07-10,Kabir Vora,Chennai,North,Electronics,Headphones,3,12478,15,31818.9,23069.88,8749.02,Debit Card,Delivered
+10218,2026-06-12,Samar Karpe,Gandhidham,East,Sports,Football,3,10509,15,26797.95,20722.51,6075.44,UPI,Delivered
+10219,2025-01-07,Rajeshri Patla,Varanasi,East,Electronics,Smartphone,3,8322,10,22469.4,18035.58,4433.82,Cash on Delivery,Delivered
+10220,2026-01-04,Shivansh Mukhopadhyay,Coimbatore,South,Home & Kitchen,Water Bottle,5,10043,20,40172.0,22218.64,17953.36,UPI,Delivered
+10221,2025-11-15,Amol De,Muzaffarpur,North,Office Supplies,Pen Set,3,7142,20,17140.8,13699.59,3441.21,Debit Card,Delivered
+10222,2026-01-18,Girish Goel,Malegaon,West,Fashion,Jeans,3,8334,5,23751.9,15981.33,7770.57,Net Banking,Cancelled
+10223,2025-03-25,Chakradev Prasad,Jaunpur,Central,Sports,Football,4,11646,20,37267.2,29282.57,7984.63,Cash on Delivery,Delivered
+10224,2025-07-27,Nakul Borra,Kishanganj,Central,Home & Kitchen,Mixer,2,1511,20,2417.6,1919.04,498.56,Net Banking,Delivered
+10225,2026-05-16,Lohit Mody,Morbi,North,Home & Kitchen,Lamp,8,2404,5,18270.4,13585.28,4685.12,Net Banking,Delivered
+10226,2025-03-01,Aarnav Ghose,Dehri,Central,Electronics,Smartwatch,3,8909,15,22717.95,15296.8,7421.15,Cash on Delivery,Delivered
+10227,2025-03-16,Elijah Dhingra,Ramagundam,North,Home & Kitchen,Mixer,7,4669,0,32683.0,24556.93,8126.07,Cash on Delivery,Delivered
+10228,2026-02-23,Adweta Issac,Thiruvananthapuram,South,Electronics,Tablet,1,1630,15,1385.5,773.9,611.6,Credit Card,Delivered
+10229,2025-05-17,Aarnav Kant,Aurangabad,East,Office Supplies,Pen Set,7,7848,15,46695.6,30418.65,16276.95,UPI,Delivered
+10230,2025-01-24,Nathan Korpal,Ludhiana,East,Sports,Dumbbell Set,3,12425,5,35411.25,27457.95,7953.3,Cash on Delivery,Delivered
+10231,2025-12-21,Qarin Saxena,Belgaum,South,Sports,Dumbbell Set,7,13989,5,93026.85,57381.59,35645.26,Debit Card,Delivered
+10232,2025-03-10,Qushi Batta,Varanasi,North,Electronics,Laptop,7,10574,0,74018.0,45519.58,28498.42,Net Banking,Delivered
+10233,2025-08-28,Tanveer Trivedi,Sasaram,Central,Sports,Cricket Bat,4,12633,0,50532.0,33280.96,17251.04,Credit Card,Delivered
+10234,2025-11-25,Amrita Pant,Panihati,South,Electronics,Smartphone,5,4336,20,17344.0,11032.59,6311.41,Debit Card,Cancelled
+10235,2025-06-29,Oni Manne,Gurgaon,West,Sports,Football,7,5423,10,34164.9,19353.0,14811.9,Net Banking,Delivered
+10236,2025-11-04,Onkar Halder,Thoothukudi,West,Home & Kitchen,Chair,6,11908,15,60730.8,40096.29,20634.51,Credit Card,Delivered
+10237,2025-03-01,Qadim Purohit,Dharmavaram,Central,Office Supplies,Printer,4,5427,5,20622.6,15829.07,4793.53,Cash on Delivery,Returned
+10238,2025-12-05,Joshua Thaker,Unnao,North,Sports,Sports Shoes,3,6863,5,19559.55,12104.4,7455.15,Cash on Delivery,Delivered
+10239,2025-02-10,Indali Ramachandran,Kamarhati,North,Electronics,Tablet,4,1344,10,4838.4,3153.84,1684.56,Credit Card,Delivered
+10240,2025-12-07,Warinder Babu,Ambattur,East,Sports,Sports Shoes,4,8354,5,31745.2,24912.3,6832.9,UPI,Delivered
+10241,2026-02-11,Harsh Gole,Kishanganj,South,Fashion,T-Shirt,8,4474,20,28633.6,21189.37,7444.23,Net Banking,Delivered
+10242,2026-01-04,Anay Desai,Kamarhati,Central,Home & Kitchen,Chair,8,9243,10,66549.6,42144.13,24405.47,Cash on Delivery,Delivered
+10243,2025-08-15,Veda Panchal,Shimoga,South,Office Supplies,Pen Set,4,6573,10,23662.8,15659.12,8003.68,UPI,Delivered
+10244,2025-08-24,Rayaan Dhaliwal,Morena,West,Sports,Sports Shoes,7,5336,5,35484.4,21396.09,14088.31,Net Banking,Delivered
+10245,2026-05-18,Vincent Subramanian,Baranagar,West,Office Supplies,Office Chair,6,4716,15,24051.6,19504.82,4546.78,Credit Card,Delivered
+10246,2025-03-02,Sathvik Goda,Nellore,Central,Home & Kitchen,Cookware Set,3,12301,20,29522.4,20129.71,9392.69,UPI,Delivered
+10247,2025-08-25,Faraj Kibe,Shimoga,North,Electronics,Laptop,1,7256,5,6893.2,5359.37,1533.83,Credit Card,Delivered
+10248,2026-05-10,Christopher Som,Surat,West,Sports,Dumbbell Set,6,1490,20,7152.0,5165.08,1986.92,UPI,Delivered
+10249,2025-10-21,Ayushman Sachdeva,Varanasi,North,Sports,Dumbbell Set,1,774,20,619.2,461.3,157.9,Net Banking,Delivered
+10250,2025-07-16,Oscar Kar,Kolkata,Central,Office Supplies,Printer,2,2078,20,3324.8,1962.3,1362.5,Net Banking,Delivered
+10251,2026-04-16,Hiral Taneja,Burhanpur,Central,Home & Kitchen,Water Bottle,7,1794,10,11302.2,9143.6,2158.6,Credit Card,Returned
+10252,2026-01-24,Ikshita Nadig,Sambalpur,West,Fashion,Shoes,2,11210,0,22420.0,12897.0,9523.0,Net Banking,Delivered
+10253,2025-12-06,Chaaya Bumb,Aurangabad,Central,Electronics,Smartphone,2,8689,15,14771.3,10696.27,4075.03,UPI,Cancelled
+10254,2025-02-17,Ayush Ram,Davanagere,North,Electronics,Smartphone,4,14723,20,47113.6,31961.16,15152.44,Debit Card,Cancelled
+10255,2025-08-01,Aadhya Basu,Jalgaon,Central,Sports,Cricket Bat,3,14433,10,38969.1,21597.75,17371.35,Credit Card,Delivered
+10256,2026-02-03,Ikbal Khalsa,Giridih,Central,Office Supplies,Notebook,5,3161,20,12644.0,7775.14,4868.86,Debit Card,Delivered
+10257,2025-03-19,Yochana Kalita,Imphal,East,Fashion,T-Shirt,6,1379,0,8274.0,5527.15,2746.85,Net Banking,Delivered
+10258,2026-04-07,William Kannan,Parbhani,West,Sports,Dumbbell Set,6,985,10,5319.0,4050.73,1268.27,Credit Card,Delivered
+10259,2025-03-29,Veer Chaudhari,Rampur,Central,Office Supplies,Desk Organizer,3,11636,20,27926.4,20341.07,7585.33,Debit Card,Delivered
+10260,2025-06-07,Yashasvi Grewal,Ambala,West,Electronics,Laptop,5,3026,15,12860.5,9544.46,3316.04,Debit Card,Delivered
+10261,2025-04-15,Luke Shukla,Etawah,South,Electronics,Laptop,5,7786,10,35037.0,26472.68,8564.32,UPI,Delivered
+10262,2025-04-06,Leena Vohra,Durg,Central,Office Supplies,Office Chair,7,2192,0,15344.0,8810.48,6533.52,Net Banking,Delivered
+10263,2025-09-06,Umang Vyas,Jehanabad,Central,Office Supplies,Notebook,5,7279,15,30935.75,23522.79,7412.96,Net Banking,Delivered
+10264,2025-05-30,Pallavi Chada,Bhilai,North,Office Supplies,Printer,3,4905,10,13243.5,8243.68,4999.82,Credit Card,Delivered
+10265,2025-09-10,Vansha Ratta,Tenali,West,Office Supplies,Pen Set,8,13323,0,106584.0,69013.54,37570.46,Net Banking,Delivered
+10266,2025-12-07,Brinda Mall,Bhiwani,Central,Office Supplies,Notebook,3,5491,0,16473.0,13280.24,3192.76,Cash on Delivery,Delivered
+10267,2025-11-25,Urmi Patla,Davanagere,Central,Home & Kitchen,Chair,6,7555,20,36264.0,21278.03,14985.97,Credit Card,Delivered
+10268,2025-09-06,Tanish Vora,Chandigarh,East,Fashion,Jacket,6,5275,15,26902.5,21825.89,5076.61,Cash on Delivery,Delivered
+10269,2025-07-04,Zashil Babu,Gaya,Central,Office Supplies,Pen Set,2,9738,5,18502.2,13134.74,5367.46,UPI,Returned
+10270,2025-03-12,Parth Devi,Bhiwandi,West,Office Supplies,Printer,8,13569,10,97696.8,75660.9,22035.9,Cash on Delivery,Delivered
+10271,2026-01-22,Pushti Chhabra,Faridabad,North,Home & Kitchen,Cookware Set,5,11291,5,53632.25,39854.87,13777.38,Cash on Delivery,Returned
+10272,2026-03-05,Leela Oak,Shimla,Central,Office Supplies,Office Chair,7,9255,20,51828.0,41428.39,10399.61,UPI,Delivered
+10273,2025-12-30,Azaan Chakraborty,Pimpri-Chinchwad,South,Home & Kitchen,Lamp,2,2291,5,4352.9,3166.96,1185.94,Net Banking,Delivered
+10274,2025-08-16,Ojas Wadhwa,Davanagere,Central,Office Supplies,Pen Set,7,2235,0,15645.0,9021.28,6623.72,Net Banking,Delivered
+10275,2026-05-28,Upasna Sachdev,Chandigarh,South,Sports,Football,8,6629,15,45077.2,30428.33,14648.87,Debit Card,Returned
+10276,2025-05-26,Baljiwan Doshi,Ahmedabad,East,Office Supplies,Notebook,5,7315,0,36575.0,21262.46,15312.54,Debit Card,Delivered
+10277,2026-04-09,Geetika Dhillon,Tiruvottiyur,East,Fashion,Backpack,8,6206,15,42200.8,24322.78,17878.02,UPI,Delivered
+10278,2025-06-18,Vedika Shanker,Bidhannagar,South,Electronics,Laptop,6,11116,0,66696.0,48876.67,17819.33,Net Banking,Delivered
+10279,2025-07-08,Nathan Sridhar,Pune,South,Fashion,Shoes,7,8070,5,53665.5,41075.26,12590.24,Cash on Delivery,Delivered
+10280,2025-08-08,Bhavini Vasa,Shivpuri,South,Sports,Football,8,10202,15,69373.6,45438.71,23934.89,Debit Card,Delivered
+10281,2025-11-30,Ishwar Pillai,Howrah,South,Electronics,Tablet,2,13599,20,21758.4,13065.47,8692.93,Cash on Delivery,Delivered
+10282,2025-04-27,Avni Wagle,Jammu,East,Office Supplies,Office Chair,6,10280,15,52428.0,37488.81,14939.19,Debit Card,Delivered
+10283,2025-05-18,Saumya Jain,Karawal Nagar,East,Sports,Football,5,10567,20,42268.0,24214.62,18053.38,UPI,Delivered
+10284,2026-03-05,Ronith Puri,Panvel,Central,Electronics,Smartphone,6,11861,5,67607.7,46508.87,21098.83,Credit Card,Delivered
+10285,2025-06-27,Yamini Sura,Tirupati,Central,Office Supplies,Printer,8,10912,20,69836.8,51485.57,18351.23,Credit Card,Delivered
+10286,2026-01-03,Maanas Bansal,Katni,North,Fashion,Jeans,6,14295,15,72904.5,52290.07,20614.43,Cash on Delivery,Delivered
+10287,2026-03-31,Prisha Kala,Aurangabad,West,Office Supplies,Office Chair,8,7203,15,48980.4,32435.81,16544.59,Credit Card,Delivered
+10288,2025-10-23,Shravya Manda,Kamarhati,South,Electronics,Smartphone,5,1035,10,4657.5,2844.37,1813.13,Cash on Delivery,Delivered
+10289,2026-01-11,Bahadurjit Nagi,Jabalpur,Central,Office Supplies,Office Chair,2,9883,0,19766.0,12300.97,7465.03,UPI,Delivered
+10290,2025-09-11,Jalsa Sridhar,Narasaraopet,East,Office Supplies,Office Chair,4,7465,0,29860.0,22356.69,7503.31,UPI,Delivered
+10291,2025-08-31,Vihaan Viswanathan,Motihari,South,Home & Kitchen,Mixer,8,14676,0,117408.0,89162.05,28245.95,Net Banking,Delivered
+10292,2025-07-31,Vaishnavi Shankar,Sasaram,North,Sports,Dumbbell Set,3,10595,5,30195.75,23006.42,7189.33,Net Banking,Delivered
+10293,2025-10-01,Jagrati Dada,Ambarnath,Central,Home & Kitchen,Lamp,3,5802,10,15665.4,9839.75,5825.65,UPI,Delivered
+10294,2025-05-16,Balveer Rattan,Eluru,South,Office Supplies,Notebook,5,14705,5,69848.75,51645.13,18203.62,Credit Card,Delivered
+10295,2026-03-01,Karan Biswas,Singrauli,West,Fashion,Jacket,8,2829,20,18105.6,13049.58,5056.02,Cash on Delivery,Delivered
+10296,2026-05-15,Isha Tandon,Bettiah,East,Electronics,Smartwatch,5,11882,10,53469.0,35972.22,17496.78,Net Banking,Delivered
+10297,2026-02-12,Charles Kota,Gulbarga,South,Electronics,Smartwatch,6,14428,0,86568.0,66210.07,20357.93,Cash on Delivery,Delivered
+10298,2025-05-14,Advay Ahuja,Raebareli,Central,Office Supplies,Pen Set,6,14071,10,75983.4,48720.09,27263.31,Cash on Delivery,Delivered
+10299,2025-06-11,Ekiya Thaker,Bihar Sharif,West,Electronics,Laptop,2,10759,15,18290.3,10140.07,8150.23,Cash on Delivery,Delivered
+10300,2025-10-08,Nitesh Chada,Ludhiana,North,Office Supplies,Printer,3,14953,10,40373.1,23938.18,16434.92,Debit Card,Delivered
+10301,2025-08-28,Manbir Nigam,Guna,West,Home & Kitchen,Cookware Set,1,6993,10,6293.7,4695.21,1598.49,UPI,Delivered
+10302,2026-06-16,Faris Chokshi,Akola,West,Electronics,Smartphone,8,1776,5,13497.6,9587.26,3910.34,UPI,Delivered
+10303,2025-08-23,Amol Tella,Kolhapur,West,Home & Kitchen,Mixer,7,11871,5,78942.15,53600.07,25342.08,UPI,Delivered
+10304,2025-05-17,Darsh Walla,Kalyan-Dombivli,South,Electronics,Laptop,6,6522,10,35218.8,20674.31,14544.49,UPI,Delivered
+10305,2025-06-05,Samarth Sridhar,Satara,West,Electronics,Tablet,3,7710,10,20817.0,15509.84,5307.16,Net Banking,Delivered
+10306,2026-01-29,Geetika Pradhan,Chapra,East,Fashion,T-Shirt,2,2793,0,5586.0,3961.51,1624.49,Cash on Delivery,Delivered
+10307,2025-10-19,Kashish Balay,Kirari Suleman Nagar,North,Fashion,Jeans,5,11061,0,55305.0,34123.47,21181.53,Debit Card,Delivered
+10308,2025-02-25,Harini Savant,Nizamabad,South,Sports,Sports Shoes,4,12752,15,43356.8,27305.95,16050.85,Cash on Delivery,Delivered
+10309,2025-11-21,Gautami Dua,Bhilwara,South,Fashion,Jacket,2,9155,0,18310.0,14949.35,3360.65,Cash on Delivery,Cancelled
+10310,2025-03-16,Vedhika Dani,Sri Ganganagar,North,Sports,Dumbbell Set,6,9451,5,53870.7,40722.8,13147.9,Net Banking,Delivered
+10311,2026-05-29,Edhitha Nadkarni,Munger,West,Home & Kitchen,Cookware Set,1,1490,15,1266.5,869.81,396.69,Cash on Delivery,Delivered
+10312,2026-06-08,Anvi Bhardwaj,Dhule,South,Electronics,Tablet,3,5046,0,15138.0,9592.57,5545.43,Credit Card,Delivered
+10313,2025-09-02,Mitali Mall,Avadi,North,Office Supplies,Office Chair,2,5581,15,9487.7,7088.15,2399.55,Credit Card,Delivered
+10314,2025-06-29,Fariq Bassi,Ulhasnagar,North,Office Supplies,Notebook,8,10531,20,67398.4,38070.51,29327.89,UPI,Delivered
+10315,2025-09-23,Dipta Shah,Haldia,South,Electronics,Smartphone,8,6180,20,39552.0,27277.04,12274.96,Debit Card,Delivered
+10316,2025-03-07,Jatin Balakrishnan,Dhule,East,Home & Kitchen,Mixer,1,5988,15,5089.8,3173.16,1916.64,Net Banking,Delivered
+10317,2025-06-20,Krishna Chakraborty,Latur,East,Office Supplies,Desk Organizer,6,1408,15,7180.8,5615.58,1565.22,Credit Card,Delivered
+10318,2025-01-13,Veda Kala,Nizamabad,South,Electronics,Tablet,2,4242,20,6787.2,3737.67,3049.53,UPI,Delivered
+10319,2026-03-06,Lakshit Ravel,Ambala,South,Office Supplies,Printer,3,14549,0,43647.0,30521.19,13125.81,Debit Card,Delivered
+10320,2025-02-23,Matthew Shenoy,South Dumdum,South,Home & Kitchen,Water Bottle,2,9864,10,17755.2,10337.76,7417.44,Credit Card,Delivered
+10321,2025-11-15,Qadim Mani,Jalgaon,East,Electronics,Smartwatch,2,14868,15,25275.6,19811.74,5463.86,UPI,Delivered
+10322,2025-09-06,Rushil Ganesh,Kota,West,Electronics,Headphones,4,5277,20,16886.4,12864.35,4022.05,Debit Card,Delivered
+10323,2025-01-25,Amol Prashad,Shivpuri,South,Office Supplies,Printer,4,2966,0,11864.0,9511.93,2352.07,Net Banking,Delivered
+10324,2025-11-11,Caleb Bedi,Durg,North,Electronics,Headphones,1,12934,15,10993.9,8566.79,2427.11,Credit Card,Delivered
+10325,2025-04-06,Ekiya Baria,Agartala,North,Fashion,Jacket,8,1481,5,11255.6,8353.3,2902.3,Credit Card,Cancelled
+10326,2026-06-02,Raksha Venkataraman,Dehradun,South,Sports,Dumbbell Set,6,8011,0,48066.0,33973.44,14092.56,Cash on Delivery,Delivered
+10327,2025-09-25,Rachita Bhandari,Bhind,East,Sports,Cricket Bat,7,11353,5,75497.45,46350.03,29147.42,Cash on Delivery,Delivered
+10328,2025-07-27,Adya Dalal,Jaunpur,South,Home & Kitchen,Water Bottle,8,4955,5,37658.0,21471.3,16186.7,Net Banking,Delivered
+10329,2026-01-02,Gayathri Prakash,Chandrapur,South,Electronics,Smartphone,8,8135,10,58572.0,38643.37,19928.63,Cash on Delivery,Delivered
+10330,2025-02-11,Naksh Narang,Kumbakonam,South,Home & Kitchen,Mixer,2,3082,10,5547.6,4288.98,1258.62,Debit Card,Delivered
+10331,2025-09-24,Saksham Merchant,New Delhi,South,Fashion,Shoes,7,8912,0,62384.0,45717.46,16666.54,UPI,Returned
+10332,2025-05-24,Falak Shankar,Dehradun,North,Office Supplies,Office Chair,4,2051,15,6973.4,4027.24,2946.16,UPI,Delivered
+10333,2025-03-28,Wriddhish Sem,Nizamabad,Central,Fashion,Jeans,4,13995,15,47583.0,30952.97,16630.03,Net Banking,Delivered
+10334,2025-04-05,Wridesh Mahal,Ulhasnagar,East,Electronics,Laptop,2,3739,15,6356.3,4884.88,1471.42,UPI,Delivered
+10335,2026-02-09,Vamakshi Nagy,Thrissur,West,Office Supplies,Notebook,3,9902,15,25250.1,19489.42,5760.68,UPI,Delivered
+10336,2026-04-02,Jason Deo,Saharsa,South,Office Supplies,Printer,6,4017,5,22896.9,14293.28,8603.62,UPI,Delivered
+10337,2026-05-06,Ojasvi Koshy,Raiganj,North,Sports,Football,5,8673,15,36860.25,29058.79,7801.46,UPI,Delivered
+10338,2025-01-20,Ekaja Parekh,Ratlam,West,Fashion,Jacket,4,11029,20,35292.8,21785.18,13507.62,Debit Card,Delivered
+10339,2025-11-23,Pahal Menon,Saharsa,Central,Office Supplies,Pen Set,6,6863,10,37060.2,22182.39,14877.81,Credit Card,Delivered
+10340,2025-08-27,Vritti Garg,Pune,South,Home & Kitchen,Mixer,8,9174,10,66052.8,50005.1,16047.7,UPI,Delivered
+10341,2026-02-02,Patrick Samra,Bhopal,East,Fashion,Shoes,1,13018,5,12367.1,8724.21,3642.89,Credit Card,Delivered
+10342,2025-12-27,Qadim Randhawa,Satara,Central,Sports,Yoga Mat,6,10192,0,61152.0,45248.34,15903.66,Net Banking,Delivered
+10343,2025-02-27,Brinda Taneja,Srikakulam,South,Fashion,Jacket,5,3376,15,14348.0,8038.47,6309.53,Net Banking,Delivered
+10344,2025-05-14,Naksh Kumar,Bidhannagar,East,Sports,Dumbbell Set,1,5935,20,4748.0,2869.67,1878.33,Credit Card,Cancelled
+10345,2025-05-26,Kalpit Keer,Vijayanagaram,North,Home & Kitchen,Mixer,1,2920,20,2336.0,1729.27,606.73,Net Banking,Cancelled
+10346,2025-11-27,Maya Bhatia,Madurai,South,Electronics,Headphones,7,10101,0,70707.0,45314.1,25392.9,Credit Card,Delivered
+10347,2026-01-01,Baghyawati Bava,Berhampur,South,Office Supplies,Desk Organizer,6,3354,20,16099.2,11869.32,4229.88,Net Banking,Delivered
+10348,2026-02-05,Isaiah Lad,Lucknow,Central,Office Supplies,Pen Set,5,2586,5,12283.5,9173.13,3110.37,UPI,Delivered
+10349,2026-05-24,Lekha Dora,Tadepalligudem,South,Home & Kitchen,Lamp,4,10979,20,35132.8,20310.61,14822.19,Debit Card,Delivered
+10350,2025-12-10,Oni Nadig,Haridwar,West,Fashion,Shoes,6,3250,0,19500.0,15051.05,4448.95,UPI,Delivered
+10351,2025-02-19,Balvan Korpal,Amritsar,West,Fashion,T-Shirt,6,4705,0,28230.0,21017.56,7212.44,Cash on Delivery,Delivered
+10352,2026-01-20,Gaurang Bhasin,Munger,North,Fashion,Jacket,8,14946,15,101632.8,65536.12,36096.68,Cash on Delivery,Delivered
+10353,2025-02-04,Hemangini Golla,Tumkur,East,Sports,Football,3,7893,0,23679.0,18132.96,5546.04,UPI,Delivered
+10354,2025-03-18,Chaaya Dara,Hospet,Central,Electronics,Laptop,6,3287,15,16763.7,9948.32,6815.38,UPI,Delivered
+10355,2026-03-21,Janya Bora,Thrissur,South,Sports,Dumbbell Set,1,7566,5,7187.7,5131.84,2055.86,UPI,Delivered
+10356,2025-09-29,Isha Chana,Shimla,East,Fashion,Jeans,7,11922,20,66763.2,49735.27,17027.93,Debit Card,Delivered
+10357,2026-03-14,Arin Gole,Jaipur,North,Electronics,Smartwatch,8,3016,0,24128.0,15621.04,8506.96,Debit Card,Delivered
+10358,2025-10-26,Viraj Kata,Tiruchirappalli,North,Sports,Dumbbell Set,4,2089,0,8356.0,5062.71,3293.29,Cash on Delivery,Delivered
+10359,2026-02-01,Kalpit Samra,Avadi,South,Home & Kitchen,Chair,8,8513,10,61293.6,35219.73,26073.87,Debit Card,Cancelled
+10360,2025-09-27,Maya Sethi,Sasaram,South,Home & Kitchen,Cookware Set,8,1231,10,8863.2,5927.09,2936.11,Debit Card,Delivered
+10361,2026-02-28,Onveer Bhat,Siliguri,Central,Fashion,T-Shirt,2,11446,10,20602.8,15827.25,4775.55,Credit Card,Delivered
+10362,2025-08-30,Warda Upadhyay,Pali,West,Office Supplies,Office Chair,7,9273,15,55174.35,38877.66,16296.69,Debit Card,Delivered
+10363,2025-06-21,Inaya Bahl,Avadi,South,Electronics,Tablet,3,2470,15,6298.5,3758.17,2540.33,Credit Card,Delivered
+10364,2025-09-22,Eesha Parmar,Firozabad,East,Office Supplies,Notebook,7,3808,5,25323.2,19630.78,5692.42,UPI,Delivered
+10365,2025-01-13,Karan Trivedi,Chandrapur,Central,Sports,Dumbbell Set,6,14534,10,78483.6,54178.47,24305.13,Net Banking,Delivered
+10366,2025-04-13,Oeshi Garde,Indore,North,Office Supplies,Notebook,7,2951,5,19624.15,13795.39,5828.76,Net Banking,Delivered
+10367,2026-05-13,Faras Doshi,Allahabad,Central,Home & Kitchen,Lamp,6,14883,15,75903.3,47160.0,28743.3,Net Banking,Delivered
+10368,2026-02-16,Harrison Puri,Bhubaneswar,North,Fashion,Shoes,7,2856,20,15993.6,11424.82,4568.78,Cash on Delivery,Cancelled
+10369,2026-01-17,Yatan Solanki,Nangloi Jat,North,Home & Kitchen,Cookware Set,1,12718,15,10810.3,8633.38,2176.92,Debit Card,Delivered
+10370,2025-04-11,Ikbal Deol,Madhyamgram,South,Home & Kitchen,Water Bottle,5,14309,15,60813.25,47539.14,13274.11,Credit Card,Delivered
+10371,2025-04-02,Bhavini Venkatesh,Rajahmundry,South,Office Supplies,Pen Set,5,12440,15,52870.0,37714.52,15155.48,Cash on Delivery,Delivered
+10372,2025-06-12,Tarak Varma,Visakhapatnam,North,Office Supplies,Desk Organizer,6,13951,0,83706.0,57683.71,26022.29,Debit Card,Delivered
+10373,2025-07-25,Nidhi Pai,Berhampore,North,Office Supplies,Printer,1,3346,5,3178.7,2499.41,679.29,Credit Card,Delivered
+10374,2026-06-02,Balvan Rout,Tadepalligudem,West,Electronics,Headphones,4,4988,10,17956.8,13868.88,4087.92,UPI,Delivered
+10375,2026-05-01,Watika Keer,Hyderabad,Central,Fashion,Shoes,8,10232,15,69577.6,41603.76,27973.84,Net Banking,Delivered
+10376,2025-06-16,Mason Natarajan,Bathinda,Central,Fashion,Shoes,2,5170,0,10340.0,6766.21,3573.79,Credit Card,Cancelled
+10377,2025-01-10,Anirudh Patil,Ghaziabad,West,Fashion,Jeans,5,11175,15,47493.75,32703.53,14790.22,Credit Card,Delivered
+10378,2025-11-09,Prisha Padmanabhan,Thiruvananthapuram,East,Sports,Cricket Bat,4,4635,20,14832.0,11381.68,3450.32,Cash on Delivery,Cancelled
+10379,2026-06-18,Raghav Sani,Asansol,Central,Home & Kitchen,Chair,5,4075,15,17318.75,10938.16,6380.59,Cash on Delivery,Delivered
+10380,2025-11-02,Saumya Swaminathan,Bathinda,North,Electronics,Tablet,6,9698,20,46550.4,33257.63,13292.77,Cash on Delivery,Delivered
+10381,2026-06-14,Udyati Mohanty,Aurangabad,South,Home & Kitchen,Water Bottle,5,4778,10,21501.0,12919.03,8581.97,UPI,Delivered
+10382,2026-05-25,Tanish Kapoor,Kochi,East,Sports,Dumbbell Set,6,11653,5,66422.1,49467.62,16954.48,Debit Card,Cancelled
+10383,2025-12-18,Janaki Issac,Pondicherry,South,Office Supplies,Desk Organizer,1,10052,20,8041.6,6194.64,1846.96,Net Banking,Delivered
+10384,2025-07-05,Kamya Deshmukh,Guna,East,Office Supplies,Pen Set,5,14351,5,68167.25,52964.08,15203.17,UPI,Delivered
+10385,2025-08-16,Yoshita Varkey,Anantapuram,East,Home & Kitchen,Lamp,3,11636,10,31417.2,22830.8,8586.4,Credit Card,Delivered
+10386,2026-04-20,Lakshit Dixit,Danapur,North,Home & Kitchen,Chair,6,6589,10,35580.6,25194.77,10385.83,Cash on Delivery,Delivered
+10387,2026-01-26,Xalak Mistry,Bokaro,Central,Sports,Sports Shoes,2,8236,5,15648.4,10721.17,4927.23,Debit Card,Delivered
+10388,2026-04-14,Aachal Sachdev,Dibrugarh,South,Fashion,Jeans,4,6114,15,20787.6,16973.94,3813.66,Debit Card,Cancelled
+10389,2025-03-01,Banjeet Sarin,Gaya,North,Fashion,T-Shirt,8,5949,5,45212.4,28692.77,16519.63,Cash on Delivery,Delivered
+10390,2026-03-21,Urishilla Saha,Mehsana,West,Fashion,Backpack,3,8521,0,25563.0,14952.81,10610.19,Cash on Delivery,Delivered
+10391,2026-01-18,Chavvi Bhavsar,Haldia,North,Office Supplies,Desk Organizer,1,1118,20,894.4,540.08,354.32,Debit Card,Delivered
+10392,2025-09-12,Suhani Bajwa,Ujjain,South,Sports,Football,1,11587,0,11587.0,8333.43,3253.57,Debit Card,Delivered
+10393,2025-11-02,Jeremiah Khurana,Vellore,East,Electronics,Smartwatch,5,3236,0,16180.0,12498.04,3681.96,Cash on Delivery,Delivered
+10394,2026-05-17,Anvi Doctor,Guna,East,Sports,Sports Shoes,6,7605,5,43348.5,27853.05,15495.45,Credit Card,Delivered
+10395,2025-01-23,Jeevika Bhavsar,Gudivada,Central,Office Supplies,Notebook,4,4175,5,15865.0,9630.39,6234.61,Net Banking,Delivered
+10396,2025-02-19,Zaid Balay,Haridwar,Central,Home & Kitchen,Mixer,7,14861,10,93624.3,70989.45,22634.85,UPI,Delivered
+10397,2025-09-16,Rachit Chander,Coimbatore,West,Electronics,Laptop,2,7328,15,12457.6,8130.68,4326.92,Credit Card,Delivered
+10398,2025-10-04,Urmi Swaminathan,Guntakal,Central,Electronics,Headphones,7,11340,0,79380.0,57857.73,21522.27,Net Banking,Delivered
+10399,2026-05-25,Tanmayi Bhardwaj,Tirupati,South,Office Supplies,Notebook,2,5131,0,10262.0,7818.47,2443.53,Net Banking,Delivered
+10400,2025-02-10,Chaaya Arya,Thanjavur,Central,Home & Kitchen,Lamp,4,6364,15,21637.6,13626.17,8011.43,Cash on Delivery,Cancelled
+10401,2025-04-24,Oscar Verma,Miryalaguda,Central,Office Supplies,Pen Set,4,544,0,2176.0,1591.4,584.6,Cash on Delivery,Delivered
+10402,2025-08-25,Gautam Swaminathan,Hazaribagh,West,Electronics,Tablet,2,12354,0,24708.0,19625.33,5082.67,Debit Card,Delivered
+10403,2026-01-04,Kashvi Chad,Mango,East,Electronics,Laptop,3,14821,0,44463.0,34685.9,9777.1,Cash on Delivery,Delivered
+10404,2025-06-24,Gunbir Hegde,Chandrapur,East,Electronics,Laptop,1,14459,5,13736.05,10015.03,3721.02,Debit Card,Cancelled
+10405,2026-02-15,Hemal Date,Raurkela Industrial Township,West,Sports,Yoga Mat,2,6605,10,11889.0,7125.97,4763.03,Cash on Delivery,Delivered
+10406,2025-03-02,Anvi Savant,Srikakulam,South,Office Supplies,Desk Organizer,7,11130,5,74014.5,42967.29,31047.21,UPI,Delivered
+10407,2026-01-03,Damyanti Bal,Jamnagar,Central,Sports,Dumbbell Set,8,3469,20,22201.6,14487.27,7714.33,UPI,Cancelled
+10408,2025-03-06,Samaksh Khalsa,Kakinada,East,Fashion,Jacket,8,2350,15,15980.0,10690.39,5289.61,Debit Card,Delivered
+10409,2025-04-08,Simon Gole,Kirari Suleman Nagar,West,Sports,Sports Shoes,4,11474,10,41306.4,28507.9,12798.5,Credit Card,Delivered
+10410,2026-04-26,Charita Gala,Raiganj,West,Office Supplies,Printer,1,690,5,655.5,450.0,205.5,Credit Card,Delivered
+10411,2025-08-17,Upadhriti Chandran,Dehri,Central,Office Supplies,Pen Set,4,5921,10,21315.6,12013.36,9302.24,Cash on Delivery,Delivered
+10412,2026-05-26,Aahana Bumb,Ratlam,West,Fashion,T-Shirt,8,7777,20,49772.8,33396.88,16375.92,Debit Card,Delivered
+10413,2025-01-01,Jeevika Sharma,Vadodara,North,Office Supplies,Notebook,2,7109,15,12085.3,6763.84,5321.46,Net Banking,Returned
+10414,2026-01-08,Falguni Khosla,Nashik,North,Home & Kitchen,Lamp,4,11224,15,38161.6,30780.99,7380.61,Credit Card,Delivered
+10415,2025-04-27,Dipta Oommen,Vasai-Virar,North,Home & Kitchen,Lamp,8,12241,10,88135.2,65510.6,22624.6,Credit Card,Delivered
+10416,2025-06-18,Tejas Lad,Khammam,West,Home & Kitchen,Water Bottle,6,12003,0,72018.0,40500.05,31517.95,Credit Card,Delivered
+10417,2026-02-07,Hemani Jha,Bhusawal,South,Office Supplies,Notebook,5,10508,5,49913.0,29979.58,19933.42,Cash on Delivery,Delivered
+10418,2025-05-07,Nilima Bhagat,Suryapet,West,Fashion,Shoes,2,12905,15,21938.5,12341.62,9596.88,Cash on Delivery,Delivered
+10419,2026-03-20,Michael Vohra,Tinsukia,Central,Sports,Football,8,571,20,3654.4,2736.33,918.07,Cash on Delivery,Cancelled
+10420,2025-11-26,Shravya Tailor,Mahbubnagar,Central,Fashion,Backpack,3,12468,5,35533.8,20537.1,14996.7,Cash on Delivery,Delivered
+10421,2026-04-09,Lipika Misra,Ujjain,South,Sports,Football,5,7018,10,31581.0,25644.81,5936.19,Credit Card,Delivered
+10422,2025-07-25,Suhani Baral,Shimla,South,Sports,Yoga Mat,6,12163,20,58382.4,42081.89,16300.51,Net Banking,Delivered
+10423,2025-11-27,Reva Dasgupta,Vijayawada,North,Home & Kitchen,Cookware Set,3,8755,20,21012.0,15495.6,5516.4,Debit Card,Delivered
+10424,2026-03-09,Warjas Karnik,Raebareli,North,Sports,Sports Shoes,7,11546,20,64657.6,40553.28,24104.32,Net Banking,Delivered
+10425,2025-06-14,Krish Borah,Secunderabad,East,Office Supplies,Printer,1,11481,0,11481.0,6934.22,4546.78,Debit Card,Delivered
+10426,2026-04-09,Jonathan Sethi,Sri Ganganagar,North,Electronics,Headphones,4,12846,20,41107.2,22967.53,18139.67,Net Banking,Cancelled
+10427,2025-10-22,Jack Dua,Sambhal,North,Sports,Football,7,4392,20,24595.2,18735.71,5859.49,Cash on Delivery,Delivered
+10428,2026-03-30,Samuel Sant,New Delhi,South,Home & Kitchen,Lamp,1,712,10,640.8,387.58,253.22,Debit Card,Delivered
+10429,2025-07-01,Naksh Natt,Medininagar,North,Sports,Sports Shoes,4,13216,5,50220.8,31610.38,18610.42,Credit Card,Returned
+10430,2025-09-28,Abeer Wali,Anantapuram,South,Sports,Cricket Bat,7,1165,15,6931.75,4334.84,2596.91,Credit Card,Delivered
+10431,2025-11-27,Wyatt Gokhale,Cuttack,Central,Home & Kitchen,Mixer,6,8140,5,46398.0,26019.25,20378.75,UPI,Delivered
+10432,2025-03-16,Qasim Deo,Raichur,East,Sports,Yoga Mat,8,13441,20,86022.4,60090.37,25932.03,Net Banking,Delivered
+10433,2026-02-18,Vrinda Nagarajan,Chennai,North,Fashion,Backpack,2,13382,20,21411.2,12697.48,8713.72,Debit Card,Delivered
+10434,2026-05-02,Finn Lal,Pune,Central,Fashion,Shoes,6,6411,10,34619.4,21082.53,13536.87,UPI,Delivered
+10435,2025-09-07,Ira Shroff,Suryapet,North,Home & Kitchen,Chair,4,11022,20,35270.4,28146.62,7123.78,Debit Card,Delivered
+10436,2026-06-14,Lipika Rai,Amritsar,East,Electronics,Smartwatch,5,9351,10,42079.5,23424.42,18655.08,Net Banking,Delivered
+10437,2025-03-26,Zilmil Mannan,Bidhannagar,North,Office Supplies,Desk Organizer,1,5356,5,5088.2,3238.56,1849.64,Credit Card,Returned
+10438,2025-08-07,Upadhriti Tara,Hyderabad,West,Sports,Sports Shoes,1,10771,0,10771.0,6537.04,4233.96,UPI,Delivered
+10439,2025-02-08,Geetika Badami,Dhule,North,Office Supplies,Notebook,3,889,15,2266.95,1685.6,581.35,UPI,Delivered
+10440,2026-02-22,Aarnav Mittal,Ludhiana,West,Home & Kitchen,Lamp,2,9920,5,18848.0,15002.37,3845.63,Cash on Delivery,Delivered
+10441,2025-03-06,Eesha Vala,Ranchi,Central,Office Supplies,Pen Set,1,6881,0,6881.0,4778.2,2102.8,UPI,Delivered
+10442,2025-10-16,Ansh Dubey,Etawah,West,Electronics,Headphones,2,5248,10,9446.4,6742.58,2703.82,Cash on Delivery,Delivered
+10443,2026-02-05,Geetika Ram,Kurnool,Central,Electronics,Smartwatch,3,9240,5,26334.0,15453.4,10880.6,Debit Card,Returned
+10444,2025-05-25,Shivani Balay,Loni,North,Fashion,Shoes,6,682,20,3273.6,2573.66,699.94,UPI,Delivered
+10445,2025-12-19,Harini Dewan,Guntur,South,Sports,Dumbbell Set,2,5492,5,10434.8,7847.39,2587.41,Cash on Delivery,Cancelled
+10446,2025-09-16,Chaman Malhotra,Dibrugarh,South,Sports,Football,3,3514,5,10014.9,7176.27,2838.63,UPI,Delivered
+10447,2025-03-10,Victor Parekh,Eluru,East,Sports,Cricket Bat,8,11062,20,70796.8,40336.41,30460.39,UPI,Delivered
+10448,2025-08-29,Bhavna Dutta,Bhiwandi,North,Sports,Dumbbell Set,6,6351,5,36200.7,26471.75,9728.95,Debit Card,Delivered
+10449,2025-11-10,Veda Bail,Bettiah,Central,Fashion,Shoes,8,7883,10,56757.6,40661.85,16095.75,Credit Card,Delivered
+10450,2025-08-15,Janaki Peri,Davanagere,West,Home & Kitchen,Water Bottle,7,3262,0,22834.0,14489.73,8344.27,Debit Card,Delivered
+10451,2025-11-09,Chaman Sandhu,Jhansi,West,Fashion,Shoes,8,8083,15,54964.4,35554.28,19410.12,Net Banking,Delivered
+10452,2025-07-21,Sachi Nagar,Malda,East,Sports,Cricket Bat,5,14569,5,69202.75,54715.17,14487.58,UPI,Delivered
+10453,2025-08-06,Onveer Sha,Ulhasnagar,North,Electronics,Tablet,1,13814,20,11051.2,7805.5,3245.7,Net Banking,Delivered
+10454,2025-10-25,Teerth Mallick,Nagpur,South,Sports,Dumbbell Set,3,6493,15,16557.15,10104.71,6452.44,Cash on Delivery,Delivered
+10455,2025-06-19,Pooja Sandal,Bijapur,Central,Electronics,Smartwatch,6,8727,0,52362.0,38167.88,14194.12,Credit Card,Delivered
+10456,2025-02-11,Dhruv Shere,Kottayam,South,Fashion,Backpack,3,12557,15,32020.35,25730.83,6289.52,Cash on Delivery,Delivered
+10457,2026-01-05,Gayathri Chander,New Delhi,West,Home & Kitchen,Water Bottle,4,1201,5,4563.8,3148.24,1415.56,Cash on Delivery,Cancelled
+10458,2025-10-08,Devansh Dhaliwal,Shahjahanpur,East,Electronics,Laptop,6,2191,20,10516.8,7583.28,2933.52,Net Banking,Delivered
+10459,2025-03-21,Zansi Acharya,Barasat,Central,Fashion,Jacket,7,6485,20,36316.0,26379.97,9936.03,Debit Card,Delivered
+10460,2026-05-09,Vincent Behl,Dhule,Central,Fashion,Backpack,7,6281,10,39570.3,26965.28,12605.02,UPI,Delivered
+10461,2025-10-15,Tanvi Parikh,South Dumdum,South,Fashion,Jacket,3,4268,0,12804.0,8821.01,3982.99,Credit Card,Delivered
+10462,2025-12-05,Nidra Pai,Narasaraopet,North,Home & Kitchen,Lamp,2,11331,5,21528.9,14250.96,7277.94,Cash on Delivery,Delivered
+10463,2025-02-14,Vasatika Mital,Panihati,South,Office Supplies,Printer,3,11104,15,28315.2,15744.96,12570.24,Net Banking,Delivered
+10464,2025-09-22,Peter Khare,Kumbakonam,South,Fashion,Backpack,1,9876,5,9382.2,5301.85,4080.35,Net Banking,Returned
+10465,2025-08-10,Bimala Uppal,Siwan,West,Sports,Sports Shoes,1,14893,10,13403.7,10800.15,2603.55,Net Banking,Returned
+10466,2025-07-06,Bachittar Ravi,Salem,Central,Office Supplies,Printer,4,14104,15,47953.6,34153.82,13799.78,Net Banking,Delivered
+10467,2025-04-22,Hemal Nigam,Panvel,North,Home & Kitchen,Chair,2,4265,15,7250.5,4742.37,2508.13,Credit Card,Delivered
+10468,2025-02-09,Chakrika Basak,Bihar Sharif,Central,Sports,Dumbbell Set,3,10420,0,31260.0,18690.48,12569.52,Net Banking,Delivered
+10469,2026-03-18,Jackson Taneja,Malegaon,Central,Electronics,Smartwatch,3,10387,20,24928.8,19280.7,5648.1,Cash on Delivery,Delivered
+10470,2026-01-26,Fitan Patel,Mathura,East,Electronics,Tablet,7,4259,15,25341.05,19339.78,6001.27,Net Banking,Delivered
+10471,2025-08-27,Ekalinga Bala,Karaikudi,North,Sports,Cricket Bat,7,2693,10,16965.9,11516.93,5448.97,Debit Card,Delivered
+10472,2025-01-08,Baljiwan Sane,Sambalpur,Central,Sports,Dumbbell Set,5,3596,0,17980.0,13331.63,4648.37,Net Banking,Delivered
+10473,2025-04-20,Fiyaz Lanka,Meerut,South,Electronics,Smartwatch,4,11768,10,42364.8,27977.21,14387.59,Cash on Delivery,Delivered
+10474,2026-02-11,Abeer Pillai,Imphal,South,Home & Kitchen,Water Bottle,7,9751,10,61431.3,43936.14,17495.16,Cash on Delivery,Delivered
+10475,2025-09-17,Gagan Ravel,Silchar,East,Sports,Dumbbell Set,3,6565,20,15756.0,11026.46,4729.54,Net Banking,Delivered
+10476,2025-06-15,Kashvi Kashyap,Raebareli,North,Office Supplies,Printer,2,12752,5,24228.8,16247.36,7981.44,Credit Card,Delivered
+10477,2025-01-06,Tamanna Dubey,Tirunelveli,North,Home & Kitchen,Lamp,1,3133,15,2663.05,2158.23,504.82,Credit Card,Delivered
+10478,2025-03-23,Krisha Hayre,Udaipur,Central,Sports,Dumbbell Set,2,1549,10,2788.2,1700.46,1087.74,UPI,Delivered
+10479,2025-06-29,Finn Bahri,Jamalpur,West,Office Supplies,Office Chair,5,12158,20,48632.0,27502.13,21129.87,Cash on Delivery,Delivered
+10480,2025-08-26,Indali Munshi,Visakhapatnam,Central,Sports,Yoga Mat,4,1050,20,3360.0,2311.17,1048.83,Credit Card,Delivered
+10481,2026-02-14,Madhav Bawa,Aizawl,East,Home & Kitchen,Cookware Set,1,3079,0,3079.0,2522.13,556.87,Cash on Delivery,Delivered
+10482,2025-10-19,Harinakshi Hans,Nagercoil,Central,Fashion,Backpack,1,12573,0,12573.0,10035.49,2537.51,Net Banking,Delivered
+10483,2025-09-25,Yuvraj Seth,Bhopal,South,Home & Kitchen,Cookware Set,4,7950,15,27030.0,19062.23,7967.77,Cash on Delivery,Delivered
+10484,2025-09-21,Onkar Dey,Sambhal,Central,Sports,Cricket Bat,5,6070,0,30350.0,23272.21,7077.79,Net Banking,Delivered
+10485,2026-04-15,Rishi Kashyap,Varanasi,West,Office Supplies,Desk Organizer,8,13115,5,99674.0,75205.81,24468.19,Net Banking,Cancelled
+10486,2025-08-14,Ekani Patel,Satna,South,Office Supplies,Notebook,5,1606,15,6825.5,4921.79,1903.71,Debit Card,Delivered
+10487,2025-04-06,Amol Sant,Kanpur,West,Home & Kitchen,Lamp,1,11982,10,10783.8,6653.92,4129.88,Debit Card,Delivered
+10488,2025-10-03,Amara Lall,Kulti,South,Fashion,Jacket,6,6292,5,35864.4,28385.43,7478.97,Credit Card,Delivered
+10489,2025-07-27,Kalpit Mital,Chennai,South,Fashion,Jeans,4,14799,10,53276.4,32276.45,20999.95,Net Banking,Delivered
+10490,2025-02-13,Shivani Dugar,New Delhi,West,Electronics,Laptop,2,11572,15,19672.4,14080.19,5592.21,Debit Card,Delivered
+10491,2026-06-08,Rudra Jaggi,Barasat,East,Office Supplies,Office Chair,5,8541,5,40569.75,33096.26,7473.49,Cash on Delivery,Delivered
+10492,2025-02-03,Shravya Mitra,Bhimavaram,Central,Sports,Football,1,9113,15,7746.05,5260.7,2485.35,Debit Card,Delivered
+10493,2025-01-09,Isaac Saha,Asansol,North,Fashion,Jacket,2,11940,20,19104.0,12880.28,6223.72,Credit Card,Delivered
+10494,2025-09-27,Unnati Merchant,Thrissur,South,Electronics,Headphones,6,10539,10,56910.6,34176.59,22734.01,Debit Card,Delivered
+10495,2026-03-06,Vedant Brahmbhatt,Davanagere,East,Sports,Yoga Mat,6,3513,15,17916.3,11904.75,6011.55,Debit Card,Cancelled
+10496,2025-08-23,Lajita Mistry,Amroha,North,Home & Kitchen,Chair,3,9861,5,28103.85,22887.88,5215.97,Debit Card,Delivered
+10497,2025-06-03,Om Patil,Coimbatore,West,Sports,Dumbbell Set,7,3712,5,24684.8,18908.81,5775.99,UPI,Delivered
+10498,2025-02-18,Om Muni,Rohtak,West,Office Supplies,Printer,6,13366,15,68166.6,43013.75,25152.85,UPI,Delivered
+10499,2025-12-09,Bimala Din,Guntur,East,Electronics,Smartphone,5,8307,0,41535.0,27889.12,13645.88,Debit Card,Delivered
+10500,2025-07-23,Mason Mann,Guna,Central,Sports,Yoga Mat,6,824,15,4202.4,2448.88,1753.52,Net Banking,Delivered
+10501,2026-05-15,Jacob Sundaram,Bhalswa Jahangir Pur,West,Sports,Football,5,6318,10,28431.0,20804.73,7626.27,UPI,Delivered
+10502,2025-12-12,Jack Gala,Kochi,West,Home & Kitchen,Chair,3,14725,5,41966.25,30339.78,11626.47,Net Banking,Delivered
+10503,2025-10-26,Peter Mistry,Bhavnagar,East,Electronics,Laptop,3,6129,5,17467.65,11085.67,6381.98,Net Banking,Delivered
+10504,2026-04-07,Joshua Ray,Proddatur,West,Home & Kitchen,Chair,6,12753,20,61214.4,42277.89,18936.51,Credit Card,Delivered
+10505,2025-03-23,Gopal Nori,Nagaon,South,Electronics,Smartphone,4,11346,10,40845.6,32836.52,8009.08,Credit Card,Delivered
+10506,2026-02-11,Ridhi Ratta,Ratlam,Central,Electronics,Laptop,8,9485,0,75880.0,42274.15,33605.85,UPI,Delivered
+10507,2025-09-11,Warinder Jain,Delhi,East,Sports,Football,2,11228,15,19087.6,12092.57,6995.03,Cash on Delivery,Delivered
+10508,2025-11-30,Anika Muni,Jhansi,West,Fashion,Backpack,3,968,0,2904.0,2117.48,786.52,Cash on Delivery,Returned
+10509,2026-04-13,Janya Dash,Proddatur,Central,Sports,Yoga Mat,8,2713,20,17363.2,10379.72,6983.48,Cash on Delivery,Delivered
+10510,2025-04-02,Devansh Dar,Nanded,West,Sports,Yoga Mat,6,8391,20,40276.8,24622.2,15654.6,Debit Card,Delivered
+10511,2025-05-20,Mohammed Ramachandran,Mehsana,East,Home & Kitchen,Cookware Set,5,672,0,3360.0,2322.75,1037.25,Debit Card,Delivered
+10512,2025-10-27,Jasmit Muni,Madurai,Central,Electronics,Smartwatch,8,5408,0,43264.0,32741.53,10522.47,Credit Card,Delivered
+10513,2025-09-13,Wriddhish Bera,Farrukhabad,South,Sports,Yoga Mat,4,7245,20,23184.0,15487.35,7696.65,Cash on Delivery,Delivered
+10514,2025-10-06,Chakrika Saxena,Nashik,East,Fashion,Shoes,2,7417,5,14092.3,9716.43,4375.87,Net Banking,Delivered
+10515,2026-04-12,Onkar De,Malda,Central,Office Supplies,Printer,2,3488,5,6627.2,4163.15,2464.05,Cash on Delivery,Delivered
+10516,2025-01-23,Unni Patla,Aurangabad,South,Sports,Dumbbell Set,4,5753,0,23012.0,13601.94,9410.06,UPI,Delivered
+10517,2026-05-21,Harsh Nadkarni,Cuttack,South,Fashion,Jacket,1,4314,0,4314.0,2548.21,1765.79,Debit Card,Delivered
+10518,2025-05-30,Ishani Nagarajan,Siliguri,North,Office Supplies,Pen Set,8,11918,0,95344.0,60940.75,34403.25,Debit Card,Delivered
+10519,2025-09-14,Ojas Dhawan,New Delhi,West,Electronics,Tablet,8,3475,5,26410.0,20912.46,5497.54,UPI,Delivered
+10520,2025-04-07,Aarnav Rao,Dibrugarh,Central,Fashion,Jacket,8,4549,0,36392.0,21972.71,14419.29,Credit Card,Delivered
+10521,2026-06-18,Urvashi Vohra,Begusarai,North,Home & Kitchen,Water Bottle,3,10808,0,32424.0,24352.88,8071.12,Debit Card,Delivered
+10522,2025-08-30,Timothy Sampath,Aurangabad,West,Home & Kitchen,Cookware Set,6,1353,5,7712.1,6268.27,1443.83,Debit Card,Delivered
+10523,2025-02-13,Ucchal Keer,Panchkula,Central,Home & Kitchen,Lamp,2,6984,5,13269.6,7330.27,5939.33,Cash on Delivery,Delivered
+10524,2025-12-13,Nitesh Handa,Munger,North,Fashion,Shoes,2,4575,5,8692.5,5954.17,2738.33,UPI,Delivered
+10525,2025-12-22,Joshua Amble,Khora ,West,Fashion,Backpack,2,2561,15,4353.7,2668.04,1685.66,Credit Card,Delivered
+10526,2026-03-25,Chasmum Sule,Bongaigaon,Central,Office Supplies,Pen Set,3,4607,0,13821.0,9412.54,4408.46,Debit Card,Delivered
+10527,2026-04-25,Turvi Kaul,Proddatur,East,Office Supplies,Printer,3,9406,10,25396.2,16187.38,9208.82,Net Banking,Cancelled
+10528,2025-09-27,Balvan Parmar,Satna,Central,Sports,Football,2,9202,5,17483.8,11737.46,5746.34,Debit Card,Delivered
+10529,2026-01-08,Om Nadkarni,Tiruppur,Central,Sports,Dumbbell Set,3,14965,0,44895.0,32204.46,12690.54,Credit Card,Delivered
+10530,2025-06-07,Tanish Mukhopadhyay,Thane,Central,Electronics,Tablet,7,3610,20,20216.0,14848.06,5367.94,Debit Card,Delivered
+10531,2025-05-13,Kevin Chandran,Sagar,South,Home & Kitchen,Mixer,2,9072,0,18144.0,10193.66,7950.34,UPI,Delivered
+10532,2026-02-02,Lipika Kata,Guwahati,West,Office Supplies,Printer,2,1021,20,1633.6,1181.54,452.06,Net Banking,Delivered
+10533,2025-03-14,Lavanya Baral,Hospet,North,Sports,Yoga Mat,1,6502,5,6176.9,4407.88,1769.02,Credit Card,Delivered
+10534,2026-03-02,Nicholas Dube,Ahmedabad,East,Electronics,Smartwatch,1,6413,20,5130.4,3851.59,1278.81,UPI,Delivered
+10535,2025-03-21,Chanchal Sharma,Gaya,South,Home & Kitchen,Lamp,1,12530,0,12530.0,9714.55,2815.45,Net Banking,Delivered
+10536,2025-09-12,Charvi Randhawa,Hyderabad,Central,Fashion,Backpack,7,3604,5,23966.6,16586.61,7379.99,Credit Card,Delivered
+10537,2026-04-15,Maya Wable,Ahmedabad,West,Sports,Dumbbell Set,2,13054,20,20886.4,13506.19,7380.21,UPI,Delivered
+10538,2026-03-30,Samar Misra,Tiruchirappalli,East,Fashion,Backpack,7,8768,10,55238.4,40187.79,15050.61,Debit Card,Delivered
+10539,2025-11-28,Faqid Babu,Giridih,Central,Home & Kitchen,Water Bottle,7,13020,15,77469.0,59888.33,17580.67,Credit Card,Delivered
+10540,2026-02-11,Gagan Bhardwaj,Mysore,North,Fashion,Jacket,5,6398,15,27191.5,18240.74,8950.76,UPI,Returned
+10541,2025-08-16,Bakhshi Bora,Kulti,South,Sports,Cricket Bat,3,5445,0,16335.0,10308.86,6026.14,Debit Card,Delivered
+10542,2025-06-09,Krisha Sood,Navi Mumbai,South,Home & Kitchen,Lamp,3,2044,0,6132.0,4134.81,1997.19,Debit Card,Delivered
+10543,2026-02-14,Jairaj Bhatnagar,Dehradun,Central,Sports,Football,4,4698,10,16912.8,9721.72,7191.08,Credit Card,Delivered
+10544,2025-04-08,Qadim Nair,Tirunelveli,Central,Home & Kitchen,Chair,3,8499,20,20397.6,15732.04,4665.56,Debit Card,Delivered
+10545,2025-12-09,Fitan Chand,Hajipur,East,Sports,Dumbbell Set,2,13281,0,26562.0,21220.52,5341.48,Cash on Delivery,Delivered
+10546,2026-06-21,Wazir Deep,Bijapur,North,Electronics,Smartphone,1,10885,15,9252.25,5223.95,4028.3,Debit Card,Delivered
+10547,2026-02-07,Karan Goyal,Malegaon,West,Fashion,Shoes,4,3009,0,12036.0,8808.93,3227.07,Net Banking,Delivered
+10548,2025-12-11,Chakradev Srivastava,Bilaspur,North,Electronics,Smartphone,7,5247,15,31219.65,18418.45,12801.2,Cash on Delivery,Delivered
+10549,2026-03-21,Yoshita Sarraf,Ambarnath,South,Electronics,Tablet,7,4801,0,33607.0,22100.04,11506.96,Credit Card,Delivered
+10550,2026-06-21,Januja Bava,Bathinda,South,Fashion,Jacket,7,11186,20,62641.6,37769.55,24872.05,Credit Card,Delivered
+10551,2025-12-23,Ekta Srinivas,Mumbai,South,Office Supplies,Pen Set,2,2343,15,3983.1,2646.2,1336.9,Debit Card,Delivered
+10552,2026-03-29,Faraj Som,Bhimavaram,Central,Electronics,Headphones,3,6229,20,14949.6,11538.52,3411.08,Credit Card,Delivered
+10553,2025-02-25,Hredhaan Tripathi,New Delhi,South,Fashion,Jeans,6,3055,0,18330.0,10637.64,7692.36,Net Banking,Cancelled
+10554,2026-04-28,Tanay Basu,Karaikudi,North,Home & Kitchen,Mixer,6,11867,0,71202.0,45026.85,26175.15,Debit Card,Delivered
+10555,2026-05-10,Sai Mitter,Ramagundam,Central,Sports,Football,4,9452,20,30246.4,22763.32,7483.08,Credit Card,Delivered
+10556,2025-07-25,Nathaniel Mall,Rajkot,Central,Electronics,Smartwatch,1,4685,5,4450.75,2520.15,1930.6,Debit Card,Delivered
+10557,2026-01-04,Theodore Chaudhuri,Deoghar,North,Electronics,Laptop,7,11319,10,71309.7,51985.13,19324.57,UPI,Delivered
+10558,2026-05-12,Xavier Dash,Hosur,Central,Office Supplies,Printer,7,8831,0,61817.0,49085.51,12731.49,Net Banking,Delivered
+10559,2025-11-09,Dhriti Naidu,Kota,East,Fashion,Backpack,8,9686,0,77488.0,43450.09,34037.91,Cash on Delivery,Delivered
+10560,2025-11-06,Nathaniel Bail,Danapur,South,Fashion,T-Shirt,6,11711,10,63239.4,40849.62,22389.78,Net Banking,Delivered
+10561,2025-10-14,Qasim Gole,Mysore,South,Electronics,Headphones,7,13850,0,96950.0,78036.69,18913.31,Credit Card,Delivered
+10562,2025-08-21,Ekta Dutta,Raebareli,West,Office Supplies,Printer,2,12458,15,21178.6,14625.81,6552.79,Credit Card,Delivered
+10563,2025-05-22,Zashil Raval,Vasai-Virar,Central,Office Supplies,Pen Set,6,7859,20,37723.2,22089.89,15633.31,Net Banking,Delivered
+10564,2026-03-17,Avni Banik,Gwalior,South,Fashion,Jeans,5,11780,20,47120.0,37487.82,9632.18,Net Banking,Cancelled
+10565,2025-05-30,Agastya Prabhu,Machilipatnam,North,Home & Kitchen,Mixer,2,3516,10,6328.8,4915.4,1413.4,Debit Card,Cancelled
+10566,2025-07-12,Lekha Wable,Tirunelveli,North,Office Supplies,Desk Organizer,5,7758,10,34911.0,20633.39,14277.61,Credit Card,Delivered
+10567,2025-08-26,Bachittar Deshmukh,Gulbarga,South,Sports,Sports Shoes,5,10422,20,41688.0,29821.0,11867.0,UPI,Delivered
+10568,2026-02-01,Leena Shah,Munger,West,Office Supplies,Printer,8,12165,10,87588.0,52524.22,35063.78,Cash on Delivery,Delivered
+10569,2026-02-27,Lipika Rajan,Satna,South,Fashion,Jeans,1,7194,0,7194.0,5754.25,1439.75,Credit Card,Delivered
+10570,2025-11-29,Luke Chandran,Hyderabad,West,Electronics,Smartphone,8,14707,20,94124.8,64219.9,29904.9,Credit Card,Delivered
+10571,2026-06-22,Pahal Narula,Raichur,North,Electronics,Tablet,7,12299,10,77483.7,50861.9,26621.8,Net Banking,Delivered
+10572,2025-02-10,Kabir Dasgupta,Pudukkottai,Central,Office Supplies,Notebook,4,8998,20,28793.6,18912.07,9881.53,Cash on Delivery,Delivered
+10573,2025-10-20,Amara Tandon,Deoghar,West,Electronics,Smartphone,5,7701,15,32729.25,25816.42,6912.83,Credit Card,Delivered
+10574,2026-05-28,Janya Pau,Aurangabad,North,Sports,Cricket Bat,3,8095,15,20642.25,11857.3,8784.95,Credit Card,Delivered
+10575,2025-07-03,Jonathan Chowdhury,Maheshtala,West,Sports,Football,7,7275,10,45832.5,30787.49,15045.01,Net Banking,Cancelled
+10576,2025-06-17,Ridhi Chander,Tadepalligudem,North,Fashion,Jacket,2,4597,10,8274.6,6096.42,2178.18,UPI,Delivered
+10577,2026-06-08,Michael Walla,Aurangabad,Central,Office Supplies,Pen Set,2,9082,15,15439.4,11521.74,3917.66,Credit Card,Delivered
+10578,2025-06-03,Anthony Muni,Kulti,South,Office Supplies,Notebook,3,5991,20,14378.4,11290.67,3087.73,Credit Card,Delivered
+10579,2025-07-05,Mitesh Tak,Pimpri-Chinchwad,North,Electronics,Smartwatch,5,5571,15,23676.75,14868.31,8808.44,Credit Card,Returned
+10580,2026-05-26,Mason Grewal,Bongaigaon,Central,Electronics,Tablet,5,700,15,2975.0,2035.97,939.03,UPI,Delivered
+10581,2026-03-29,Jason Vyas,Jalandhar,North,Office Supplies,Printer,4,10147,15,34499.8,23201.44,11298.36,Net Banking,Delivered
+10582,2025-08-01,Neel Kata,Kharagpur,North,Fashion,Backpack,5,10654,20,42616.0,32875.38,9740.62,Credit Card,Delivered
+10583,2025-11-02,Mohammed Handa,Raichur,East,Home & Kitchen,Mixer,3,14489,0,43467.0,31734.78,11732.22,UPI,Delivered
+10584,2025-07-01,Ati Issac,Rourkela,West,Office Supplies,Printer,3,11511,10,31079.7,22221.81,8857.89,Net Banking,Delivered
+10585,2025-03-11,Radha Varughese,Durgapur,West,Electronics,Laptop,5,5789,10,26050.5,20640.67,5409.83,Net Banking,Delivered
+10586,2026-02-28,Ansh Kohli,Vellore,Central,Office Supplies,Printer,2,11880,10,21384.0,13661.94,7722.06,Credit Card,Delivered
+10587,2026-05-11,Upasna Chatterjee,Nadiad,Central,Sports,Cricket Bat,2,9861,20,15777.6,12883.06,2894.54,Debit Card,Delivered
+10588,2026-06-17,Xiti Vohra,Suryapet,West,Home & Kitchen,Water Bottle,6,2625,20,12600.0,8844.08,3755.92,Cash on Delivery,Delivered
+10589,2026-04-22,Anjali Uppal,Kota,North,Sports,Football,5,3671,0,18355.0,10681.07,7673.93,Credit Card,Delivered
+10590,2025-08-06,Samuel Sem,Mira-Bhayandar,North,Office Supplies,Desk Organizer,1,5968,10,5371.2,3766.89,1604.31,Credit Card,Delivered
+10591,2025-01-07,Thomas Gill,Pondicherry,North,Home & Kitchen,Mixer,5,5419,20,21676.0,15140.65,6535.35,Debit Card,Delivered
+10592,2025-12-13,Ira Sathe,Tinsukia,West,Sports,Sports Shoes,1,14132,5,13425.4,8087.25,5338.15,Cash on Delivery,Delivered
+10593,2025-12-10,Onkar Saran,Bardhaman,West,Fashion,Jacket,3,10776,15,27478.8,21731.77,5747.03,Cash on Delivery,Cancelled
+10594,2025-01-20,Samar Korpal,Ajmer,South,Electronics,Tablet,5,9756,10,43902.0,30726.92,13175.08,Net Banking,Delivered
+10595,2026-01-20,Agastya Gill,Morena,Central,Home & Kitchen,Mixer,3,5095,0,15285.0,9806.42,5478.58,Credit Card,Delivered
+10596,2025-11-19,Yasti Tiwari,Gandhidham,North,Office Supplies,Printer,2,14665,10,26397.0,19544.92,6852.08,Debit Card,Delivered
+10597,2025-11-06,Vidhi Bhatt,Solapur,South,Office Supplies,Printer,6,7904,10,42681.6,25965.68,16715.92,UPI,Delivered
+10598,2026-05-10,Aahana Varty,Ambala,Central,Electronics,Smartphone,2,7770,20,12432.0,6921.3,5510.7,Credit Card,Delivered
+10599,2025-04-11,Rayaan Deol,Tiruchirappalli,Central,Office Supplies,Office Chair,5,13206,10,59427.0,34984.06,24442.94,Credit Card,Delivered
+10600,2025-11-15,Upkaar Sharma,Ghaziabad,North,Electronics,Smartwatch,7,12192,20,68275.2,39686.72,28588.48,Net Banking,Cancelled
+10601,2025-11-16,Krish Ghose,Kirari Suleman Nagar,North,Home & Kitchen,Chair,1,2189,20,1751.2,1325.43,425.77,Net Banking,Delivered
+10602,2025-11-23,Sathvik Patla,Sikar,West,Fashion,Shoes,4,3654,10,13154.4,8217.49,4936.91,UPI,Delivered
+10603,2025-04-15,Aashi Halder,Pallavaram,South,Fashion,Shoes,2,749,20,1198.4,840.2,358.2,Net Banking,Delivered
+10604,2025-06-25,Pranav Mallick,Avadi,North,Home & Kitchen,Water Bottle,3,12040,10,32508.0,22918.22,9589.78,Debit Card,Delivered
+10605,2025-02-21,Gopal Memon,North Dumdum,North,Home & Kitchen,Lamp,8,1331,5,10115.6,5642.77,4472.83,Cash on Delivery,Delivered
+10606,2026-04-02,Adya Rai,Allahabad,Central,Office Supplies,Desk Organizer,3,12045,20,28908.0,22855.95,6052.05,Debit Card,Delivered
+10607,2025-04-06,Mason Uppal,Latur,West,Fashion,Backpack,2,12882,15,21899.4,15401.92,6497.48,UPI,Delivered
+10608,2025-09-22,Anirudh Gaba,Hospet,East,Office Supplies,Desk Organizer,4,4166,5,15830.8,12387.54,3443.26,Cash on Delivery,Delivered
+10609,2025-04-26,Jairaj Bahl,Dewas,East,Home & Kitchen,Water Bottle,8,8487,0,67896.0,38541.07,29354.93,Cash on Delivery,Delivered
+10610,2025-04-16,Jack Dhillon,Anantapuram,West,Fashion,Shoes,6,10403,20,49934.4,29181.48,20752.92,UPI,Delivered
+10611,2025-09-07,Alexander Mangal,Karnal,Central,Electronics,Headphones,8,7066,20,45222.4,29920.47,15301.93,Credit Card,Returned
+10612,2026-03-22,Gunbir Rajan,Bhimavaram,Central,Office Supplies,Notebook,6,3911,20,18772.8,12510.38,6262.42,Debit Card,Delivered
+10613,2025-04-28,Aarna Vasa,Adoni,Central,Fashion,Jeans,2,12613,20,20180.8,15658.73,4522.07,Net Banking,Delivered
+10614,2025-03-13,William Gandhi,Motihari,Central,Sports,Cricket Bat,8,3386,10,24379.2,19700.55,4678.65,UPI,Delivered
+10615,2025-05-23,Aarnav Handa,Kulti,Central,Sports,Dumbbell Set,6,8598,0,51588.0,29634.41,21953.59,UPI,Delivered
+10616,2025-07-20,Girindra Aggarwal,Khammam,South,Fashion,Jacket,5,6889,20,27556.0,19455.68,8100.32,Debit Card,Delivered
+10617,2026-06-07,Vansha Gupta,Pudukkottai,West,Home & Kitchen,Chair,6,1962,20,9417.6,5200.33,4217.27,Credit Card,Cancelled
+10618,2026-01-03,Zarna Kapur,Phagwara,North,Electronics,Headphones,1,513,20,410.4,316.67,93.73,Debit Card,Cancelled
+10619,2026-02-20,Eesha Sharma,New Delhi,West,Fashion,Jacket,7,10743,10,67680.9,50231.33,17449.57,Cash on Delivery,Delivered
+10620,2026-01-04,Jagvi Dyal,Ghaziabad,West,Fashion,Jacket,3,3583,20,8599.2,5622.51,2976.69,Credit Card,Delivered
+10621,2026-05-14,Amara Mangat,Kota,West,Fashion,Jeans,1,1675,0,1675.0,986.37,688.63,Credit Card,Delivered
+10622,2026-03-11,Omkaar Sha,Nagaon,Central,Office Supplies,Desk Organizer,7,10711,5,71228.15,47914.21,23313.94,Cash on Delivery,Delivered
+10623,2025-08-31,Yagnesh Sabharwal,Vijayanagaram,Central,Fashion,Jeans,7,10405,0,72835.0,51424.67,21410.33,Debit Card,Delivered
+10624,2026-01-13,Sara Kurian,Purnia,North,Sports,Sports Shoes,6,1048,0,6288.0,4422.98,1865.02,Net Banking,Delivered
+10625,2025-04-01,Tamanna Hans,Deoghar,South,Electronics,Smartphone,5,8117,20,32468.0,18543.23,13924.77,Cash on Delivery,Delivered
+10626,2025-01-12,Girik Sinha,Begusarai,West,Electronics,Tablet,5,10544,0,52720.0,41857.99,10862.01,Cash on Delivery,Delivered
+10627,2025-10-29,Alexander Gour,Berhampur,East,Office Supplies,Office Chair,6,7397,10,39943.8,32328.79,7615.01,Credit Card,Delivered
+10628,2025-02-22,Ishwar Anne,Machilipatnam,East,Sports,Yoga Mat,5,1506,15,6400.5,4519.38,1881.12,Net Banking,Delivered
+10629,2025-10-12,Gayathri Andra,Ambala,East,Office Supplies,Notebook,3,8783,0,26349.0,20549.33,5799.67,Credit Card,Delivered
+10630,2025-06-04,Advaith Din,Bikaner,West,Home & Kitchen,Water Bottle,1,12647,0,12647.0,9017.71,3629.29,Debit Card,Delivered
+10631,2025-12-18,Tanish Sathe,Nagpur,North,Home & Kitchen,Cookware Set,8,3462,20,22156.8,17343.1,4813.7,Credit Card,Delivered
+10632,2026-03-27,Oeshi Ghosh,Ambala,South,Fashion,Jacket,7,13121,15,78069.95,47954.14,30115.81,Credit Card,Delivered
+10633,2026-04-21,Divya Tak,Ghaziabad,West,Home & Kitchen,Mixer,5,12877,0,64385.0,36324.81,28060.19,Cash on Delivery,Delivered
+10634,2025-05-29,Om Ben,Chennai,Central,Sports,Football,7,11698,15,69603.1,47200.59,22402.51,Cash on Delivery,Delivered
+10635,2025-12-29,Rachit Upadhyay,Chittoor,West,Office Supplies,Desk Organizer,6,9187,0,55122.0,31766.17,23355.83,Net Banking,Cancelled
+10636,2026-02-05,Eshana Mukhopadhyay,Bikaner,West,Home & Kitchen,Water Bottle,5,4875,0,24375.0,15086.73,9288.27,Credit Card,Delivered
+10637,2025-01-11,Ronith Singh,Ranchi,North,Sports,Football,6,11603,5,66137.1,41969.47,24167.63,UPI,Delivered
+10638,2025-10-18,Michael Narayan,Pimpri-Chinchwad,East,Electronics,Tablet,2,11731,15,19942.7,12861.24,7081.46,Credit Card,Delivered
+10639,2025-05-05,Onveer Ravi,Silchar,North,Sports,Cricket Bat,1,10234,5,9722.3,7842.32,1879.98,UPI,Cancelled
+10640,2026-04-24,Krish Kapadia,Karawal Nagar,North,Fashion,Jacket,3,2316,5,6600.6,4081.82,2518.78,Cash on Delivery,Cancelled
+10641,2025-10-11,Atharv Bhat,Firozabad,North,Home & Kitchen,Chair,6,4716,5,26881.2,20451.15,6430.05,Cash on Delivery,Delivered
+10642,2025-07-25,Aahana Sankaran,Tinsukia,Central,Electronics,Headphones,5,3415,15,14513.75,8254.52,6259.23,Cash on Delivery,Delivered
+10643,2025-04-19,Kala Sane,Dehri,West,Office Supplies,Notebook,3,9357,15,23860.35,14530.1,9330.25,Debit Card,Delivered
+10644,2026-05-25,Damyanti Srivastava,Bangalore,South,Electronics,Laptop,5,13234,15,56244.5,31219.44,25025.06,UPI,Returned
+10645,2025-01-04,Azad Nagarajan,Kulti,Central,Office Supplies,Pen Set,3,11969,10,32316.3,25667.12,6649.18,Cash on Delivery,Delivered
+10646,2026-05-09,Charan Basu,Secunderabad,North,Office Supplies,Notebook,4,554,15,1883.6,1521.24,362.36,Net Banking,Delivered
+10647,2025-04-03,Aadi Samra,Phagwara,East,Home & Kitchen,Water Bottle,5,7063,0,35315.0,25452.0,9863.0,Net Banking,Cancelled
+10648,2025-06-30,Chaitaly Sahota,Indore,Central,Home & Kitchen,Mixer,8,12959,10,93304.8,67637.02,25667.78,UPI,Returned
+10649,2026-03-25,Chatura Mahal,Phusro,South,Fashion,Shoes,7,2249,10,14168.7,9653.93,4514.77,Credit Card,Delivered
+10650,2025-11-12,Shravya Kapur,Raurkela Industrial Township,West,Electronics,Tablet,4,8515,15,28951.0,16415.45,12535.55,Net Banking,Returned
+10651,2025-02-13,Nisha Kara,Kanpur,West,Office Supplies,Notebook,1,6058,0,6058.0,3884.29,2173.71,UPI,Delivered
+10652,2025-03-15,Chameli Ratti,New Delhi,North,Sports,Dumbbell Set,3,12641,20,30338.4,18594.59,11743.81,Credit Card,Delivered
+10653,2025-02-21,Darika Dani,Ambarnath,East,Electronics,Smartwatch,1,4476,5,4252.2,2355.2,1897.0,UPI,Delivered
+10654,2025-08-14,Yochana Chana,Amaravati,North,Fashion,Backpack,2,13898,0,27796.0,16144.71,11651.29,Credit Card,Delivered
+10655,2025-11-26,Ishita Sekhon,Ghaziabad,South,Office Supplies,Pen Set,2,11708,20,18732.8,13064.05,5668.75,UPI,Delivered
+10656,2025-06-22,Mahika Kanda,Bareilly,East,Home & Kitchen,Mixer,2,4987,5,9475.3,7149.48,2325.82,Net Banking,Delivered
+10657,2026-01-21,Anmol Mistry,Durgapur,South,Fashion,Backpack,1,2685,0,2685.0,2050.22,634.78,UPI,Cancelled
+10658,2025-10-18,Chaitanya Kale,Tadipatri,West,Electronics,Laptop,1,3439,0,3439.0,2547.68,891.32,Cash on Delivery,Delivered
+10659,2025-06-28,Advay Yadav,Ongole,Central,Fashion,Jeans,5,9070,15,38547.5,25489.47,13058.03,UPI,Delivered
+10660,2025-01-05,Chanchal Virk,Nizamabad,Central,Office Supplies,Office Chair,2,10775,10,19395.0,12488.84,6906.16,Credit Card,Delivered
+10661,2026-04-21,Harsh Raja,Bettiah,South,Sports,Cricket Bat,6,14634,20,70243.2,48259.61,21983.59,Debit Card,Delivered
+10662,2025-02-14,Xalak Nagi,Eluru,North,Electronics,Smartphone,8,8651,5,65747.6,38997.21,26750.39,Debit Card,Delivered
+10663,2025-02-23,Zaid Sabharwal,Kollam,Central,Office Supplies,Pen Set,6,10605,15,54085.5,30379.59,23705.91,Credit Card,Delivered
+10664,2025-11-30,Patrick Dube,Shimoga,West,Electronics,Smartwatch,2,1660,5,3154.0,2349.03,804.97,Credit Card,Delivered
+10665,2026-02-27,Aashi Rai,Parbhani,South,Home & Kitchen,Cookware Set,2,5843,5,11101.7,6399.88,4701.82,Cash on Delivery,Cancelled
+10666,2026-04-11,Unnati Kata,Panipat,South,Electronics,Smartwatch,8,1390,15,9452.0,5568.5,3883.5,Cash on Delivery,Delivered
+10667,2025-02-02,Nikita Barman,Narasaraopet,Central,Office Supplies,Printer,6,4918,5,28032.6,17960.23,10072.37,UPI,Delivered
+10668,2025-08-14,Upkaar Narang,Jorhat,East,Electronics,Smartwatch,8,7352,5,55875.2,42202.07,13673.13,Net Banking,Delivered
+10669,2026-05-16,Watika Mani,Unnao,South,Sports,Football,4,1916,15,6514.4,5090.24,1424.16,Net Banking,Delivered
+10670,2025-09-10,Dayamai Sastry,Kurnool,South,Office Supplies,Pen Set,1,12460,15,10591.0,7930.2,2660.8,Debit Card,Delivered
+10671,2025-02-15,Gunbir Varughese,Karawal Nagar,North,Fashion,Backpack,3,9899,0,29697.0,19683.12,10013.88,Cash on Delivery,Delivered
+10672,2025-04-11,Praneel Ghose,Tenali,West,Sports,Cricket Bat,7,9201,15,54745.95,37194.55,17551.4,Cash on Delivery,Delivered
+10673,2025-09-02,Agastya Chacko,Muzaffarnagar,North,Sports,Cricket Bat,7,4071,5,27072.15,17509.44,9562.71,UPI,Delivered
+10674,2025-01-25,Faras Panchal,Yamunanagar,West,Home & Kitchen,Cookware Set,8,14556,20,93158.4,70033.45,23124.95,Cash on Delivery,Delivered
+10675,2025-01-02,Anay Atwal,Jabalpur,North,Office Supplies,Printer,6,10769,15,54921.9,40645.15,14276.75,Cash on Delivery,Cancelled
+10676,2025-08-01,Yuvraj Bahri,Anantapuram,North,Home & Kitchen,Lamp,1,5359,15,4555.15,3431.3,1123.85,Net Banking,Cancelled
+10677,2026-04-22,Megha Issac,Secunderabad,Central,Electronics,Tablet,6,1344,0,8064.0,5269.0,2795.0,UPI,Delivered
+10678,2025-12-09,Jatin Chacko,Jaunpur,South,Fashion,Backpack,2,9687,5,18405.3,10810.71,7594.59,Net Banking,Delivered
+10679,2025-10-01,Jasmit Basak,Varanasi,Central,Office Supplies,Office Chair,4,12839,5,48788.2,31054.92,17733.28,Cash on Delivery,Delivered
+10680,2025-05-06,Ojasvi Ghosh,Gopalpur,West,Electronics,Headphones,6,7912,15,40351.2,27656.37,12694.83,Net Banking,Delivered
+10681,2025-03-09,Veda Dara,Tirupati,South,Sports,Yoga Mat,8,10673,10,76845.6,58861.74,17983.86,Cash on Delivery,Delivered
+10682,2025-04-25,Joshua Varghese,Thane,South,Office Supplies,Printer,5,1760,0,8800.0,5231.48,3568.52,Cash on Delivery,Delivered
+10683,2025-05-16,Kavya Dalal,Cuttack,West,Fashion,Backpack,1,5303,15,4507.55,3659.16,848.39,Debit Card,Delivered
+10684,2025-08-26,Barkha Barman,Gudivada,Central,Electronics,Headphones,4,1531,0,6124.0,4809.69,1314.31,Debit Card,Delivered
+10685,2026-04-01,Jalsa Bahl,Bijapur,West,Home & Kitchen,Water Bottle,8,10221,20,65414.4,50847.6,14566.8,Debit Card,Delivered
+10686,2025-10-23,Parth Deol,Tadipatri,North,Home & Kitchen,Cookware Set,5,4215,15,17913.75,11651.35,6262.4,Credit Card,Delivered
+10687,2025-06-29,Max Barman,Nanded,South,Office Supplies,Printer,3,12162,20,29188.8,18301.86,10886.94,Credit Card,Delivered
+10688,2025-07-30,Tristan Hegde,Katihar,Central,Electronics,Headphones,3,7723,10,20852.1,13549.93,7302.17,UPI,Delivered
+10689,2025-11-05,Saksham Toor,Nangloi Jat,North,Home & Kitchen,Cookware Set,6,7847,20,37665.6,30636.29,7029.31,UPI,Delivered
+10690,2026-06-04,Vivaan Muni,Akola,East,Office Supplies,Printer,8,5746,5,43669.6,24068.91,19600.69,Debit Card,Delivered
+10691,2026-03-29,Yochana Barad,Hubli–Dharwad,East,Home & Kitchen,Lamp,3,13600,20,32640.0,24372.51,8267.49,UPI,Delivered
+10692,2025-08-14,Zinal Aurora,Malda,West,Electronics,Smartphone,2,5547,0,11094.0,7304.73,3789.27,Debit Card,Delivered
+10693,2025-10-12,Advay Sagar,Srinagar,South,Electronics,Tablet,4,10058,20,32185.6,19632.53,12553.07,UPI,Delivered
+10694,2026-06-08,Darsh Din,Jammu,North,Office Supplies,Notebook,7,3685,15,21925.75,13940.27,7985.48,Debit Card,Delivered
+10695,2025-12-26,Urishilla Mishra,Karimnagar,East,Office Supplies,Pen Set,7,6608,0,46256.0,28995.83,17260.17,Cash on Delivery,Cancelled
+10696,2025-10-23,Siddharth Thaker,Jaunpur,South,Electronics,Smartphone,8,12649,15,86013.2,65971.7,20041.5,Cash on Delivery,Delivered
+10697,2026-06-22,Rishi Wali,Howrah,East,Office Supplies,Printer,2,2853,5,5420.7,3425.19,1995.51,UPI,Returned
+10698,2025-10-07,Advika Dube,Shimoga,West,Sports,Dumbbell Set,2,608,15,1033.6,746.75,286.85,Credit Card,Delivered
+10699,2026-05-18,Tanmayi Acharya,Vadodara,North,Sports,Football,4,3547,15,12059.8,7575.42,4484.38,Debit Card,Delivered
+10700,2025-06-07,Caleb Prabhakar,Machilipatnam,East,Home & Kitchen,Chair,8,4178,0,33424.0,25523.54,7900.46,Debit Card,Returned
+10701,2025-09-08,Xavier Deshmukh,Rajkot,North,Office Supplies,Notebook,5,7334,5,34836.5,23786.69,11049.81,UPI,Delivered
+10702,2025-09-22,Upkaar Verma,Kollam,West,Office Supplies,Notebook,6,10020,15,51102.0,35909.64,15192.36,UPI,Delivered
+10703,2025-11-24,Vanya Mander,Agartala,West,Sports,Cricket Bat,5,3168,20,12672.0,7169.79,5502.21,Credit Card,Delivered
+10704,2025-10-26,Urvashi Bobal,Sri Ganganagar,Central,Electronics,Headphones,6,7373,10,39814.2,22421.49,17392.71,UPI,Delivered
+10705,2025-11-05,Faras Kunda,Rampur,East,Fashion,T-Shirt,3,9408,10,25401.6,19954.47,5447.13,Debit Card,Delivered
+10706,2026-01-17,Yahvi Ratti,Kozhikode,West,Sports,Yoga Mat,3,711,5,2026.35,1397.99,628.36,Cash on Delivery,Delivered
+10707,2025-07-12,Baghyawati Apte,Kolkata,Central,Fashion,T-Shirt,4,3032,20,9702.4,5915.56,3786.84,Net Banking,Delivered
+10708,2025-04-30,Abhimanyu Bhalla,Bulandshahr,South,Sports,Sports Shoes,2,7337,15,12472.9,9945.0,2527.9,UPI,Delivered
+10709,2026-06-20,Gauri Swaminathan,Bilaspur,East,Home & Kitchen,Water Bottle,3,13886,15,35409.3,27981.35,7427.95,Credit Card,Delivered
+10710,2025-11-11,Bhavani Kalla,Parbhani,South,Electronics,Laptop,4,2608,5,9910.4,7291.8,2618.6,Credit Card,Delivered
+10711,2026-03-18,Ekani Sanghvi,Ludhiana,North,Electronics,Smartwatch,2,1773,0,3546.0,2692.01,853.99,Credit Card,Delivered
+10712,2025-02-14,Hredhaan Munshi,Howrah,North,Sports,Sports Shoes,1,8185,0,8185.0,6509.55,1675.45,Debit Card,Delivered
+10713,2025-12-26,Zehaan Gokhale,Munger,North,Electronics,Laptop,4,10127,5,38482.6,23085.37,15397.23,UPI,Delivered
+10714,2025-09-05,Ronith Dass,Nanded,Central,Home & Kitchen,Lamp,6,6270,5,35739.0,27908.13,7830.87,Net Banking,Delivered
+10715,2025-06-25,Darika Minhas,Mangalore,Central,Sports,Cricket Bat,4,12227,5,46462.6,37651.02,8811.58,UPI,Returned
+10716,2025-04-20,Kamya Verma,Karimnagar,South,Electronics,Smartphone,8,6504,20,41625.6,24974.69,16650.91,Debit Card,Returned
+10717,2025-11-18,Dayamai Varughese,Dewas,North,Office Supplies,Printer,4,7177,0,28708.0,21691.21,7016.79,Cash on Delivery,Delivered
+10718,2025-02-11,Ranbir Mishra,Tiruppur,North,Fashion,Jacket,6,12046,10,65048.4,45561.57,19486.83,Debit Card,Delivered
+10719,2026-03-31,Chatura Narang,Kurnool,South,Office Supplies,Pen Set,8,10336,10,74419.2,54735.51,19683.69,Net Banking,Delivered
+10720,2026-01-12,Rishi Shah,Bidhannagar,South,Office Supplies,Printer,2,14279,15,24274.3,19505.67,4768.63,UPI,Returned
+10721,2025-03-29,Hiral Suresh,Gandhidham,North,Office Supplies,Notebook,7,7677,20,42991.2,31289.34,11701.86,Credit Card,Delivered
+10722,2025-12-13,Widisha Bassi,Erode,South,Sports,Cricket Bat,3,1560,10,4212.0,3425.64,786.36,Net Banking,Delivered
+10723,2025-10-13,Udyati Boase,Bijapur,Central,Office Supplies,Notebook,4,14231,15,48385.4,36086.03,12299.37,Net Banking,Delivered
+10724,2026-05-12,Panini Gara,Secunderabad,Central,Office Supplies,Pen Set,8,11422,20,73100.8,58958.54,14142.26,Debit Card,Delivered
+10725,2025-05-18,Krish Bakshi,Anand,North,Office Supplies,Notebook,2,4607,15,7831.9,5359.09,2472.81,UPI,Delivered
+10726,2025-12-01,Udarsh Narayan,Katni,South,Electronics,Smartwatch,1,3434,15,2918.9,2081.87,837.03,Debit Card,Delivered
+10727,2026-05-25,Ishaan Maharaj,North Dumdum,West,Electronics,Laptop,8,13488,15,91718.4,55445.75,36272.65,Net Banking,Delivered
+10728,2025-05-02,Bhavna Balasubramanian,Nangloi Jat,West,Home & Kitchen,Lamp,1,13016,0,13016.0,10640.48,2375.52,Cash on Delivery,Delivered
+10729,2025-11-07,Anusha Loyal,Shimoga,South,Office Supplies,Desk Organizer,8,1089,0,8712.0,5207.64,3504.36,Cash on Delivery,Delivered
+10730,2026-05-18,Yahvi Tak,Gurgaon,Central,Home & Kitchen,Chair,8,13017,0,104136.0,73269.14,30866.86,Net Banking,Delivered
+10731,2026-05-22,Oeshi Jaggi,Etawah,Central,Office Supplies,Office Chair,3,8801,0,26403.0,17311.76,9091.24,Cash on Delivery,Delivered
+10732,2025-05-12,Abeer Bains,Nanded,East,Home & Kitchen,Water Bottle,6,1506,0,9036.0,6410.37,2625.63,Debit Card,Delivered
+10733,2026-01-01,Abeer Kala,Ahmedabad,West,Sports,Cricket Bat,6,6735,0,40410.0,26896.9,13513.1,Debit Card,Delivered
+10734,2025-03-09,Ekaraj Warrior,Kolhapur,East,Fashion,Jeans,4,11118,10,40024.8,28416.95,11607.85,UPI,Delivered
+10735,2026-03-09,Naveen Modi,Durgapur,Central,Electronics,Tablet,6,1112,15,5671.2,4126.35,1544.85,Net Banking,Cancelled
+10736,2026-01-22,Om Prasad,Burhanpur,Central,Home & Kitchen,Mixer,8,10133,0,81064.0,66160.91,14903.09,Cash on Delivery,Delivered
+10737,2026-05-30,Tara Dara,Guntur,East,Electronics,Smartwatch,2,11819,5,22456.1,14387.88,8068.22,Credit Card,Delivered
+10738,2025-08-08,Hemani Ghosh,Cuttack,East,Home & Kitchen,Chair,4,8642,0,34568.0,26855.97,7712.03,Debit Card,Delivered
+10739,2025-04-08,Shaurya Biswas,Mahbubnagar,Central,Sports,Dumbbell Set,4,10732,0,42928.0,31929.02,10998.98,Debit Card,Delivered
+10740,2025-03-20,Faraj Toor,Adoni,East,Sports,Sports Shoes,8,7497,5,56977.2,36680.52,20296.68,Net Banking,Delivered
+10741,2026-06-12,Lakshit Soman,Secunderabad,West,Office Supplies,Office Chair,6,3778,15,19267.8,12690.18,6577.62,Net Banking,Delivered
+10742,2026-04-24,Tristan Ramakrishnan,Suryapet,East,Electronics,Tablet,3,9951,15,25375.05,15415.27,9959.78,Net Banking,Delivered
+10743,2025-06-01,Ranbir Bhatnagar,Suryapet,South,Office Supplies,Office Chair,1,9056,5,8603.2,5577.92,3025.28,Credit Card,Delivered
+10744,2026-02-27,Max Trivedi,Ahmednagar,East,Home & Kitchen,Chair,7,5720,0,40040.0,28875.26,11164.74,Debit Card,Delivered
+10745,2025-07-16,Rudra Chaudhuri,Bally,North,Home & Kitchen,Lamp,4,7149,5,27166.2,15774.35,11391.85,Credit Card,Delivered
+10746,2025-02-07,Hemangini Bhatnagar,Ajmer,South,Home & Kitchen,Chair,8,9672,15,65769.6,43667.41,22102.19,Credit Card,Delivered
+10747,2025-02-13,Yashasvi Varghese,Nadiad,West,Electronics,Headphones,5,11291,20,45164.0,26986.21,18177.79,UPI,Delivered
+10748,2026-02-21,Pavani Srivastava,Chennai,East,Electronics,Headphones,5,14707,0,73535.0,58324.67,15210.33,UPI,Delivered
+10749,2026-06-19,Yashica Grover,Rourkela,Central,Fashion,Jeans,2,9854,20,15766.4,12642.96,3123.44,Net Banking,Delivered
+10750,2026-02-04,Fitan Raval,Kanpur,South,Electronics,Smartphone,2,13167,10,23700.6,15142.48,8558.12,Cash on Delivery,Delivered
+10751,2025-02-27,Oliver Nayak,Durgapur,West,Electronics,Smartphone,4,4998,15,16993.2,11219.95,5773.25,Net Banking,Delivered
+10752,2025-05-29,Ojas Shanker,Karnal,East,Electronics,Headphones,7,8280,5,55062.0,44605.46,10456.54,Cash on Delivery,Delivered
+10753,2025-09-03,Anika Morar,Tenali,East,Home & Kitchen,Mixer,1,14286,0,14286.0,10521.41,3764.59,Net Banking,Delivered
+10754,2026-02-07,Unnati Sule,Fatehpur,East,Home & Kitchen,Mixer,4,14551,15,49473.4,32399.5,17073.9,Debit Card,Delivered
+10755,2025-11-21,Saksham Atwal,Jaunpur,West,Fashion,Shoes,4,14580,5,55404.0,44173.08,11230.92,UPI,Delivered
+10756,2025-12-07,Maya Shenoy,Latur,West,Electronics,Smartwatch,8,12574,15,85503.2,68415.75,17087.45,UPI,Delivered
+10757,2025-12-01,Akshay Ray,Rourkela,West,Home & Kitchen,Lamp,2,6264,15,10648.8,7588.03,3060.77,UPI,Delivered
+10758,2025-11-09,Xalak Pillay,Bhubaneswar,East,Fashion,Jacket,3,550,15,1402.5,847.14,555.36,Net Banking,Delivered
+10759,2025-11-24,Oeshi Morar,Saharanpur,West,Fashion,Jeans,3,14376,20,34502.4,25364.56,9137.84,Cash on Delivery,Cancelled
+10760,2025-10-16,Bakhshi Baria,Buxar,South,Fashion,Shoes,3,11763,20,28231.2,21829.14,6402.06,UPI,Delivered
+10761,2025-01-24,Kiaan Maharaj,Serampore,Central,Fashion,Jacket,7,14175,20,79380.0,48470.34,30909.66,Net Banking,Delivered
+10762,2026-03-16,Nakul Tiwari,Berhampur,Central,Electronics,Smartwatch,4,4789,5,18198.2,10253.62,7944.58,Debit Card,Delivered
+10763,2026-04-10,Lavanya Banerjee,Chittoor,West,Home & Kitchen,Cookware Set,2,731,20,1169.6,780.7,388.9,UPI,Delivered
+10764,2026-03-18,Pahal Tank,Bhalswa Jahangir Pur,South,Fashion,Jeans,5,5217,15,22172.25,14482.02,7690.23,Net Banking,Delivered
+10765,2025-01-30,Gunbir Dixit,Darbhanga,East,Home & Kitchen,Cookware Set,7,3455,15,20557.25,15705.02,4852.23,Debit Card,Delivered
+10766,2026-04-26,Mekhala Garde,Karimnagar,South,Office Supplies,Printer,6,10050,15,51255.0,29376.77,21878.23,Debit Card,Returned
+10767,2025-09-20,Bahadurjit Chahal,Chinsurah,North,Office Supplies,Printer,7,12107,15,72036.65,53937.31,18099.34,UPI,Delivered
+10768,2025-02-16,Shivansh Pal,Surat,North,Electronics,Headphones,4,8215,10,29574.0,24224.64,5349.36,Debit Card,Delivered
+10769,2025-02-12,Avni Khosla,Bathinda,Central,Office Supplies,Pen Set,7,11497,10,72431.1,42423.21,30007.89,Credit Card,Delivered
+10770,2025-11-21,Anmol Sheth,Tirupati,Central,Sports,Dumbbell Set,6,14883,15,75903.3,44450.36,31452.94,Cash on Delivery,Delivered
+10771,2025-10-15,Triya Anand,Jamnagar,East,Electronics,Headphones,1,2595,15,2205.75,1732.29,473.46,Cash on Delivery,Delivered
+10772,2025-06-18,Abha Baria,Aizawl,East,Home & Kitchen,Lamp,5,8970,10,40365.0,26950.07,13414.93,Cash on Delivery,Delivered
+10773,2025-08-24,Krish Dhaliwal,Buxar,South,Fashion,Backpack,8,1371,5,10419.6,6148.89,4270.71,UPI,Delivered
+10774,2026-01-01,Aadhya Kapur,Bulandshahr,Central,Fashion,Jacket,7,2400,15,14280.0,8011.28,6268.72,Cash on Delivery,Delivered
+10775,2025-10-18,Theodore Sathe,Madhyamgram,South,Electronics,Smartphone,2,6227,0,12454.0,7534.77,4919.23,Credit Card,Delivered
+10776,2025-07-04,Matthew Khatri,Nagercoil,West,Home & Kitchen,Lamp,4,10060,0,40240.0,27847.05,12392.95,UPI,Delivered
+10777,2025-05-05,Unnati Rajagopalan,Buxar,West,Office Supplies,Notebook,6,925,10,4995.0,3666.1,1328.9,Debit Card,Delivered
+10778,2026-05-07,Utkarsh Chawla,Tiruchirappalli,West,Electronics,Headphones,3,973,0,2919.0,1968.17,950.83,Debit Card,Delivered
+10779,2025-11-29,Bhavini Vohra,Sangli-Miraj & Kupwad,Central,Electronics,Headphones,1,11250,20,9000.0,7260.68,1739.32,Credit Card,Delivered
+10780,2026-01-26,Indali Dasgupta,Bhavnagar,North,Electronics,Headphones,6,13576,0,81456.0,61159.28,20296.72,Cash on Delivery,Delivered
+10781,2026-02-17,Kalpit Gara,Kadapa,East,Fashion,Jacket,2,836,5,1588.4,943.5,644.9,Credit Card,Delivered
+10782,2025-04-09,Nakul De,Gandhidham,East,Office Supplies,Desk Organizer,5,11722,20,46888.0,27450.46,19437.54,Net Banking,Delivered
+10783,2025-04-03,Sneha Kanda,Tadepalligudem,West,Office Supplies,Desk Organizer,8,4898,20,31347.2,22322.09,9025.11,Debit Card,Delivered
+10784,2026-04-20,Libni Batra,Surat,South,Office Supplies,Desk Organizer,2,1162,20,1859.2,1194.11,665.09,Credit Card,Returned
+10785,2026-05-05,Jai Dar,Hapur,East,Sports,Sports Shoes,2,5262,15,8945.4,5976.3,2969.1,Credit Card,Returned
+10786,2025-03-20,Eshana Chaudhary,Ulhasnagar,North,Home & Kitchen,Cookware Set,7,5341,20,29909.6,16835.71,13073.89,Net Banking,Delivered
+10787,2025-12-30,Balhaar Oak,Bardhaman,East,Office Supplies,Desk Organizer,2,8112,20,12979.2,9987.01,2992.19,Net Banking,Delivered
+10788,2025-07-06,Warinder Balay,Guwahati,West,Sports,Cricket Bat,2,12632,15,21474.4,12851.98,8622.42,UPI,Delivered
+10789,2025-09-29,Hema Comar,Jammu,East,Home & Kitchen,Water Bottle,8,12908,15,87774.4,63059.66,24714.74,Credit Card,Delivered
+10790,2025-01-19,Yash Kade,Aizawl,North,Electronics,Tablet,5,14780,0,73900.0,49300.59,24599.41,Cash on Delivery,Delivered
+10791,2026-05-14,Chanakya Acharya,Mango,East,Fashion,Jacket,8,11834,15,80471.2,63135.35,17335.85,Net Banking,Delivered
+10792,2025-05-19,Tanish Radhakrishnan,Gorakhpur,North,Sports,Yoga Mat,7,13683,10,86202.9,49451.28,36751.62,Credit Card,Delivered
+10793,2025-09-05,Karan Patil,Udupi,West,Electronics,Smartphone,1,3928,15,3338.8,2421.06,917.74,Net Banking,Delivered
+10794,2025-06-20,Anmol Contractor,Jalgaon,South,Home & Kitchen,Chair,3,8265,15,21075.75,11715.81,9359.94,Cash on Delivery,Returned
+10795,2026-02-06,Lopa Rama,Phagwara,North,Office Supplies,Notebook,8,10088,5,76668.8,46335.66,30333.14,Debit Card,Delivered
+10796,2025-10-25,Aarush Ahluwalia,Asansol,North,Office Supplies,Desk Organizer,8,12576,20,80486.4,57215.9,23270.5,Cash on Delivery,Delivered
+10797,2026-03-09,Omkaar Sachdeva,Arrah,Central,Sports,Sports Shoes,8,4299,0,34392.0,23821.39,10570.61,Debit Card,Delivered
+10798,2025-12-22,Falguni Chandra,Karnal,West,Home & Kitchen,Chair,8,2415,15,16422.0,11793.1,4628.9,Cash on Delivery,Delivered
+10799,2025-08-13,Omisha Balay,Siliguri,Central,Home & Kitchen,Cookware Set,8,6133,15,41704.4,25550.94,16153.46,Debit Card,Cancelled
+10800,2026-01-04,Jasmit Rajan,Tirunelveli,West,Office Supplies,Printer,5,12345,15,52466.25,42452.9,10013.35,Credit Card,Delivered
+10801,2026-05-19,Balendra Merchant,Jaunpur,North,Home & Kitchen,Mixer,8,2615,5,19874.0,12001.13,7872.87,Cash on Delivery,Returned
+10802,2025-01-19,Yasti Divan,Vijayanagaram,East,Office Supplies,Pen Set,4,3931,20,12579.2,7078.36,5500.84,Debit Card,Delivered
+10803,2025-04-27,Dev Baral,Thoothukudi,Central,Fashion,Jeans,1,13718,0,13718.0,8795.82,4922.18,Credit Card,Delivered
+10804,2025-10-01,Mason Saraf,Saharanpur,South,Fashion,Jacket,5,6075,10,27337.5,20714.47,6623.03,Net Banking,Delivered
+10805,2025-04-24,Gaurangi Bhatnagar,Alappuzha,North,Electronics,Laptop,8,13590,15,92412.0,74845.84,17566.16,Net Banking,Delivered
+10806,2025-05-01,Bhavika Bala,Katni,South,Electronics,Tablet,1,8811,0,8811.0,5243.45,3567.55,Debit Card,Delivered
+10807,2026-01-08,Ojasvi Vora,Allahabad,East,Home & Kitchen,Chair,8,12502,0,100016.0,59175.45,40840.55,Credit Card,Delivered
+10808,2026-05-01,Urvi Gopal,New Delhi,East,Fashion,Jacket,7,13102,0,91714.0,56517.41,35196.59,Debit Card,Delivered
+10809,2025-09-09,Waida Sandhu,Mahbubnagar,South,Electronics,Headphones,6,12217,15,62306.7,40335.72,21970.98,Net Banking,Delivered
+10810,2026-06-13,William Gulati,Raichur,East,Fashion,Jeans,7,7273,15,43274.35,34293.95,8980.4,UPI,Delivered
+10811,2025-06-18,Utkarsh Sankar,Rewa,West,Electronics,Tablet,2,1889,10,3400.2,2159.12,1241.08,UPI,Delivered
+10812,2026-03-06,Vanya Sahota,Begusarai,West,Electronics,Smartphone,1,10848,20,8678.4,7052.23,1626.17,Net Banking,Cancelled
+10813,2025-05-31,Quincy Bhakta,Bhiwandi,West,Home & Kitchen,Water Bottle,1,14049,10,12644.1,10027.48,2616.62,Cash on Delivery,Delivered
+10814,2026-02-19,Daksha Mutti,Gudivada,South,Sports,Sports Shoes,8,11927,10,85874.4,67812.63,18061.77,Debit Card,Delivered
+10815,2025-10-18,Ekantika Sharma,Surat,South,Sports,Yoga Mat,7,12380,5,82327.0,56849.0,25478.0,UPI,Delivered
+10816,2025-09-22,Daksh Dhillon,Davanagere,South,Home & Kitchen,Lamp,6,12903,5,73547.1,40916.01,32631.09,Debit Card,Delivered
+10817,2026-06-04,Nathaniel Dora,Tirunelveli,East,Sports,Cricket Bat,1,14288,10,12859.2,7974.43,4884.77,UPI,Delivered
+10818,2025-08-30,Luke Deshpande,Belgaum,Central,Electronics,Smartwatch,5,9878,0,49390.0,33207.35,16182.65,Net Banking,Delivered
+10819,2025-05-24,Gaurika Narain,Ratlam,West,Sports,Sports Shoes,4,6239,10,22460.4,14078.73,8381.67,Net Banking,Delivered
+10820,2025-05-31,Simon Reddy,Raiganj,West,Electronics,Headphones,4,13981,10,50331.6,33856.23,16475.37,Cash on Delivery,Delivered
+10821,2026-01-14,Yash Pau,Bokaro,Central,Electronics,Smartwatch,3,8302,5,23660.7,15863.65,7797.05,Cash on Delivery,Delivered
+10822,2026-03-27,Aadhya Gera,Hazaribagh,West,Sports,Dumbbell Set,5,10073,15,42810.25,30902.34,11907.91,Cash on Delivery,Delivered
+10823,2026-06-10,Faqid Mand,Dehri,Central,Fashion,Backpack,3,8442,15,21527.1,12591.93,8935.17,UPI,Delivered
+10824,2026-01-14,Amrita Garde,Nagpur,North,Office Supplies,Desk Organizer,1,12730,5,12093.5,9734.04,2359.46,Net Banking,Cancelled
+10825,2025-06-06,Yadavi Lal,Raebareli,North,Electronics,Laptop,6,9867,10,53281.8,29884.49,23397.31,Debit Card,Delivered
+10826,2025-05-26,Aarna Rajagopalan,Mysore,Central,Home & Kitchen,Water Bottle,5,8461,0,42305.0,32305.16,9999.84,Cash on Delivery,Delivered
+10827,2025-12-24,Qabil Deep,Cuttack,North,Home & Kitchen,Water Bottle,4,3499,15,11896.6,6549.83,5346.77,UPI,Delivered
+10828,2025-05-16,Falak Bhalla,Mira-Bhayandar,South,Sports,Yoga Mat,8,6034,15,41031.2,27831.93,13199.27,Net Banking,Delivered
+10829,2026-02-24,Rishi Chacko,Bhilwara,West,Office Supplies,Desk Organizer,3,14694,10,39673.8,22777.33,16896.47,Credit Card,Cancelled
+10830,2025-04-01,Hitesh Chandra,Eluru,South,Home & Kitchen,Lamp,1,11484,15,9761.4,7308.33,2453.07,UPI,Delivered
+10831,2025-02-24,Ucchal Gaba,Machilipatnam,Central,Home & Kitchen,Lamp,2,11049,20,17678.4,10129.56,7548.84,Net Banking,Delivered
+10832,2025-01-20,Leela Sarma,Mira-Bhayandar,East,Office Supplies,Office Chair,1,2470,20,1976.0,1182.7,793.3,Credit Card,Delivered
+10833,2026-02-16,Amaira Krishnamurthy,Kolkata,Central,Sports,Dumbbell Set,2,13720,20,21952.0,15670.45,6281.55,UPI,Delivered
+10834,2026-06-25,Azaan Dutta,Machilipatnam,East,Electronics,Headphones,7,3457,15,20569.15,11446.64,9122.51,Cash on Delivery,Delivered
+10835,2025-04-02,Matthew Suresh,Bhavnagar,South,Electronics,Laptop,3,5175,5,14748.75,8839.23,5909.52,Debit Card,Returned
+10836,2025-11-02,Ansh Upadhyay,Mau,West,Fashion,T-Shirt,6,3473,0,20838.0,15474.11,5363.89,UPI,Delivered
+10837,2025-09-03,Aarush Seshadri,Raipur,Central,Office Supplies,Pen Set,5,6652,0,33260.0,18758.88,14501.12,Net Banking,Delivered
+10838,2026-04-21,Charan Sheth,Madanapalle,Central,Sports,Sports Shoes,7,2385,10,15025.5,8510.0,6515.5,Cash on Delivery,Delivered
+10839,2025-04-14,Nicholas Pal,Solapur,South,Electronics,Smartwatch,4,805,10,2898.0,2027.44,870.56,Net Banking,Delivered
+10840,2026-05-28,Baghyawati Kalita,Kurnool,South,Fashion,Shoes,7,7806,0,54642.0,42538.52,12103.48,Credit Card,Delivered
+10841,2026-04-21,Vincent Gill,Hapur,Central,Fashion,Jeans,7,9595,15,57090.25,32043.84,25046.41,Debit Card,Delivered
+10842,2026-01-25,Ati Salvi,Kakinada,East,Fashion,T-Shirt,1,8400,10,7560.0,5378.37,2181.63,Credit Card,Delivered
+10843,2025-11-04,Warda Tripathi,Sikar,North,Sports,Yoga Mat,1,3144,20,2515.2,1765.75,749.45,Cash on Delivery,Delivered
+10844,2026-06-01,Darpan Biswas,Latur,East,Fashion,Backpack,5,14889,15,63278.25,38405.44,24872.81,Debit Card,Delivered
+10845,2026-04-16,Daksh Sarraf,Amroha,Central,Office Supplies,Pen Set,4,11350,10,40860.0,26241.93,14618.07,Debit Card,Delivered
+10846,2026-02-28,Anjali Chaudhuri,Bathinda,Central,Fashion,T-Shirt,8,570,0,4560.0,3336.24,1223.76,Cash on Delivery,Delivered
+10847,2026-04-01,Zarna Nagar,Kumbakonam,North,Sports,Cricket Bat,2,9325,0,18650.0,14752.05,3897.95,Debit Card,Returned
+10848,2025-01-09,Aadi Krish,Karimnagar,North,Office Supplies,Office Chair,6,6836,5,38965.2,30259.18,8706.02,Cash on Delivery,Delivered
+10849,2026-01-02,Logan Jhaveri,Muzaffarpur,South,Fashion,Jacket,1,4129,0,4129.0,3116.46,1012.54,UPI,Delivered
+10850,2026-05-20,Pahal Bhandari,Secunderabad,Central,Home & Kitchen,Cookware Set,4,8590,10,30924.0,17315.43,13608.57,Credit Card,Delivered
+10851,2025-07-18,Tanvi Ram,Kishanganj,Central,Office Supplies,Notebook,5,9824,20,39296.0,26854.22,12441.78,Net Banking,Delivered
+10852,2025-08-22,Chaaya Bhattacharyya,Surat,Central,Electronics,Tablet,3,12722,0,38166.0,22304.45,15861.55,Debit Card,Delivered
+10853,2025-01-03,Karan Sengupta,Nangloi Jat,West,Electronics,Tablet,5,11652,20,46608.0,36747.5,9860.5,UPI,Cancelled
+10854,2026-04-23,Zashil Lanka,Baranagar,West,Home & Kitchen,Chair,7,4989,0,34923.0,25621.15,9301.85,Debit Card,Delivered
+10855,2025-11-20,Balveer Goda,Mumbai,North,Electronics,Smartphone,1,5053,15,4295.05,2979.69,1315.36,Cash on Delivery,Delivered
+10856,2026-03-10,Ucchal Badal,Mahbubnagar,North,Electronics,Tablet,1,12582,5,11952.9,9730.69,2222.21,Credit Card,Delivered
+10857,2026-03-19,Mason Handa,Mahbubnagar,North,Home & Kitchen,Water Bottle,2,10756,0,21512.0,11993.49,9518.51,Net Banking,Delivered
+10858,2025-12-15,Zashil Rau,Jalna,North,Home & Kitchen,Water Bottle,4,2266,15,7704.4,4733.25,2971.15,Debit Card,Delivered
+10859,2025-05-08,Bimala Kannan,Orai,North,Fashion,T-Shirt,8,13018,0,104144.0,74863.31,29280.69,UPI,Cancelled
+10860,2026-03-29,Dalaja Varty,Giridih,North,Office Supplies,Pen Set,2,13322,5,25311.8,14345.22,10966.58,Debit Card,Delivered
+10861,2025-10-29,Jyoti Lal,Hospet,West,Office Supplies,Notebook,2,11601,0,23202.0,16264.59,6937.41,Cash on Delivery,Delivered
+10862,2026-03-15,Chakrika Maharaj,Naihati,Central,Office Supplies,Printer,1,7928,15,6738.8,4550.96,2187.84,Net Banking,Delivered
+10863,2025-01-13,Wishi Manne,Chinsurah,Central,Electronics,Smartwatch,6,10130,5,57741.0,33441.38,24299.62,UPI,Delivered
+10864,2026-03-08,William Sundaram,Jamshedpur,West,Fashion,Backpack,3,10942,20,26260.8,16260.62,10000.18,Net Banking,Delivered
+10865,2026-03-23,Naksh Deol,Shimla,Central,Fashion,Jeans,1,1491,5,1416.45,898.24,518.21,Debit Card,Delivered
+10866,2025-10-26,Yuvraj Behl,Rourkela,East,Sports,Football,3,8192,10,22118.4,15768.18,6350.22,UPI,Delivered
+10867,2026-03-09,Avi Vohra,Danapur,East,Fashion,T-Shirt,4,8808,20,28185.6,22036.9,6148.7,Credit Card,Returned
+10868,2026-04-24,Widisha Venkatesh,Kadapa,Central,Fashion,T-Shirt,6,3602,15,18370.2,13549.69,4820.51,Debit Card,Cancelled
+10869,2026-04-11,Logan Contractor,Bhiwandi,North,Sports,Yoga Mat,5,7359,10,33115.5,19664.5,13451.0,Cash on Delivery,Delivered
+10870,2026-05-08,Frederick Ben,Pimpri-Chinchwad,East,Electronics,Smartphone,4,8143,20,26057.6,15831.23,10226.37,Cash on Delivery,Delivered
+10871,2025-04-28,Aadhya Mander,Tirupati,South,Fashion,T-Shirt,6,662,0,3972.0,2568.41,1403.59,Debit Card,Delivered
+10872,2025-06-28,Saksham Bhatt,Ranchi,South,Sports,Yoga Mat,1,986,5,936.7,565.22,371.48,Debit Card,Delivered
+10873,2025-09-26,Ranveer Guha,Jaipur,North,Home & Kitchen,Lamp,4,3425,5,13015.0,7233.77,5781.23,UPI,Delivered
+10874,2025-09-03,Hema Misra,Dhanbad,East,Fashion,Jacket,2,6044,5,11483.6,7261.88,4221.72,Debit Card,Delivered
+10875,2025-05-14,Madhav Menon,Bharatpur,South,Sports,Sports Shoes,7,14891,0,104237.0,60665.22,43571.78,Credit Card,Delivered
+10876,2025-07-13,Charvi Tata,Hosur,Central,Home & Kitchen,Water Bottle,7,10922,5,72631.3,58008.71,14622.59,Debit Card,Delivered
+10877,2026-06-05,Indali Minhas,Giridih,Central,Home & Kitchen,Cookware Set,1,10813,10,9731.7,7645.9,2085.8,Cash on Delivery,Delivered
+10878,2026-06-06,Aarnav Deep,Rohtak,East,Electronics,Smartwatch,2,3243,20,5188.8,3397.58,1791.22,Cash on Delivery,Delivered
+10879,2026-05-22,Nimrat Char,Satna,West,Fashion,Shoes,6,9109,15,46455.9,34527.21,11928.69,Debit Card,Delivered
+10880,2025-08-29,Omya Mahajan,Barasat,West,Sports,Cricket Bat,4,4096,5,15564.8,10460.5,5104.3,Credit Card,Delivered
+10881,2025-03-28,Amruta Dora,Deoghar,South,Office Supplies,Office Chair,3,14302,10,38615.4,23892.23,14723.17,UPI,Delivered
+10882,2025-12-11,Avi Sunder,Hyderabad,West,Sports,Yoga Mat,4,10067,0,40268.0,27205.8,13062.2,Cash on Delivery,Delivered
+10883,2025-07-03,Ishita Oza,Gurgaon,West,Office Supplies,Pen Set,8,5694,10,40996.8,26780.76,14216.04,Credit Card,Delivered
+10884,2025-03-22,Bimala Chahal,Nangloi Jat,East,Electronics,Headphones,2,5325,20,8520.0,5865.62,2654.38,Credit Card,Delivered
+10885,2025-12-04,Shivani Kade,Amroha,East,Electronics,Headphones,1,9446,5,8973.7,5744.2,3229.5,Debit Card,Delivered
+10886,2025-01-09,Priya Bhakta,Srinagar,East,Home & Kitchen,Cookware Set,3,14508,20,34819.2,27728.04,7091.16,Debit Card,Delivered
+10887,2025-06-02,Tanvi Tandon,Bijapur,West,Office Supplies,Desk Organizer,1,8233,20,6586.4,5381.77,1204.63,Credit Card,Delivered
+10888,2026-04-25,Zehaan Bath,Amroha,West,Fashion,Jacket,4,8951,20,28643.2,21832.22,6810.98,Debit Card,Delivered
+10889,2026-04-06,Samarth Din,Dewas,Central,Home & Kitchen,Cookware Set,7,13117,15,78046.15,47341.85,30704.3,UPI,Delivered
+10890,2025-12-30,Nisha Sani,Bhusawal,East,Sports,Football,5,12588,0,62940.0,43110.5,19829.5,Credit Card,Delivered
+10891,2025-02-02,Baghyawati Sethi,Karaikudi,South,Office Supplies,Office Chair,5,5842,20,23368.0,12999.03,10368.97,Credit Card,Returned
+10892,2025-03-07,Maanav Sami,Panihati,Central,Home & Kitchen,Lamp,7,6747,5,44867.55,36169.84,8697.71,Cash on Delivery,Delivered
+10893,2025-04-17,Mekhala Basu,Ujjain,Central,Electronics,Headphones,8,10969,10,78976.8,45425.5,33551.3,Credit Card,Delivered
+10894,2026-01-31,Yuvraj Wali,Bihar Sharif,East,Sports,Dumbbell Set,1,3558,5,3380.1,1922.47,1457.63,Credit Card,Delivered
+10895,2025-06-25,Dayita Ahluwalia,Kolkata,East,Sports,Cricket Bat,8,1441,10,10375.2,7158.92,3216.28,Cash on Delivery,Delivered
+10896,2025-07-31,Yutika Ramachandran,Chennai,South,Electronics,Smartphone,7,8335,0,58345.0,38217.61,20127.39,Credit Card,Delivered
+10897,2026-04-15,Aahana Bhatia,Srikakulam,East,Office Supplies,Printer,5,10125,5,48093.75,32976.36,15117.39,Credit Card,Delivered
+10898,2025-09-10,Lavanya Gulati,Kadapa,Central,Fashion,Jacket,2,14009,15,23815.3,16987.67,6827.63,Debit Card,Cancelled
+10899,2025-10-22,Krishna Kashyap,Howrah,West,Office Supplies,Desk Organizer,8,9939,0,79512.0,59559.93,19952.07,Debit Card,Delivered
+10900,2026-03-19,Barkha Lata,Gorakhpur,West,Home & Kitchen,Chair,3,7300,5,20805.0,12451.5,8353.5,Cash on Delivery,Cancelled
+10901,2025-06-11,Avi Dhar,Kirari Suleman Nagar,East,Fashion,Backpack,2,6947,0,13894.0,8540.89,5353.11,Net Banking,Delivered
+10902,2026-01-13,Pooja Swamy,Thrissur,North,Electronics,Smartphone,8,7238,20,46323.2,26994.02,19329.18,UPI,Delivered
+10903,2025-02-15,Isaiah Lala,Miryalaguda,West,Home & Kitchen,Chair,8,3200,10,23040.0,13962.02,9077.98,UPI,Delivered
+10904,2026-02-11,Chasmum Maharaj,Raebareli,North,Office Supplies,Desk Organizer,6,12721,15,64877.1,50672.83,14204.27,UPI,Delivered
+10905,2025-09-06,Kalpit Sule,Farrukhabad,West,Fashion,Shoes,8,8442,15,57405.6,32630.72,24774.88,Credit Card,Delivered
+10906,2025-07-01,Omya Mannan,Ramagundam,East,Home & Kitchen,Cookware Set,3,14237,0,42711.0,30490.82,12220.18,UPI,Delivered
+10907,2025-06-07,Vincent Singh,Hapur,West,Office Supplies,Printer,2,11500,0,23000.0,16856.55,6143.45,Debit Card,Delivered
+10908,2026-06-20,Harita Bhatt,Orai,North,Electronics,Tablet,4,7742,0,30968.0,24026.69,6941.31,Cash on Delivery,Delivered
+10909,2025-09-13,Maanas Srinivas,Pune,East,Office Supplies,Notebook,1,1297,15,1102.45,834.69,267.76,Credit Card,Delivered
+10910,2025-03-06,Alexander Dhillon,Aurangabad,South,Electronics,Smartwatch,1,738,10,664.2,512.46,151.74,UPI,Delivered
+10911,2025-12-01,Hemal Dhar,Thane,East,Fashion,Jeans,1,7310,20,5848.0,3386.43,2461.57,Net Banking,Delivered
+10912,2025-04-19,Amaira Gill,Indore,East,Sports,Football,7,7510,0,52570.0,32212.28,20357.72,Debit Card,Delivered
+10913,2025-03-09,Veda Warrior,Mira-Bhayandar,East,Office Supplies,Pen Set,1,6876,5,6532.2,4401.85,2130.35,Net Banking,Delivered
+10914,2025-04-15,Riya Gulati,Gaya,Central,Electronics,Smartphone,7,5440,20,30464.0,20864.35,9599.65,Net Banking,Delivered
+10915,2025-05-17,Abeer Nazareth,Durg,East,Electronics,Tablet,6,10836,15,55263.6,40510.05,14753.55,Credit Card,Delivered
+10916,2026-04-05,Chandani Barad,Suryapet,West,Home & Kitchen,Chair,2,5990,0,11980.0,8557.36,3422.64,Net Banking,Delivered
+10917,2025-05-08,Kavya Narasimhan,Shimoga,East,Fashion,Backpack,1,4311,0,4311.0,3088.46,1222.54,Credit Card,Delivered
+10918,2025-10-31,Hritik Nigam,Akola,South,Fashion,Backpack,2,1481,5,2813.9,1832.19,981.71,Credit Card,Delivered
+10919,2025-11-22,Faraj Gupta,Gorakhpur,North,Electronics,Smartphone,8,12611,10,90799.2,53231.22,37567.98,Net Banking,Delivered
+10920,2025-07-30,Kiaan Varkey,Proddatur,Central,Office Supplies,Pen Set,1,4252,10,3826.8,2458.86,1367.94,UPI,Cancelled
+10921,2025-01-07,Manbir Varghese,Ichalkaranji,North,Fashion,Jeans,7,9043,10,56970.9,34157.32,22813.58,Cash on Delivery,Delivered
+10922,2025-07-29,Vaishnavi Ramaswamy,Parbhani,South,Fashion,T-Shirt,3,3845,5,10958.25,6298.53,4659.72,Net Banking,Delivered
+10923,2025-06-30,Warjas Borah,Erode,Central,Office Supplies,Pen Set,3,12323,5,35120.55,21638.82,13481.73,Credit Card,Delivered
+10924,2026-01-04,Ishanvi Dugar,Indore,West,Sports,Dumbbell Set,4,4954,15,16843.6,9627.87,7215.73,Cash on Delivery,Delivered
+10925,2026-05-09,Rachit Jain,Gudivada,North,Office Supplies,Desk Organizer,7,12957,5,86164.05,66457.73,19706.32,Cash on Delivery,Delivered
+10926,2026-04-20,Atharv Chaudhary,Durg,East,Electronics,Headphones,3,9557,5,27237.45,16872.75,10364.7,Cash on Delivery,Delivered
+10927,2026-04-26,Hitesh Som,Bhavnagar,South,Sports,Sports Shoes,8,1678,10,12081.6,7090.66,4990.94,Credit Card,Cancelled
+10928,2026-02-09,Jai Kalita,Ramagundam,East,Electronics,Laptop,6,8551,15,43610.1,34885.31,8724.79,Cash on Delivery,Delivered
+10929,2025-05-08,Zinal Ganesh,Raichur,West,Sports,Cricket Bat,7,14999,0,104993.0,85880.87,19112.13,Net Banking,Delivered
+10930,2026-01-13,Aishani Chandran,Nadiad,North,Office Supplies,Pen Set,6,8849,15,45129.9,32558.72,12571.18,Cash on Delivery,Cancelled
+10931,2025-01-29,Naveen Chakraborty,Saharanpur,South,Fashion,Jeans,8,1065,10,7668.0,5523.7,2144.3,Debit Card,Delivered
+10932,2025-06-15,Abeer Choudhury,Miryalaguda,North,Fashion,Shoes,4,10365,20,33168.0,26765.92,6402.08,UPI,Delivered
+10933,2025-06-19,Umang De,Gudivada,West,Office Supplies,Desk Organizer,2,8995,5,17090.5,13442.05,3648.45,Debit Card,Delivered
+10934,2025-04-02,Sarthak Kadakia,Saharsa,North,Sports,Sports Shoes,7,10102,10,63642.6,47614.98,16027.62,Net Banking,Delivered
+10935,2026-02-12,Gopal Raj,Kirari Suleman Nagar,East,Home & Kitchen,Cookware Set,5,12767,5,60643.25,48581.58,12061.67,UPI,Returned
+10936,2025-10-23,Zilmil Gera,Haldia,West,Office Supplies,Notebook,2,1644,15,2794.8,1933.27,861.53,Credit Card,Delivered
+10937,2025-04-23,Neha Narain,Barasat,West,Fashion,Jeans,4,8470,5,32186.0,22070.12,10115.88,Net Banking,Delivered
+10938,2025-07-16,Imaran Jayaraman,Loni,East,Fashion,Jeans,1,12786,5,12146.7,9334.47,2812.23,Cash on Delivery,Delivered
+10939,2025-05-08,Hitesh Gill,Vellore,East,Sports,Cricket Bat,3,1807,10,4878.9,2796.3,2082.6,UPI,Delivered
+10940,2025-09-30,Agastya Ramesh,Srikakulam,North,Sports,Football,8,8449,0,67592.0,37349.09,30242.91,Net Banking,Delivered
+10941,2026-06-17,Dhruv Pau,Meerut,East,Electronics,Laptop,4,9057,0,36228.0,23600.0,12628.0,Cash on Delivery,Delivered
+10942,2025-12-18,Varsha Dhar,Purnia,East,Home & Kitchen,Lamp,7,6014,10,37888.2,27813.81,10074.39,Credit Card,Returned
+10943,2025-01-04,Samar Bhatnagar,Jamnagar,West,Office Supplies,Desk Organizer,1,6333,10,5699.7,4375.62,1324.08,Cash on Delivery,Delivered
+10944,2025-09-12,Devansh Choudhry,Avadi,East,Fashion,T-Shirt,2,14737,20,23579.2,14747.76,8831.44,Cash on Delivery,Delivered
+10945,2025-11-26,Yauvani Sodhi,Motihari,North,Office Supplies,Office Chair,7,11317,5,75258.05,41455.51,33802.54,Debit Card,Cancelled
+10946,2025-03-25,Simon Narang,Farrukhabad,East,Home & Kitchen,Chair,4,10441,15,35499.4,23360.19,12139.21,Cash on Delivery,Returned
+10947,2025-05-27,Girindra Chaudry,Alappuzha,Central,Office Supplies,Notebook,7,5314,20,29758.4,17934.52,11823.88,Net Banking,Delivered
+10948,2026-04-24,Madhav Bhatt,Rajahmundry,South,Sports,Cricket Bat,3,8658,0,25974.0,16399.05,9574.95,Cash on Delivery,Returned
+10949,2025-04-02,Ayaan Bose,Ranchi,North,Office Supplies,Office Chair,4,4487,5,17050.6,10162.45,6888.15,Cash on Delivery,Returned
+10950,2025-09-21,Vritti Morar,Pallavaram,West,Electronics,Smartphone,6,6783,10,36628.2,22324.94,14303.26,UPI,Delivered
+10951,2025-03-08,Harrison Viswanathan,Agra,East,Sports,Dumbbell Set,2,13534,10,24361.2,19133.87,5227.33,Cash on Delivery,Cancelled
+10952,2025-04-29,Udarsh Sarin,Jaunpur,East,Office Supplies,Office Chair,7,13745,5,91404.25,55789.38,35614.87,UPI,Delivered
+10953,2025-05-11,Vanya Saini,Berhampur,East,Home & Kitchen,Lamp,4,12699,0,50796.0,35794.24,15001.76,Cash on Delivery,Delivered
+10954,2026-02-02,Damini Bajaj,Karaikudi,West,Electronics,Headphones,1,10167,20,8133.6,4890.42,3243.18,Debit Card,Delivered
+10955,2026-04-17,Ati Varty,Nadiad,East,Fashion,Backpack,4,2246,15,7636.4,4218.97,3417.43,Credit Card,Delivered
+10956,2025-10-18,Yatin Dugar,Lucknow,South,Home & Kitchen,Cookware Set,8,11640,15,79152.0,46684.23,32467.77,UPI,Delivered
+10957,2025-08-09,Ganga Viswanathan,Bhavnagar,West,Home & Kitchen,Lamp,2,4980,20,7968.0,5411.36,2556.64,Debit Card,Delivered
+10958,2025-08-19,Ekansh Wable,Phagwara,North,Office Supplies,Notebook,6,3001,5,17105.7,13324.98,3780.72,Credit Card,Cancelled
+10959,2026-03-09,Raagini Contractor,Jalna,West,Office Supplies,Pen Set,3,853,20,2047.2,1342.79,704.41,Debit Card,Delivered
+10960,2026-02-08,Zehaan Grover,Ghaziabad,North,Office Supplies,Notebook,5,5126,5,24348.5,18000.83,6347.67,Credit Card,Delivered
+10961,2026-03-29,Elijah Brar,Panchkula,West,Sports,Cricket Bat,5,7996,5,37981.0,26808.22,11172.78,Debit Card,Cancelled
+10962,2025-04-15,Ekaja Rege,Thane,South,Fashion,Jeans,4,12547,0,50188.0,32511.83,17676.17,Cash on Delivery,Returned
+10963,2025-07-03,Vritti Basak,Faridabad,North,Office Supplies,Printer,1,2073,10,1865.7,1516.86,348.84,UPI,Returned
+10964,2025-05-02,Devansh Raj,Bhind,South,Home & Kitchen,Lamp,7,2934,15,17457.3,10756.32,6700.98,Cash on Delivery,Delivered
+10965,2026-01-27,Dakshesh Sastry,Mehsana,East,Sports,Football,7,13211,0,92477.0,70281.35,22195.65,Cash on Delivery,Delivered
+10966,2026-06-06,Zinal Natt,Shimoga,South,Electronics,Laptop,2,2499,15,4248.3,3072.29,1176.01,UPI,Delivered
+10967,2025-07-05,Yadavi Lal,Gaya,West,Sports,Dumbbell Set,5,11866,0,59330.0,45356.17,13973.83,Cash on Delivery,Returned
+10968,2025-07-09,Vrinda Dani,Raebareli,West,Office Supplies,Pen Set,3,2129,10,5748.3,3260.12,2488.18,UPI,Delivered
+10969,2025-05-08,Hredhaan Muni,Kottayam,South,Sports,Sports Shoes,8,1547,20,9900.8,7683.31,2217.49,UPI,Delivered
+10970,2025-05-06,Onkar Rao,Phusro,North,Sports,Football,1,9588,15,8149.8,6243.88,1905.92,Credit Card,Delivered
+10971,2025-05-08,Viraj Mukherjee,Bhind,Central,Fashion,T-Shirt,5,14450,0,72250.0,41388.04,30861.96,Debit Card,Delivered
+10972,2025-02-17,Nakul Kala,Ambattur,Central,Sports,Football,7,11283,0,78981.0,48735.31,30245.69,Debit Card,Delivered
+10973,2025-12-27,Harita Raju,Patna,Central,Office Supplies,Printer,8,11888,10,85593.6,59155.44,26438.16,Net Banking,Delivered
+10974,2025-08-09,Falan Patil,Rajahmundry,South,Electronics,Laptop,4,1101,5,4183.8,2461.12,1722.68,Net Banking,Delivered
+10975,2025-09-19,Pallavi Boase,Katni,East,Sports,Yoga Mat,5,2605,20,10420.0,6918.3,3501.7,Cash on Delivery,Delivered
+10976,2025-05-27,Lucky Bora,Etawah,Central,Fashion,Jacket,8,1864,10,13420.8,9832.91,3587.89,Credit Card,Delivered
+10977,2026-03-06,Kabir Narain,Ranchi,South,Home & Kitchen,Cookware Set,6,9734,20,46723.2,33329.3,13393.9,Debit Card,Returned
+10978,2025-05-08,Meera Karnik,Bidar,Central,Office Supplies,Desk Organizer,1,10389,5,9869.55,5634.84,4234.71,UPI,Delivered
+10979,2025-12-08,Siddharth Luthra,Kozhikode,East,Office Supplies,Notebook,6,10988,0,65928.0,42718.79,23209.21,Credit Card,Cancelled
+10980,2025-08-16,Jonathan Mand,Surendranagar Dudhrej,West,Fashion,Shoes,1,2104,15,1788.4,1456.58,331.82,UPI,Delivered
+10981,2025-12-24,Pranav Dugal,Mehsana,Central,Electronics,Smartphone,5,10147,15,43124.75,24831.06,18293.69,Debit Card,Delivered
+10982,2026-02-03,Neel Manda,Agartala,South,Sports,Cricket Bat,1,3297,10,2967.3,2390.33,576.97,Debit Card,Delivered
+10983,2025-01-10,Ridhi Raja,Tumkur,Central,Sports,Sports Shoes,7,8312,20,46547.2,27204.25,19342.95,Credit Card,Delivered
+10984,2025-09-13,Ansh Mane,Ajmer,Central,Fashion,Jacket,5,1366,10,6147.0,4555.08,1591.92,Cash on Delivery,Delivered
+10985,2025-10-10,Kai Brahmbhatt,Fatehpur,West,Fashion,Jacket,6,13582,15,69268.2,47490.41,21777.79,Net Banking,Returned
+10986,2025-04-03,Meera Manda,Bahraich,North,Fashion,Shoes,2,5507,15,9361.9,7096.85,2265.05,UPI,Delivered
+10987,2026-05-20,Zansi Chandran,Silchar,North,Electronics,Smartphone,1,1885,10,1696.5,1186.91,509.59,Cash on Delivery,Delivered
+10988,2026-02-20,Charles Chana,North Dumdum,North,Fashion,Jacket,8,8937,20,57196.8,42235.73,14961.07,Net Banking,Delivered
+10989,2025-02-13,Faras Ganguly,Guntakal,Central,Electronics,Smartwatch,6,4501,20,21604.8,15873.07,5731.73,Cash on Delivery,Returned
+10990,2026-06-11,Samesh Chaudhry,Raichur,East,Sports,Football,3,1730,10,4671.0,3627.69,1043.31,UPI,Delivered
+10991,2025-09-13,Mitesh Koshy,Vasai-Virar,Central,Office Supplies,Printer,6,2355,10,12717.0,10132.81,2584.19,UPI,Delivered
+10992,2026-02-08,Peter Mishra,Aurangabad,South,Office Supplies,Pen Set,5,3990,0,19950.0,14947.88,5002.12,Debit Card,Cancelled
+10993,2025-01-07,Vedika Soman,Allahabad,Central,Sports,Cricket Bat,8,10621,15,72222.8,40843.74,31379.06,Cash on Delivery,Delivered
+10994,2025-01-10,Udant Batra,Chennai,North,Home & Kitchen,Mixer,1,6229,5,5917.55,3897.05,2020.5,Cash on Delivery,Delivered
+10995,2025-01-08,Udarsh Nagarajan,Solapur,South,Electronics,Tablet,3,7229,0,21687.0,17274.55,4412.45,Debit Card,Delivered
+10996,2025-10-03,Viraj Chakrabarti,South Dumdum,North,Office Supplies,Pen Set,5,6471,15,27501.75,21750.92,5750.83,Cash on Delivery,Delivered
+10997,2025-07-23,Charan Raj,Narasaraopet,North,Office Supplies,Printer,3,6295,15,16052.25,8853.92,7198.33,Credit Card,Delivered
+10998,2025-06-14,Vritti Sood,Delhi,South,Fashion,Jacket,7,12688,10,79934.4,63409.51,16524.89,Cash on Delivery,Returned
+10999,2025-05-11,Advaith Misra,Karnal,East,Home & Kitchen,Mixer,7,8512,20,47667.2,32594.99,15072.21,Cash on Delivery,Delivered
+11000,2025-12-19,Saksham Seshadri,Tiruchirappalli,Central,Office Supplies,Printer,2,2267,0,4534.0,2648.1,1885.9,UPI,Delivered
+11001,2026-03-21,Dalaja Mukhopadhyay,Aizawl,West,Fashion,T-Shirt,6,7539,20,36187.2,27108.07,9079.13,Debit Card,Delivered
+11002,2025-07-11,Samarth Dass,Anantapuram,South,Electronics,Smartwatch,4,10618,5,40348.4,30136.1,10212.3,Debit Card,Delivered
+11003,2025-04-16,Zashil Kapur,Sirsa,Central,Home & Kitchen,Cookware Set,7,3750,15,22312.5,16527.86,5784.64,Net Banking,Delivered
+11004,2025-10-08,Xalak Bhattacharyya,Alwar,South,Sports,Football,4,2473,5,9397.4,6186.74,3210.66,Credit Card,Delivered
+11005,2026-06-22,Raagini Wadhwa,Kottayam,East,Sports,Football,2,14661,0,29322.0,19138.33,10183.67,Credit Card,Delivered
+11006,2025-11-08,Kamala Hora,Bhimavaram,North,Office Supplies,Desk Organizer,1,8853,15,7525.05,5446.98,2078.07,Debit Card,Delivered
+11007,2025-01-01,Victor Kala,Kavali,North,Home & Kitchen,Chair,4,5740,0,22960.0,13754.71,9205.29,Debit Card,Delivered
+11008,2026-05-19,Saksham Pillai,Arrah,East,Office Supplies,Pen Set,2,7559,5,14362.1,8877.37,5484.73,Debit Card,Delivered
+11009,2026-01-06,Lakshit Handa,Jalgaon,Central,Electronics,Laptop,3,5926,10,16000.2,12002.53,3997.67,Net Banking,Delivered
+11010,2025-04-19,Yash Pai,Suryapet,South,Fashion,Shoes,4,10073,15,34248.2,19643.14,14605.06,Net Banking,Delivered
+11011,2025-03-18,Yadavi Narang,Thrissur,Central,Sports,Football,4,12045,15,40953.0,32757.7,8195.3,Net Banking,Delivered
+11012,2025-09-16,Wyatt Bail,Phusro,Central,Office Supplies,Printer,3,1217,5,3468.45,2087.18,1381.27,Debit Card,Cancelled
+11013,2026-05-31,Yashodhara Jayaraman,Phusro,North,Office Supplies,Notebook,7,1609,15,9573.55,6348.52,3225.03,Credit Card,Delivered
+11014,2025-07-14,Faraj De,Gurgaon,West,Fashion,Shoes,1,9776,0,9776.0,7473.61,2302.39,Cash on Delivery,Delivered
+11015,2026-02-04,Nandini Bhardwaj,Narasaraopet,West,Sports,Cricket Bat,3,7672,20,18412.8,12036.83,6375.97,Net Banking,Delivered
+11016,2025-01-10,Patrick Rajagopal,Kolkata,Central,Fashion,T-Shirt,3,9869,5,28126.65,19966.28,8160.37,Cash on Delivery,Delivered
+11017,2025-10-02,Radhika Halder,Surendranagar Dudhrej,Central,Sports,Yoga Mat,5,14466,5,68713.5,43290.76,25422.74,UPI,Delivered
+11018,2025-10-12,Jacob Gole,Tiruppur,South,Electronics,Tablet,4,5281,0,21124.0,15266.23,5857.77,Debit Card,Cancelled
+11019,2025-12-22,Noah Mohanty,Tirupati,Central,Electronics,Smartphone,4,9258,0,37032.0,20381.6,16650.4,Debit Card,Delivered
+11020,2025-02-28,Ishita Madan,Bikaner,North,Sports,Yoga Mat,3,7190,20,17256.0,10864.75,6391.25,Debit Card,Delivered
+11021,2025-04-19,Tanveer Butala,Bhubaneswar,West,Home & Kitchen,Cookware Set,5,756,20,3024.0,2199.89,824.11,Debit Card,Cancelled
+11022,2025-10-03,Owen Dugar,Nagaon,South,Sports,Sports Shoes,4,13883,15,47202.2,28773.16,18429.04,Net Banking,Delivered
+11023,2026-05-06,Indali Barad,Raebareli,North,Office Supplies,Printer,8,4296,15,29212.8,18974.67,10238.13,Cash on Delivery,Delivered
+11024,2025-07-04,Bhanumati Brar,Chandigarh,East,Fashion,Jeans,4,9833,15,33432.2,26903.09,6529.11,UPI,Delivered
+11025,2025-09-09,Noah Bhattacharyya,Katihar,West,Fashion,Jacket,4,1637,5,6220.6,3542.34,2678.26,Cash on Delivery,Delivered
+11026,2025-01-22,Mohini Upadhyay,Satara,North,Sports,Football,1,10384,0,10384.0,6770.64,3613.36,UPI,Delivered
+11027,2025-01-14,Abdul Bhatia,New Delhi,North,Electronics,Smartphone,4,13117,0,52468.0,32649.12,19818.88,UPI,Delivered
+11028,2026-03-31,Sneha Nadkarni,Madanapalle,South,Home & Kitchen,Mixer,4,2781,15,9455.4,7139.88,2315.52,Debit Card,Delivered
+11029,2025-05-07,Fiyaz Bhatia,Kurnool,North,Fashion,Jeans,1,9405,10,8464.5,6089.54,2374.96,UPI,Delivered
+11030,2025-01-25,Pranit Randhawa,Thiruvananthapuram,South,Home & Kitchen,Mixer,7,2823,0,19761.0,15735.39,4025.61,Cash on Delivery,Delivered
+11031,2025-04-26,Tripti Behl,Chandrapur,West,Home & Kitchen,Water Bottle,4,14901,15,50663.4,37259.23,13404.17,Credit Card,Returned
+11032,2025-05-02,Qabil Chowdhury,Bhiwandi,East,Fashion,T-Shirt,5,6354,0,31770.0,22754.89,9015.11,UPI,Cancelled
+11033,2025-07-05,Theodore Sani,Imphal,West,Sports,Football,3,7522,20,18052.8,11561.16,6491.64,Credit Card,Cancelled
+11034,2026-05-27,Harinakshi Lanka,Nagpur,East,Home & Kitchen,Lamp,5,6207,0,31035.0,19340.86,11694.14,Debit Card,Delivered
+11035,2026-02-04,Upasna Kulkarni,Nashik,West,Electronics,Laptop,3,13243,5,37742.55,24021.97,13720.58,Cash on Delivery,Delivered
+11036,2025-11-27,Yash Agrawal,Jaipur,South,Electronics,Tablet,7,12406,10,78157.8,46039.66,32118.14,Credit Card,Delivered
+11037,2026-02-28,Andrew Memon,Kolkata,Central,Home & Kitchen,Water Bottle,8,7444,15,50619.2,37317.67,13301.53,Debit Card,Delivered
+11038,2026-05-20,Abha Gole,Jamnagar,Central,Fashion,Jacket,7,9500,15,56525.0,39310.98,17214.02,Net Banking,Delivered
+11039,2025-08-13,Chavvi Narang,Munger,North,Office Supplies,Notebook,7,9133,20,51144.8,38853.68,12291.12,Credit Card,Delivered
+11040,2025-04-23,Anay Samra,Patna,North,Fashion,T-Shirt,6,9648,15,49204.8,39784.85,9419.95,Debit Card,Delivered
+11041,2026-03-08,Damini Varughese,Fatehpur,South,Fashion,Shoes,8,2861,20,18310.4,14875.21,3435.19,Credit Card,Delivered
+11042,2025-01-27,Yashoda Kala,Ramgarh,West,Electronics,Smartphone,2,11899,5,22608.1,14738.55,7869.55,Debit Card,Delivered
+11043,2025-01-31,Darpan Chand,Hazaribagh,South,Electronics,Tablet,2,8312,20,13299.2,10440.25,2858.95,Debit Card,Delivered
+11044,2025-07-06,Yamini Reddy,Kottayam,West,Fashion,T-Shirt,1,9825,15,8351.25,4930.78,3420.47,Credit Card,Delivered
+11045,2025-01-14,Ishita Radhakrishnan,Saharsa,East,Home & Kitchen,Chair,7,12338,10,77729.4,52068.82,25660.58,UPI,Delivered
+11046,2026-03-10,Jackson Apte,Rajkot,West,Electronics,Tablet,3,8745,5,24923.25,13780.92,11142.33,Net Banking,Delivered
+11047,2025-06-10,Wakeeta Jain,Dewas,East,Home & Kitchen,Lamp,5,12122,5,57579.5,38255.3,19324.2,UPI,Delivered
+11048,2025-07-08,Maanav Sabharwal,Deoghar,Central,Fashion,Jeans,7,10642,0,74494.0,45374.65,29119.35,Net Banking,Delivered
+11049,2025-06-18,Pratyush Batta,Nadiad,North,Office Supplies,Desk Organizer,6,11193,15,57084.3,44146.63,12937.67,Debit Card,Delivered
+11050,2025-12-10,Jairaj Dara,Rourkela,North,Fashion,Shoes,2,2210,0,4420.0,2863.85,1556.15,Credit Card,Delivered
+11051,2025-11-13,Mason Viswanathan,Hubli–Dharwad,South,Sports,Cricket Bat,2,3971,20,6353.6,3513.31,2840.29,Net Banking,Delivered
+11052,2026-05-11,Bachittar Rama,Barasat,North,Electronics,Smartphone,5,1893,20,7572.0,5319.29,2252.71,UPI,Delivered
+11053,2026-05-28,Vrishti Oommen,Pudukkottai,South,Home & Kitchen,Mixer,6,12815,10,69201.0,55973.89,13227.11,Debit Card,Delivered
+11054,2026-05-31,Rajata Walla,Delhi,North,Home & Kitchen,Cookware Set,2,5928,15,10077.6,7982.04,2095.56,Net Banking,Delivered
+11055,2025-02-08,Irya Borde,Junagadh,East,Fashion,T-Shirt,7,8314,20,46558.4,36528.76,10029.64,Credit Card,Delivered
+11056,2025-05-25,Dalbir Talwar,Tiruppur,South,Office Supplies,Notebook,2,12271,5,23314.9,18390.53,4924.37,Net Banking,Delivered
+11057,2026-01-04,Unnati Dalal,Thrissur,Central,Sports,Sports Shoes,6,7831,5,44636.7,28636.03,16000.67,Cash on Delivery,Delivered
+11058,2025-06-06,Vyanjana Mohan,South Dumdum,Central,Office Supplies,Printer,4,10500,20,33600.0,19160.38,14439.62,Cash on Delivery,Delivered
+11059,2026-04-11,Oviya Oza,Navi Mumbai,East,Electronics,Smartphone,5,9464,0,47320.0,32400.3,14919.7,Credit Card,Returned
+11060,2025-03-14,Ayushman Gade,Mira-Bhayandar,South,Fashion,T-Shirt,5,9945,10,44752.5,28883.69,15868.81,Cash on Delivery,Delivered
+11061,2026-05-15,Mohini Raj,Sikar,North,Office Supplies,Pen Set,8,11154,5,84770.4,68134.54,16635.86,Debit Card,Cancelled
+11062,2025-11-18,Om Dewan,Shimoga,East,Office Supplies,Desk Organizer,3,7722,10,20849.4,14352.09,6497.31,UPI,Delivered
+11063,2025-02-28,Leela Hayer,Gaya,South,Sports,Dumbbell Set,5,14875,0,74375.0,53368.95,21006.05,Net Banking,Delivered
+11064,2025-03-16,Oviya Ramakrishnan,Eluru,South,Electronics,Headphones,7,3092,20,17315.2,11390.04,5925.16,Cash on Delivery,Cancelled
+11065,2026-04-22,Anay Loyal,Madhyamgram,North,Electronics,Headphones,8,8175,20,52320.0,41491.55,10828.45,UPI,Delivered
+11066,2025-11-21,Diya Dubey,Bhagalpur,East,Electronics,Smartwatch,7,3768,15,22419.6,14320.62,8098.98,Net Banking,Delivered
+11067,2026-04-27,Lakshmi Dasgupta,Nadiad,South,Office Supplies,Notebook,5,7947,0,39735.0,27702.13,12032.87,Credit Card,Delivered
+11068,2026-04-30,Ranbir Narain,Bihar Sharif,South,Electronics,Tablet,7,1522,10,9588.6,7317.84,2270.76,UPI,Delivered
+11069,2025-03-12,Jonathan Dani,Bidar,East,Electronics,Smartwatch,5,4629,5,21987.75,12589.52,9398.23,Cash on Delivery,Delivered
+11070,2025-02-25,Finn Badami,Howrah,North,Office Supplies,Desk Organizer,4,11471,10,41295.6,24765.02,16530.58,Cash on Delivery,Delivered
+11071,2025-06-14,Unni Varty,Sultan Pur Majra,West,Home & Kitchen,Cookware Set,4,6222,15,21154.8,14386.09,6768.71,Debit Card,Cancelled
+11072,2025-05-29,Nakul Jhaveri,Kakinada,East,Sports,Dumbbell Set,1,9689,20,7751.2,4678.71,3072.49,Debit Card,Delivered
+11073,2026-02-21,Oeshi Pau,Bhiwani,East,Office Supplies,Printer,8,14660,10,105552.0,61291.29,44260.71,Net Banking,Delivered
+11074,2025-08-12,Sachi Agrawal,Panchkula,South,Office Supplies,Printer,8,10968,20,70195.2,40454.23,29740.97,Cash on Delivery,Delivered
+11075,2025-07-15,Vrinda Kaur,Jamalpur,Central,Fashion,Backpack,7,4041,10,25458.3,15443.92,10014.38,UPI,Delivered
+11076,2025-05-08,Simon Bali,Meerut,West,Home & Kitchen,Mixer,5,5529,20,22116.0,17054.62,5061.38,Cash on Delivery,Delivered
+11077,2025-06-30,Nikita Mand,Bahraich,West,Home & Kitchen,Water Bottle,7,9071,10,57147.3,33180.44,23966.86,Cash on Delivery,Delivered
+11078,2026-03-24,Rajata Kara,Sultan Pur Majra,East,Sports,Sports Shoes,3,9392,15,23949.6,15639.62,8309.98,Net Banking,Returned
+11079,2026-02-26,Ridhi Varghese,Bilaspur,North,Electronics,Laptop,2,1968,0,3936.0,2819.71,1116.29,Cash on Delivery,Delivered
+11080,2025-02-03,Vritti Sur,Anantapuram,East,Sports,Sports Shoes,2,10879,15,18494.3,12685.38,5808.92,Cash on Delivery,Delivered
+11081,2025-05-08,Forum Chander,Gorakhpur,East,Office Supplies,Office Chair,7,2375,5,15793.75,12338.28,3455.47,Cash on Delivery,Delivered
+11082,2025-10-02,Chandran Sami,Karawal Nagar,East,Office Supplies,Notebook,6,13315,5,75895.5,52143.35,23752.15,Debit Card,Delivered
+11083,2025-06-07,Leela Behl,Loni,East,Office Supplies,Printer,1,7292,0,7292.0,4041.18,3250.82,Net Banking,Delivered
+11084,2025-09-05,Zarna Sankar,Ahmedabad,Central,Sports,Yoga Mat,6,3292,20,15801.6,12926.72,2874.88,Cash on Delivery,Delivered
+11085,2025-06-27,Saumya Nagarajan,Mumbai,West,Office Supplies,Notebook,7,2611,15,15535.45,12644.09,2891.36,Debit Card,Delivered
+11086,2026-02-06,Pranit Dayal,Orai,East,Office Supplies,Printer,2,12133,5,23052.7,15817.6,7235.1,Net Banking,Delivered
+11087,2025-06-06,Jeevika Ben,Pudukkottai,North,Home & Kitchen,Cookware Set,2,2028,0,4056.0,2709.83,1346.17,Net Banking,Delivered
+11088,2026-01-02,Nirja Keer,Jorhat,South,Electronics,Tablet,7,914,5,6078.1,4956.82,1121.28,Credit Card,Delivered
+11089,2026-01-23,Dayita Pandit,Bulandshahr,East,Fashion,Shoes,4,9272,5,35233.6,26287.94,8945.66,UPI,Delivered
+11090,2025-05-06,Shivani Ravel,Bidar,North,Fashion,T-Shirt,2,2317,15,3938.9,3152.47,786.43,Credit Card,Delivered
+11091,2025-08-01,Harinakshi Bhagat,Ghaziabad,West,Fashion,T-Shirt,2,8597,10,15474.6,12324.5,3150.1,UPI,Delivered
+11092,2026-03-06,Kevin Vohra,Gaya,West,Electronics,Smartwatch,2,8471,0,16942.0,10280.07,6661.93,Debit Card,Delivered
+11093,2025-02-02,Megha Wali,Kharagpur,North,Office Supplies,Printer,3,5394,0,16182.0,12848.22,3333.78,Debit Card,Returned
+11094,2025-05-05,David Dey,Tezpur,South,Office Supplies,Office Chair,1,3095,20,2476.0,1857.64,618.36,Net Banking,Delivered
+11095,2025-08-11,Abha Tailor,Unnao,North,Electronics,Tablet,3,4043,10,10916.1,6342.18,4573.92,Debit Card,Delivered
+11096,2025-04-05,Gaurangi Desai,Bhimavaram,East,Electronics,Smartphone,5,4983,15,21177.75,12787.0,8390.75,Net Banking,Delivered
+11097,2025-09-14,Jeremiah Parekh,Srikakulam,South,Office Supplies,Desk Organizer,7,8899,15,52949.05,42308.09,10640.96,Credit Card,Delivered
+11098,2025-07-30,Pahal Chanda,Alwar,West,Home & Kitchen,Chair,2,10062,20,16099.2,10208.95,5890.25,Cash on Delivery,Cancelled
+11099,2026-01-28,Kamya Jani,Amroha,West,Office Supplies,Office Chair,5,13867,10,62401.5,44815.88,17585.62,Credit Card,Delivered
+11100,2025-09-17,Dayamai Mandal,Bikaner,Central,Home & Kitchen,Mixer,8,3240,0,25920.0,20961.15,4958.85,Cash on Delivery,Delivered
+11101,2025-11-27,Harish Bajwa,Nanded,West,Sports,Yoga Mat,7,990,0,6930.0,4148.12,2781.88,Credit Card,Delivered
+11102,2025-05-06,Arunima Agarwal,Kozhikode,North,Electronics,Smartphone,6,6594,5,37585.8,28582.83,9002.97,Debit Card,Delivered
+11103,2025-03-09,Bhavya Edwin,Katihar,West,Home & Kitchen,Cookware Set,8,9797,10,70538.4,55913.03,14625.37,Debit Card,Delivered
+11104,2025-03-18,Gaurika Chanda,Jabalpur,Central,Sports,Football,2,9690,10,17442.0,12966.24,4475.76,Cash on Delivery,Delivered
+11105,2026-05-21,Dalaja Halder,Madurai,West,Office Supplies,Pen Set,6,3746,5,21352.2,12030.0,9322.2,UPI,Returned
+11106,2026-01-28,Praneel Chaudry,Bulandshahr,South,Office Supplies,Notebook,2,7918,5,15044.2,10717.28,4326.92,Net Banking,Delivered
+11107,2026-02-17,Gavin Andra,Muzaffarnagar,North,Electronics,Tablet,1,8065,10,7258.5,4249.02,3009.48,Net Banking,Cancelled
+11108,2026-03-02,Nilima Bansal,Shimoga,East,Electronics,Headphones,1,1637,15,1391.45,801.03,590.42,Debit Card,Delivered
+11109,2025-02-18,Ekiya Badami,Begusarai,West,Home & Kitchen,Chair,2,9616,10,17308.8,11827.64,5481.16,Debit Card,Delivered
+11110,2025-04-16,Jeevika Sane,Gulbarga,North,Office Supplies,Desk Organizer,2,14312,10,25761.6,20691.2,5070.4,Credit Card,Delivered
+11111,2025-04-01,Yashoda Sahota,Jamnagar,South,Electronics,Smartphone,2,5789,15,9841.3,6014.14,3827.16,Debit Card,Delivered
+11112,2025-11-08,Bakhshi Shere,Khammam,North,Sports,Cricket Bat,1,4754,0,4754.0,2756.93,1997.07,Debit Card,Delivered
+11113,2026-04-17,Faras Viswanathan,Ghaziabad,North,Sports,Dumbbell Set,5,11946,5,56743.5,45378.44,11365.06,Credit Card,Delivered
+11114,2026-06-19,Neel Loke,Bidar,Central,Fashion,Backpack,7,10935,15,65063.25,47523.73,17539.52,Credit Card,Delivered
+11115,2025-09-28,Inaya Srinivasan,Shimoga,East,Office Supplies,Pen Set,6,13158,15,67105.8,40999.92,26105.88,UPI,Delivered
+11116,2025-01-14,Faqid Chaudhuri,Patna,South,Fashion,Jeans,2,1731,15,2942.7,1666.37,1276.33,Cash on Delivery,Delivered
+11117,2026-06-25,Januja Chahal,Ambattur,Central,Fashion,Jacket,2,6077,5,11546.3,8888.1,2658.2,Debit Card,Delivered
+11118,2025-05-14,Harshil Mishra,Kamarhati,South,Home & Kitchen,Chair,3,14390,20,34536.0,19980.05,14555.95,Debit Card,Delivered
+11119,2025-10-12,Aarini Dhaliwal,Amroha,West,Office Supplies,Office Chair,4,13279,15,45148.6,27122.91,18025.69,Credit Card,Delivered
+11120,2025-09-04,Kalpit Date,Hosur,North,Sports,Cricket Bat,3,8052,0,24156.0,18144.95,6011.05,Cash on Delivery,Delivered
+11121,2025-03-28,Sudiksha Bahri,Ichalkaranji,East,Electronics,Smartwatch,8,6266,10,45115.2,26254.7,18860.5,Cash on Delivery,Delivered
+11122,2025-10-07,Utkarsh Naik,Tadipatri,East,Office Supplies,Office Chair,7,8821,10,55572.3,31362.36,24209.94,UPI,Delivered
+11123,2025-10-10,Indali Sarraf,Kumbakonam,Central,Office Supplies,Desk Organizer,4,5316,5,20200.8,13306.81,6893.99,Net Banking,Delivered
+11124,2025-08-13,Yuvraj Wason,Shimoga,North,Office Supplies,Notebook,1,11089,5,10534.55,8521.63,2012.92,UPI,Cancelled
+11125,2025-08-20,Ryan Subramanian,Bhatpara,Central,Sports,Yoga Mat,4,1578,20,5049.6,2915.03,2134.57,Cash on Delivery,Delivered
+11126,2025-07-28,Praneel Chahal,Salem,East,Electronics,Smartphone,5,8612,5,40907.0,24387.85,16519.15,Debit Card,Delivered
+11127,2026-05-04,Madhavi Tak,Orai,East,Home & Kitchen,Mixer,2,3532,20,5651.2,4493.28,1157.92,Credit Card,Delivered
+11128,2025-01-14,Faris Guha,Tiruvottiyur,West,Electronics,Smartphone,3,5942,15,15152.1,8913.91,6238.19,Cash on Delivery,Delivered
+11129,2026-05-01,Hitesh Dhillon,Srinagar,Central,Fashion,Shoes,2,3297,0,6594.0,4684.25,1909.75,UPI,Delivered
+11130,2025-10-25,Om Gulati,Gulbarga,South,Fashion,Jacket,2,1240,0,2480.0,1743.84,736.16,Net Banking,Delivered
+11131,2025-12-26,Yoshita Salvi,Durg,Central,Fashion,T-Shirt,2,5490,10,9882.0,6642.74,3239.26,Debit Card,Delivered
+11132,2025-12-08,Ira Balakrishnan,Maheshtala,Central,Home & Kitchen,Water Bottle,8,722,10,5198.4,3281.78,1916.62,Net Banking,Delivered
+11133,2025-05-26,Qadim Magar,Saharsa,East,Home & Kitchen,Lamp,1,2923,15,2484.55,1940.91,543.64,Cash on Delivery,Delivered
+11134,2026-01-22,Kabir Pillai,Vellore,North,Sports,Dumbbell Set,6,3880,0,23280.0,14022.41,9257.59,Debit Card,Cancelled
+11135,2026-02-05,Dhruv Tara,Guntur,Central,Sports,Dumbbell Set,3,4846,10,13084.2,10333.36,2750.84,Cash on Delivery,Returned
+11136,2025-12-18,Sachi Thaman,Vasai-Virar,Central,Home & Kitchen,Water Bottle,4,1173,20,3753.6,2591.56,1162.04,UPI,Delivered
+11137,2026-05-26,Udyati Toor,Kamarhati,South,Office Supplies,Office Chair,6,5225,0,31350.0,25448.58,5901.42,Cash on Delivery,Delivered
+11138,2025-10-29,Thomas Ganesan,Suryapet,North,Sports,Yoga Mat,3,5474,15,13958.7,8763.69,5195.01,Cash on Delivery,Delivered
+11139,2026-03-17,Ganga Khare,Hazaribagh,East,Home & Kitchen,Lamp,2,1371,15,2330.7,1474.34,856.36,UPI,Delivered
+11140,2025-06-08,Meghana Mohan,Navi Mumbai,North,Fashion,Shoes,5,13365,20,53460.0,39006.45,14453.55,Debit Card,Delivered
+11141,2025-12-30,Manya Dugar,Raichur,South,Fashion,Jacket,2,5264,5,10001.6,5587.66,4413.94,Cash on Delivery,Delivered
+11142,2026-03-23,Bhavya Baria,Amritsar,East,Electronics,Headphones,5,10281,10,46264.5,27610.26,18654.24,Net Banking,Delivered
+11143,2025-11-09,Ekaraj Padmanabhan,Varanasi,North,Fashion,Shoes,3,7320,20,17568.0,10608.81,6959.19,Debit Card,Delivered
+11144,2026-06-24,Pranit Narang,Ongole,West,Office Supplies,Office Chair,3,6659,15,16980.45,9779.57,7200.88,Debit Card,Delivered
+11145,2026-02-25,Diya Sahota,Avadi,West,Home & Kitchen,Chair,6,7506,15,38280.6,25400.58,12880.02,UPI,Cancelled
+11146,2025-11-06,Logan Mital,Munger,South,Electronics,Smartwatch,2,12883,5,24477.7,17528.64,6949.06,Net Banking,Delivered
+11147,2025-01-07,Aarini Shankar,Chandigarh,West,Fashion,Backpack,5,1377,15,5852.25,3417.73,2434.52,Net Banking,Delivered
+11148,2025-04-10,Mohini Bail,Kottayam,East,Electronics,Laptop,1,4926,0,4926.0,3152.84,1773.16,Net Banking,Delivered
+11149,2025-02-24,Eesha Raghavan,Bangalore,South,Home & Kitchen,Mixer,2,12631,20,20209.6,14795.28,5414.32,Net Banking,Delivered
+11150,2025-11-15,Mitali Sunder,Nadiad,North,Office Supplies,Printer,4,11570,5,43966.0,27753.14,16212.86,Cash on Delivery,Delivered
+11151,2025-05-04,Anamika Raju,Maheshtala,Central,Fashion,T-Shirt,2,500,5,950.0,677.37,272.63,UPI,Delivered
+11152,2025-02-26,Azad Raju,Parbhani,North,Electronics,Smartwatch,1,14143,20,11314.4,7578.73,3735.67,Debit Card,Delivered
+11153,2025-05-07,Arunima Chhabra,Panipat,West,Fashion,Jeans,5,13962,20,55848.0,40990.0,14858.0,Credit Card,Delivered
+11154,2025-07-25,Ekta Varty,Singrauli,West,Fashion,Jeans,4,3297,20,10550.4,7915.43,2634.97,Cash on Delivery,Delivered
+11155,2025-04-20,Isaac Bumb,South Dumdum,West,Electronics,Tablet,8,6518,10,46929.6,30768.04,16161.56,Cash on Delivery,Delivered
+11156,2025-01-12,Warjas Kunda,Dhanbad,Central,Fashion,T-Shirt,5,7988,0,39940.0,28051.32,11888.68,Debit Card,Delivered
+11157,2026-04-15,Charita Sibal,Bellary,East,Sports,Dumbbell Set,1,6311,5,5995.45,4054.93,1940.52,UPI,Returned
+11158,2025-03-06,Bimala Bhavsar,Noida,South,Home & Kitchen,Lamp,4,6215,20,19888.0,13035.96,6852.04,Credit Card,Delivered
+11159,2025-11-07,Samarth Bhattacharyya,Howrah,West,Sports,Yoga Mat,8,12217,5,92849.2,58044.85,34804.35,UPI,Cancelled
+11160,2026-06-04,Patrick Parmer,Kirari Suleman Nagar,Central,Office Supplies,Desk Organizer,8,10426,5,79237.6,55904.54,23333.06,Debit Card,Delivered
+11161,2025-03-11,Manan Deshmukh,Tirupati,North,Home & Kitchen,Lamp,6,10076,20,48364.8,37437.71,10927.09,UPI,Cancelled
+11162,2026-05-03,Rachit Ahluwalia,Gopalpur,East,Fashion,Jeans,2,11399,0,22798.0,15613.15,7184.85,Credit Card,Returned
+11163,2026-03-07,Omisha Choudhury,Dehri,North,Fashion,T-Shirt,3,12430,15,31696.5,23901.37,7795.13,UPI,Delivered
+11164,2025-01-31,Mohini Khatri,Jorhat,South,Electronics,Laptop,2,7734,10,13921.2,9936.45,3984.75,Debit Card,Delivered
+11165,2025-07-20,Abhiram Ratti,Howrah,East,Office Supplies,Desk Organizer,3,10943,20,26263.2,18390.71,7872.49,Cash on Delivery,Delivered
+11166,2025-07-16,Devika Balan,Kottayam,North,Home & Kitchen,Cookware Set,4,12659,5,48104.2,32094.98,16009.22,Net Banking,Delivered
+11167,2026-01-04,Forum Palan,Udaipur,West,Electronics,Smartphone,1,13771,5,13082.45,10350.68,2731.77,Net Banking,Delivered
+11168,2025-08-01,Idika Gandhi,Bijapur,Central,Electronics,Headphones,3,11679,20,28029.6,19171.33,8858.27,Cash on Delivery,Delivered
+11169,2026-01-21,Vasana Jain,Kadapa,North,Home & Kitchen,Lamp,3,13633,0,40899.0,27340.86,13558.14,Net Banking,Delivered
+11170,2025-12-05,Abhiram Sharma,Gudivada,North,Sports,Yoga Mat,2,2432,15,4134.4,2531.31,1603.09,Credit Card,Delivered
+11171,2025-06-11,Nimrat Date,Jodhpur,East,Home & Kitchen,Water Bottle,7,12022,10,75738.6,43045.83,32692.77,UPI,Delivered
+11172,2025-04-24,Eshana Swamy,Kurnool,Central,Fashion,Backpack,5,7040,20,28160.0,15918.71,12241.29,Cash on Delivery,Returned
+11173,2025-12-09,Ekavir Krish,Katihar,North,Home & Kitchen,Mixer,1,6038,15,5132.3,3184.27,1948.03,Credit Card,Delivered
+11174,2025-02-06,Ojasvi Baral,Durg,East,Home & Kitchen,Mixer,4,8586,0,34344.0,26360.01,7983.99,UPI,Returned
+11175,2025-10-05,Abdul Tara,Kadapa,North,Sports,Sports Shoes,2,9534,15,16207.8,13056.71,3151.09,UPI,Delivered
+11176,2025-08-22,Garima Nayak,Guwahati,North,Sports,Football,6,7569,15,38601.9,24393.43,14208.47,UPI,Delivered
+11177,2025-02-23,Jeremiah Shenoy,Singrauli,West,Fashion,Backpack,7,11672,0,81704.0,57125.31,24578.69,Cash on Delivery,Delivered
+11178,2026-01-12,Tamanna Dhawan,Ambattur,East,Office Supplies,Desk Organizer,3,2393,15,6102.15,3550.58,2551.57,Credit Card,Delivered
+11179,2026-02-27,Edhitha Natt,Jorhat,Central,Electronics,Smartphone,4,2007,20,6422.4,3549.75,2872.65,Net Banking,Delivered
+11180,2025-07-04,Gunbir Bains,Ramgarh,East,Electronics,Smartphone,1,1755,0,1755.0,1025.29,729.71,UPI,Delivered
+11181,2025-05-06,Gayathri Sehgal,Bardhaman,North,Sports,Football,5,2625,20,10500.0,6902.82,3597.18,UPI,Delivered
+11182,2025-08-14,Rishi Sodhi,Jehanabad,West,Sports,Football,8,12054,10,86788.8,68768.22,18020.58,Debit Card,Returned
+11183,2026-05-31,Laban Jain,Pallavaram,North,Sports,Yoga Mat,4,9131,10,32871.6,20909.36,11962.24,UPI,Delivered
+11184,2025-05-21,Kashish Deol,Thane,Central,Office Supplies,Office Chair,8,5083,0,40664.0,24600.09,16063.91,Credit Card,Delivered
+11185,2025-08-29,Aayush Gopal,Ahmedabad,West,Sports,Football,2,6601,5,12541.9,7019.5,5522.4,Cash on Delivery,Returned
+11186,2025-11-04,Rayaan Apte,Aligarh,North,Electronics,Smartwatch,1,4928,10,4435.2,3143.78,1291.42,UPI,Delivered
+11187,2025-02-15,Atharv Randhawa,Mehsana,South,Sports,Dumbbell Set,8,808,15,5494.4,3592.56,1901.84,Credit Card,Delivered
+11188,2025-12-23,Tara Nath,Coimbatore,North,Office Supplies,Office Chair,1,11320,10,10188.0,5689.52,4498.48,Net Banking,Delivered
+11189,2026-03-21,Vritti Mallick,Haridwar,West,Home & Kitchen,Water Bottle,4,12906,0,51624.0,33145.45,18478.55,UPI,Delivered
+11190,2026-06-16,Yashica Savant,Yamunanagar,East,Sports,Dumbbell Set,5,14565,20,58260.0,39333.99,18926.01,Credit Card,Returned
+11191,2025-10-08,Yatan Baria,Sambhal,North,Office Supplies,Printer,3,748,10,2019.6,1546.79,472.81,Credit Card,Delivered
+11192,2025-10-03,Tarak Kara,Narasaraopet,East,Home & Kitchen,Water Bottle,7,1132,20,6339.2,3956.0,2383.2,Net Banking,Delivered
+11193,2026-03-31,Triya Iyengar,Barasat,West,Home & Kitchen,Lamp,6,14197,10,76663.8,59709.6,16954.2,UPI,Delivered
+11194,2025-03-01,Xalak Balakrishnan,Amroha,Central,Office Supplies,Notebook,6,8367,20,40161.6,24451.08,15710.52,UPI,Delivered
+11195,2025-10-10,Yash Padmanabhan,Rourkela,East,Sports,Sports Shoes,6,1549,15,7899.9,4728.46,3171.44,Cash on Delivery,Delivered
+11196,2025-07-08,Zinal Shankar,Bally,Central,Fashion,Jeans,1,4312,0,4312.0,3133.71,1178.29,Cash on Delivery,Delivered
+11197,2025-01-17,Mohammed Memon,Maheshtala,East,Electronics,Tablet,4,1496,10,5385.6,4380.25,1005.35,Net Banking,Delivered
+11198,2025-04-26,Yashawini Murty,Kavali,Central,Sports,Football,6,2288,0,13728.0,9429.4,4298.6,UPI,Delivered
+11199,2026-03-13,Yahvi Srinivas,Morbi,East,Home & Kitchen,Lamp,6,14084,15,71828.4,40890.2,30938.2,Credit Card,Delivered
+11200,2025-10-29,Falguni Sekhon,Ahmednagar,Central,Sports,Yoga Mat,6,7186,10,38804.4,26273.88,12530.52,UPI,Delivered
+11201,2025-08-05,Aarnav Rout,Pondicherry,East,Electronics,Headphones,3,10186,0,30558.0,17683.38,12874.62,Net Banking,Delivered
+11202,2025-02-03,Alka Maharaj,Jamshedpur,South,Sports,Sports Shoes,6,4020,15,20502.0,15874.62,4627.38,Cash on Delivery,Delivered
+11203,2026-03-05,Jackson Hora,Yamunanagar,Central,Electronics,Laptop,4,9763,20,31241.6,25599.66,5641.94,UPI,Delivered
+11204,2025-11-21,Kalpit Kumar,Dhule,East,Sports,Cricket Bat,8,11300,20,72320.0,49936.29,22383.71,Credit Card,Delivered
+11205,2025-11-19,Gaurika Dhar,Haldia,North,Home & Kitchen,Cookware Set,6,4482,10,24202.8,14820.35,9382.45,Credit Card,Delivered
+11206,2026-01-06,Chaman Bhavsar,Thiruvananthapuram,West,Office Supplies,Pen Set,2,6266,20,10025.6,6882.81,3142.79,Net Banking,Delivered
+11207,2026-02-22,Vasudha Bath,Katihar,Central,Office Supplies,Printer,3,9308,5,26527.8,20151.61,6376.19,Credit Card,Delivered
+11208,2026-06-02,Oeshi Kulkarni,Surendranagar Dudhrej,South,Home & Kitchen,Water Bottle,6,2432,0,14592.0,9635.04,4956.96,Net Banking,Delivered
+11209,2025-09-27,Gaurang Gera,Bhavnagar,Central,Fashion,Jeans,8,754,5,5730.4,3338.61,2391.79,Cash on Delivery,Delivered
+11210,2025-05-16,Lopa Gulati,Mumbai,Central,Fashion,T-Shirt,7,892,5,5931.8,4847.95,1083.85,Net Banking,Cancelled
+11211,2025-10-28,Karan Murthy,Nizamabad,North,Office Supplies,Pen Set,3,7091,20,17018.4,10469.51,6548.89,Debit Card,Cancelled
+11212,2025-12-30,Karan Balakrishnan,Hazaribagh,West,Home & Kitchen,Lamp,2,12332,0,24664.0,14056.34,10607.66,Cash on Delivery,Delivered
+11213,2026-06-06,Gaurang Krishnan,Gurgaon,North,Office Supplies,Pen Set,8,11970,5,90972.0,68049.75,22922.25,Credit Card,Cancelled
+11214,2026-03-26,Jeet Shukla,Pali,South,Sports,Sports Shoes,6,11541,15,58859.1,38401.51,20457.59,Net Banking,Delivered
+11215,2026-06-15,Arunima Rai,Bahraich,Central,Home & Kitchen,Mixer,4,5371,15,18261.4,11725.68,6535.72,Net Banking,Delivered
+11216,2025-05-27,Vansha Gokhale,Jalandhar,North,Office Supplies,Pen Set,6,6792,10,36676.8,27671.58,9005.22,Credit Card,Delivered
+11217,2025-05-02,Wyatt Bhakta,Mumbai,East,Home & Kitchen,Lamp,6,2129,10,11496.6,7207.14,4289.46,Debit Card,Delivered
+11218,2025-08-26,Yashoda Mittal,Chinsurah,East,Fashion,Jeans,5,4750,20,19000.0,14315.29,4684.71,Credit Card,Delivered
+11219,2025-07-19,Maanas Mane,Kakinada,North,Sports,Sports Shoes,3,948,20,2275.2,1805.79,469.41,Cash on Delivery,Delivered
+11220,2026-04-01,Nathaniel Deep,Nangloi Jat,Central,Electronics,Headphones,4,5117,20,16374.4,10891.53,5482.87,Credit Card,Delivered
+11221,2025-03-30,Raghav Karan,North Dumdum,South,Home & Kitchen,Mixer,2,7781,15,13227.7,9036.89,4190.81,Debit Card,Delivered
+11222,2025-12-01,Isha Sekhon,Amritsar,South,Electronics,Headphones,2,12694,5,24118.6,18001.82,6116.78,Net Banking,Delivered
+11223,2025-02-09,Ansh Sura,Bokaro,West,Office Supplies,Office Chair,2,12080,10,21744.0,17197.62,4546.38,UPI,Returned
+11224,2025-02-06,Arya Gill,Bhubaneswar,North,Sports,Yoga Mat,4,14286,20,45715.2,33303.76,12411.44,Credit Card,Delivered
+11225,2025-07-11,Jatin Badami,Munger,West,Office Supplies,Printer,4,4846,15,16476.4,9735.69,6740.71,Debit Card,Delivered
+11226,2025-08-02,Omisha Bajaj,Cuttack,South,Electronics,Tablet,4,552,15,1876.8,1066.32,810.48,UPI,Delivered
+11227,2025-12-24,Samuel Prabhakar,Asansol,West,Home & Kitchen,Lamp,7,10838,20,60692.8,37227.34,23465.46,Net Banking,Delivered
+11228,2026-05-17,Ojasvi Deep,Kirari Suleman Nagar,West,Fashion,Shoes,4,14836,10,53409.6,39007.89,14401.71,Net Banking,Delivered
+11229,2025-10-22,Tejas Aurora,Phagwara,West,Office Supplies,Pen Set,2,4086,0,8172.0,6619.22,1552.78,Cash on Delivery,Delivered
+11230,2025-12-22,Robert Dube,Gandhidham,West,Office Supplies,Notebook,3,8114,10,21907.8,15956.89,5950.91,Credit Card,Delivered
+11231,2025-10-02,Siddharth Sidhu,Alwar,Central,Office Supplies,Desk Organizer,7,11759,5,78197.35,43620.04,34577.31,Credit Card,Cancelled
+11232,2026-03-29,Odika Ramachandran,Erode,West,Office Supplies,Notebook,6,4786,10,25844.4,17083.97,8760.43,Cash on Delivery,Delivered
+11233,2025-02-16,Yashoda Choudhry,Nagpur,East,Electronics,Headphones,8,12430,5,94468.0,60625.52,33842.48,Cash on Delivery,Delivered
+11234,2025-12-04,Indrajit Patla,Nellore,South,Sports,Football,4,13272,0,53088.0,42785.05,10302.95,Net Banking,Delivered
+11235,2025-03-06,Hemangini Choudhary,Ujjain,North,Electronics,Smartwatch,2,13286,10,23914.8,19043.4,4871.4,Net Banking,Delivered
+11236,2025-08-23,Vedika Kota,Rewa,East,Sports,Football,3,14232,20,34156.8,22433.92,11722.88,Credit Card,Cancelled
+11237,2025-02-06,Advik Das,Nadiad,North,Home & Kitchen,Chair,4,9559,5,36324.2,29197.53,7126.67,Net Banking,Delivered
+11238,2025-08-24,Hamsini Jaggi,Mau,South,Office Supplies,Desk Organizer,1,3071,10,2763.9,1745.12,1018.78,UPI,Delivered
+11239,2025-03-20,Hemani Raja,South Dumdum,North,Electronics,Smartwatch,7,2649,10,16688.7,13062.84,3625.86,Net Banking,Delivered
+11240,2025-06-05,Anusha Jayaraman,South Dumdum,North,Office Supplies,Notebook,1,12667,20,10133.6,7228.45,2905.15,Net Banking,Delivered
+11241,2025-01-24,Praneel Patel,Tumkur,East,Fashion,Backpack,5,13357,10,60106.5,39958.27,20148.23,Debit Card,Delivered
+11242,2025-08-16,Harinakshi Mander,Erode,West,Electronics,Headphones,8,6669,10,48016.8,31977.96,16038.84,Net Banking,Delivered
+11243,2026-02-08,Brinda Barad,Salem,East,Home & Kitchen,Lamp,4,6765,0,27060.0,22139.18,4920.82,Net Banking,Delivered
+11244,2026-05-04,Ira Doshi,Rajahmundry,Central,Office Supplies,Printer,1,7010,5,6659.5,4466.61,2192.89,UPI,Delivered
+11245,2026-05-17,Arjun Chaudhuri,Ulhasnagar,Central,Home & Kitchen,Cookware Set,2,2062,20,3299.2,1965.33,1333.87,Credit Card,Delivered
+11246,2025-03-02,Sanaya Pandya,Mathura,West,Office Supplies,Office Chair,8,9075,20,58080.0,43871.14,14208.86,Debit Card,Delivered
+11247,2025-01-06,Arya Vasa,Jalandhar,East,Home & Kitchen,Cookware Set,1,5766,20,4612.8,3282.73,1330.07,Credit Card,Delivered
+11248,2026-05-10,Mekhala Nigam,Amroha,Central,Office Supplies,Office Chair,8,5628,5,42772.8,27241.84,15530.96,Net Banking,Cancelled
+11249,2025-01-14,Andrew Sanghvi,Kolkata,South,Electronics,Laptop,7,11956,0,83692.0,54519.92,29172.08,Net Banking,Delivered
+11250,2026-03-11,Prisha Badami,Shimoga,West,Fashion,Jeans,8,14749,0,117992.0,66140.03,51851.97,Credit Card,Delivered
+11251,2025-01-10,Fariq Raman,Kakinada,East,Sports,Dumbbell Set,3,12771,20,30650.4,20318.14,10332.26,UPI,Delivered
+11252,2025-06-19,Logan Dewan,Mira-Bhayandar,South,Home & Kitchen,Water Bottle,6,10577,10,57115.8,40108.36,17007.44,Debit Card,Delivered
+11253,2026-04-19,Turvi Baral,Udaipur,South,Fashion,Backpack,6,9009,20,43243.2,26717.15,16526.05,Debit Card,Cancelled
+11254,2025-06-03,Libni Bhasin,Raebareli,West,Fashion,Jeans,8,660,10,4752.0,3147.73,1604.27,UPI,Returned
+11255,2025-12-05,Triya Doshi,Thanjavur,North,Electronics,Headphones,4,3764,0,15056.0,10466.74,4589.26,UPI,Delivered
+11256,2025-12-20,Manya Sur,Madhyamgram,North,Sports,Football,2,6241,20,9985.6,7873.67,2111.93,Credit Card,Delivered
+11257,2025-09-18,Meera Kaur,Shimla,Central,Office Supplies,Office Chair,5,6517,20,26068.0,19735.74,6332.26,Net Banking,Delivered
+11258,2025-09-27,Tarak Anand,Burhanpur,Central,Fashion,T-Shirt,3,2187,5,6232.95,3899.31,2333.64,UPI,Delivered
+11259,2025-10-11,Hema Sachdev,Agartala,Central,Sports,Sports Shoes,7,5909,20,33090.4,25096.89,7993.51,Cash on Delivery,Delivered
+11260,2025-06-18,Lakshit Sen,Silchar,West,Electronics,Smartphone,4,1996,20,6387.2,3765.59,2621.61,UPI,Delivered
+11261,2026-05-28,Chandresh Bhattacharyya,Fatehpur,North,Electronics,Smartphone,8,7469,15,50789.2,32419.46,18369.74,Credit Card,Delivered
+11262,2025-11-21,Kamya Mody,Kozhikode,Central,Office Supplies,Desk Organizer,8,6316,10,45475.2,35308.55,10166.65,UPI,Cancelled
+11263,2026-03-29,Darpan Kulkarni,Phusro,West,Fashion,Jeans,5,12154,5,57731.5,44843.9,12887.6,Debit Card,Delivered
+11264,2026-04-23,Omkaar Natarajan,Srinagar,East,Sports,Dumbbell Set,6,3416,0,20496.0,16065.94,4430.06,Cash on Delivery,Delivered
+11265,2025-01-11,Baghyawati Chakrabarti,Panihati,South,Sports,Football,7,6630,5,44089.5,35358.1,8731.4,Cash on Delivery,Delivered
+11266,2025-09-17,Aadhya Balakrishnan,Tiruvottiyur,Central,Fashion,T-Shirt,5,5881,0,29405.0,23405.82,5999.18,UPI,Delivered
+11267,2025-09-17,Hitesh Parmer,Raipur,East,Electronics,Headphones,8,7025,0,56200.0,46019.33,10180.67,UPI,Returned
+11268,2025-04-17,Mitesh Sami,Solapur,North,Electronics,Smartwatch,8,8533,5,64850.8,43957.89,20892.91,Debit Card,Delivered
+11269,2025-05-03,Umang Doctor,Ulhasnagar,North,Fashion,Jeans,3,1856,15,4732.8,3668.85,1063.95,Cash on Delivery,Delivered
+11270,2025-07-18,Jai Acharya,Phagwara,Central,Electronics,Headphones,2,14555,20,23288.0,14553.12,8734.88,UPI,Delivered
+11271,2026-02-17,Nandini Bose,Ulhasnagar,West,Home & Kitchen,Cookware Set,6,8959,0,53754.0,43215.38,10538.62,UPI,Delivered
+11272,2025-10-10,Henry Datta,Tadipatri,Central,Sports,Football,5,1875,5,8906.25,5964.67,2941.58,Credit Card,Delivered
+11273,2025-05-01,Osha Kalita,Mau,East,Office Supplies,Printer,1,5598,10,5038.2,3533.55,1504.65,Cash on Delivery,Delivered
+11274,2025-07-06,Kai Chopra,Khammam,North,Electronics,Tablet,8,1944,0,15552.0,12408.37,3143.63,Credit Card,Delivered
+11275,2025-09-10,Bhanumati Radhakrishnan,Kulti,East,Electronics,Smartphone,1,4063,10,3656.7,2465.69,1191.01,Credit Card,Delivered
+11276,2025-05-24,Arjun Bajaj,Vadodara,Central,Fashion,Shoes,1,6714,10,6042.6,3613.84,2428.76,Debit Card,Delivered
+11277,2026-03-27,Vincent Chandra,Faridabad,East,Fashion,Shoes,4,3401,10,12243.6,7591.35,4652.25,UPI,Delivered
+11278,2025-06-24,Yatan Hayre,Mumbai,North,Sports,Yoga Mat,6,13154,20,63139.2,42392.4,20746.8,Net Banking,Delivered
+11279,2025-10-23,Gopal Agarwal,Madurai,South,Sports,Sports Shoes,4,12004,15,40813.6,26270.44,14543.16,Debit Card,Delivered
+11280,2025-09-22,Mohammed Savant,Bhopal,South,Sports,Sports Shoes,5,1986,20,7944.0,6028.07,1915.93,Cash on Delivery,Delivered
+11281,2025-11-27,Tanay Wali,Vellore,East,Electronics,Tablet,3,8285,5,23612.25,15965.58,7646.67,Net Banking,Delivered
+11282,2025-01-09,Sneha Cheema,Kalyan-Dombivli,South,Sports,Cricket Bat,6,11989,0,71934.0,51789.42,20144.58,Cash on Delivery,Delivered
+11283,2025-07-10,Tripti Prasad,Hospet,North,Home & Kitchen,Mixer,3,6365,10,17185.5,10207.18,6978.32,Cash on Delivery,Delivered
+11284,2025-09-07,Onkar Bassi,Bokaro,East,Office Supplies,Office Chair,7,12475,15,74226.25,50315.34,23910.91,Debit Card,Delivered
+11285,2026-06-04,Fariq Chandran,Jalna,North,Office Supplies,Desk Organizer,5,1157,5,5495.75,4155.1,1340.65,Cash on Delivery,Delivered
+11286,2025-06-20,Henry Vohra,Gandhinagar,East,Home & Kitchen,Lamp,7,10216,0,71512.0,42498.65,29013.35,Net Banking,Returned
+11287,2025-02-25,Chakradhar Peri,Shahjahanpur,North,Sports,Football,3,2628,10,7095.6,5413.33,1682.27,Debit Card,Delivered
+11288,2025-06-01,Vritti Batta,North Dumdum,South,Fashion,Shoes,8,6987,5,53101.2,35809.26,17291.94,Credit Card,Delivered
+11289,2025-09-08,Janani Babu,Proddatur,South,Electronics,Smartphone,4,14553,5,55301.4,36934.05,18367.35,Net Banking,Delivered
+11290,2026-02-08,Omya Sha,Nagpur,South,Home & Kitchen,Mixer,8,3110,10,22392.0,12919.66,9472.34,Cash on Delivery,Delivered
+11291,2025-05-17,Ekbal Bhardwaj,Mirzapur,West,Office Supplies,Printer,2,6850,5,13015.0,8276.97,4738.03,Debit Card,Cancelled
+11292,2025-01-28,Ojasvi Lad,Jaunpur,South,Office Supplies,Office Chair,7,9250,0,64750.0,41676.61,23073.39,Net Banking,Delivered
+11293,2026-02-12,Ikbal Bhat,Ramagundam,North,Fashion,Shoes,6,6068,20,29126.4,22493.57,6632.83,Credit Card,Delivered
+11294,2026-01-29,Vihaan Date,Hajipur,South,Fashion,T-Shirt,4,5446,15,18516.4,10648.22,7868.18,Cash on Delivery,Delivered
+11295,2026-03-08,Ishaan Yadav,Darbhanga,South,Home & Kitchen,Chair,8,1070,10,7704.0,6230.98,1473.02,Credit Card,Delivered
+11296,2025-04-14,Ubika Thaker,Panchkula,West,Sports,Cricket Bat,8,13709,0,109672.0,70573.65,39098.35,UPI,Delivered
+11297,2026-02-16,Maya Nagy,Bhind,West,Fashion,Backpack,7,11744,15,69876.8,38650.88,31225.92,UPI,Delivered
+11298,2025-12-10,Banjeet Oak,Pali,Central,Home & Kitchen,Mixer,8,8725,10,62820.0,47797.91,15022.09,Debit Card,Delivered
+11299,2025-12-12,Manthan Anand,Salem,Central,Fashion,Jacket,7,14759,0,103313.0,61017.13,42295.87,Debit Card,Delivered
+11300,2025-05-05,Tanay Roy,Faridabad,West,Sports,Dumbbell Set,7,1295,15,7705.25,4823.97,2881.28,Cash on Delivery,Delivered
+11301,2025-01-25,Isaac Khosla,Nangloi Jat,Central,Sports,Yoga Mat,5,7474,10,33633.0,24627.73,9005.27,Debit Card,Delivered
+11302,2025-02-06,Maya Natt,Tezpur,Central,Home & Kitchen,Chair,1,7819,10,7037.1,4436.01,2601.09,UPI,Delivered
+11303,2025-04-07,Rohan Dixit,Kolhapur,South,Electronics,Tablet,7,4573,5,30410.45,17415.84,12994.61,Credit Card,Delivered
+11304,2026-06-21,Nikita Naik,Sri Ganganagar,Central,Office Supplies,Pen Set,6,8004,20,38419.2,23662.66,14756.54,Cash on Delivery,Delivered
+11305,2025-04-14,Jackson Comar,Erode,West,Home & Kitchen,Water Bottle,1,2904,20,2323.2,1890.5,432.7,Net Banking,Returned
+11306,2025-09-21,Reva Devan,Nangloi Jat,North,Electronics,Headphones,5,7422,15,31543.5,17539.56,14003.94,Cash on Delivery,Returned
+11307,2025-09-07,Ati Kara,Tirunelveli,North,Fashion,Backpack,5,5467,20,21868.0,15062.47,6805.53,Debit Card,Delivered
+11308,2025-02-16,Omkaar Bhatti,Rohtak,Central,Fashion,Jacket,5,12736,5,60496.0,37794.91,22701.09,Cash on Delivery,Cancelled
+11309,2026-03-01,Zaid Biswas,Vellore,South,Home & Kitchen,Water Bottle,1,7171,5,6812.45,3781.28,3031.17,Debit Card,Delivered
+11310,2025-11-29,Ekansh Kannan,Amaravati,South,Sports,Yoga Mat,2,4126,5,7839.4,4349.92,3489.48,UPI,Delivered
+11311,2026-02-03,Jeremiah Chander,Amaravati,West,Sports,Dumbbell Set,7,10900,20,61040.0,38990.1,22049.9,Net Banking,Delivered
+11312,2026-05-26,Indira Mangat,Ongole,South,Home & Kitchen,Water Bottle,6,13977,15,71282.7,42126.67,29156.03,Net Banking,Delivered
+11313,2026-05-14,Daksha Mangal,Bhusawal,Central,Office Supplies,Pen Set,7,1028,20,5756.8,4670.41,1086.39,Debit Card,Delivered
+11314,2026-04-24,Akshay Chhabra,Coimbatore,North,Sports,Yoga Mat,5,5281,10,23764.5,15967.48,7797.02,Credit Card,Delivered
+11315,2025-01-24,Eiravati Prabhakar,Hajipur,East,Fashion,Backpack,6,9755,15,49750.5,32942.6,16807.9,Net Banking,Delivered
+11316,2025-05-07,Yashawini Das,Buxar,North,Fashion,Jacket,3,6700,20,16080.0,12963.39,3116.61,Cash on Delivery,Delivered
+11317,2026-02-15,Damyanti Rege,Narasaraopet,Central,Electronics,Tablet,5,3426,5,16273.5,12319.95,3953.55,Cash on Delivery,Delivered
+11318,2025-11-22,Chameli Goswami,Bhatpara,Central,Fashion,Jacket,5,5733,10,25798.5,18579.42,7219.08,Net Banking,Delivered
+11319,2026-04-06,Wridesh Dugal,Berhampore,South,Fashion,Jacket,8,12899,15,87713.2,55022.19,32691.01,Credit Card,Delivered
+11320,2025-04-11,Ethan Kala,Khammam,West,Electronics,Tablet,6,12999,15,66294.9,48207.76,18087.14,Net Banking,Delivered
+11321,2025-05-22,Sanaya Srinivas,Narasaraopet,Central,Office Supplies,Desk Organizer,4,10927,0,43708.0,31342.85,12365.15,Net Banking,Delivered
+11322,2025-06-20,Aadhya Parmar,Cuttack,Central,Electronics,Tablet,7,874,10,5506.2,3935.0,1571.2,Cash on Delivery,Delivered
+11323,2025-06-15,Christopher Dhar,Thane,West,Home & Kitchen,Mixer,7,9544,20,53446.4,41855.39,11591.01,Debit Card,Delivered
+11324,2025-10-28,Adweta Virk,Asansol,North,Fashion,Jeans,8,12178,5,92552.8,58968.68,33584.12,UPI,Delivered
+11325,2025-09-05,Neelima Bajwa,Yamunanagar,South,Office Supplies,Desk Organizer,4,11701,20,37443.2,25078.94,12364.26,Cash on Delivery,Delivered
+11326,2025-03-13,Lajita Borde,Kurnool,North,Electronics,Tablet,6,14788,5,84291.6,51933.16,32358.44,UPI,Delivered
+11327,2026-03-04,Aishani Brar,Aizawl,East,Office Supplies,Office Chair,8,14625,15,99450.0,56586.92,42863.08,Net Banking,Delivered
+11328,2025-03-03,Shivansh Kunda,Khandwa,East,Sports,Sports Shoes,1,7684,15,6531.4,5052.0,1479.4,Cash on Delivery,Delivered
+11329,2026-03-27,Faqid Badal,Khandwa,West,Electronics,Headphones,7,12241,20,68549.6,49349.02,19200.58,UPI,Delivered
+11330,2025-12-14,Aarna Mukherjee,Howrah,South,Home & Kitchen,Lamp,2,12329,5,23425.1,15201.61,8223.49,Credit Card,Delivered
+11331,2026-05-19,Damini Chanda,Durg,South,Fashion,Shoes,2,5907,0,11814.0,7959.39,3854.61,Debit Card,Delivered
+11332,2025-02-06,Urmi Sodhi,Anantapur,South,Office Supplies,Pen Set,8,11961,10,86119.2,60578.18,25541.02,Credit Card,Delivered
+11333,2025-11-11,Sai Sami,Shahjahanpur,South,Electronics,Smartphone,6,9733,10,52558.2,39036.39,13521.81,Net Banking,Delivered
+11334,2025-10-27,Chakradhar Deshpande,Farrukhabad,West,Office Supplies,Desk Organizer,5,3030,5,14392.5,8485.27,5907.23,Debit Card,Delivered
+11335,2026-01-08,Bahadurjit Ratta,Kollam,Central,Electronics,Smartphone,5,2930,20,11720.0,6484.18,5235.82,Net Banking,Delivered
+11336,2026-05-29,Rohan Vasa,Chandigarh,East,Sports,Football,6,11048,5,62973.6,44618.47,18355.13,Net Banking,Delivered
+11337,2025-01-15,Saumya Lala,Uluberia,North,Office Supplies,Printer,8,3373,15,22936.4,18170.81,4765.59,Debit Card,Delivered
+11338,2025-05-03,Dayita Agarwal,Belgaum,South,Fashion,Jeans,3,5059,20,12141.6,9228.39,2913.21,Debit Card,Delivered
+11339,2025-02-03,Balhaar Narain,Bhimavaram,West,Sports,Cricket Bat,4,12646,5,48054.8,31147.26,16907.54,UPI,Returned
+11340,2025-03-23,Hemani Tiwari,Arrah,North,Sports,Cricket Bat,5,9565,20,38260.0,29788.61,8471.39,Cash on Delivery,Delivered
+11341,2025-09-08,Chavvi Seshadri,Guntur,South,Fashion,Jeans,5,13562,5,64419.5,47426.84,16992.66,Cash on Delivery,Delivered
+11342,2025-03-07,Abha Nigam,Siliguri,South,Sports,Yoga Mat,5,1996,5,9481.0,7091.8,2389.2,Net Banking,Delivered
+11343,2025-04-11,Rushil Kibe,Kolkata,Central,Fashion,Jeans,4,10095,20,32304.0,21930.09,10373.91,UPI,Delivered
+11344,2025-07-22,Hitesh Nadkarni,Khora ,North,Electronics,Smartphone,8,2407,15,16367.6,9370.68,6996.92,Net Banking,Delivered
+11345,2025-04-25,Libni Ram,Gangtok,West,Sports,Dumbbell Set,5,9827,0,49135.0,34741.52,14393.48,Credit Card,Delivered
+11346,2026-05-20,Imaran Natt,Dindigul,South,Sports,Dumbbell Set,1,4624,15,3930.4,2799.88,1130.52,Debit Card,Delivered
+11347,2025-10-09,Divya Mall,Sambalpur,Central,Sports,Yoga Mat,5,4828,20,19312.0,11920.06,7391.94,Net Banking,Delivered
+11348,2026-06-06,Dalaja Wagle,Kollam,West,Office Supplies,Notebook,3,8488,0,25464.0,16199.84,9264.16,Cash on Delivery,Delivered
+11349,2025-07-07,Daksha Ahuja,Chinsurah,South,Electronics,Smartwatch,5,2049,15,8708.25,5594.67,3113.58,UPI,Delivered
+11350,2025-11-04,Indira Choudhry,Anantapuram,Central,Fashion,Shoes,5,5743,20,22972.0,15561.38,7410.62,Credit Card,Delivered
+11351,2025-06-11,Jasmit Yogi,Purnia,Central,Fashion,Shoes,3,3644,15,9292.2,7082.23,2209.97,Credit Card,Delivered
+11352,2025-09-27,Praneel Mane,Ballia,West,Sports,Dumbbell Set,7,13275,10,83632.5,51162.63,32469.87,Debit Card,Delivered
+11353,2026-03-12,Reva Mammen,Kanpur,Central,Home & Kitchen,Water Bottle,6,14086,10,76064.4,51071.25,24993.15,Cash on Delivery,Delivered
+11354,2025-05-24,Krish More,Junagadh,West,Electronics,Smartwatch,1,7197,10,6477.3,4691.92,1785.38,Debit Card,Delivered
+11355,2026-03-14,Anjali Rama,Karimnagar,West,Fashion,Jeans,5,5329,10,23980.5,13342.59,10637.91,Debit Card,Delivered
+11356,2025-09-06,Ekavir Tara,Nizamabad,South,Fashion,Jeans,8,14531,10,104623.2,60560.65,44062.55,Debit Card,Delivered
+11357,2026-05-14,Chatresh Sood,Saharsa,South,Sports,Dumbbell Set,1,13299,15,11304.15,8316.53,2987.62,Debit Card,Returned
+11358,2025-10-10,Chaman More,Dehradun,Central,Sports,Dumbbell Set,1,2161,0,2161.0,1561.75,599.25,Debit Card,Delivered
+11359,2026-02-28,Liam Ghose,Raebareli,South,Home & Kitchen,Mixer,8,2700,0,21600.0,13772.75,7827.25,Credit Card,Delivered
+11360,2025-09-24,Chanchal Mangat,Bhilai,Central,Sports,Football,2,7680,5,14592.0,9317.25,5274.75,Net Banking,Delivered
+11361,2026-01-05,Lila Ahluwalia,Deoghar,West,Electronics,Smartphone,2,14765,10,26577.0,21486.02,5090.98,Credit Card,Delivered
+11362,2025-09-23,Bhavna Jhaveri,New Delhi,East,Office Supplies,Printer,8,6434,10,46324.8,27967.49,18357.31,Net Banking,Delivered
+11363,2026-05-14,Jasmit Sinha,Jalgaon,North,Electronics,Smartphone,2,11022,15,18737.4,12467.48,6269.92,Net Banking,Delivered
+11364,2026-06-01,Chatresh Bali,Ghaziabad,East,Sports,Yoga Mat,1,9768,15,8302.8,6798.55,1504.25,Net Banking,Delivered
+11365,2025-04-26,Indira Sant,Tadipatri,Central,Sports,Yoga Mat,2,12532,0,25064.0,17610.79,7453.21,Credit Card,Delivered
+11366,2026-03-18,Dalbir Bhandari,Kadapa,East,Electronics,Tablet,8,10494,5,79754.4,60056.26,19698.14,Cash on Delivery,Delivered
+11367,2026-06-25,Yagnesh Soni,Guntur,West,Fashion,Shoes,2,3476,20,5561.6,3569.15,1992.45,UPI,Delivered
+11368,2026-03-14,William Som,Vijayawada,South,Home & Kitchen,Mixer,7,809,0,5663.0,3459.03,2203.97,Debit Card,Cancelled
+11369,2025-12-30,Yagnesh Arora,Mumbai,Central,Sports,Yoga Mat,8,11208,5,85180.8,64556.87,20623.93,Credit Card,Delivered
+11370,2025-02-10,Gaurang Patil,Jamalpur,South,Fashion,Jeans,5,3475,0,17375.0,9679.28,7695.72,Net Banking,Delivered
+11371,2025-06-17,Omaja Lad,Kishanganj,West,Electronics,Headphones,6,4270,5,24339.0,14711.94,9627.06,Debit Card,Delivered
+11372,2026-01-20,Bachittar Mahajan,Nadiad,North,Fashion,Shoes,1,2749,15,2336.65,1362.83,973.82,Cash on Delivery,Cancelled
+11373,2025-07-30,Samuel Pradhan,Bihar Sharif,West,Fashion,Jacket,1,7820,15,6647.0,4372.25,2274.75,Net Banking,Delivered
+11374,2026-05-16,Lipika Chandra,Thane,Central,Electronics,Smartphone,2,3168,5,6019.2,3506.16,2513.04,Debit Card,Delivered
+11375,2026-01-04,Pooja Khanna,Uluberia,West,Home & Kitchen,Chair,4,3946,0,15784.0,12089.65,3694.35,Debit Card,Delivered
+11376,2025-04-13,Krish Mangal,Aurangabad,East,Office Supplies,Notebook,1,6726,15,5717.1,3762.33,1954.77,Debit Card,Returned
+11377,2026-02-04,Aditya Mani,Ranchi,West,Electronics,Smartwatch,5,4257,0,21285.0,15444.75,5840.25,UPI,Returned
+11378,2025-01-10,Pranit Gaba,Panihati,South,Home & Kitchen,Water Bottle,1,2805,5,2664.75,1593.22,1071.53,Net Banking,Delivered
+11379,2025-10-28,Ishaan Vohra,Thoothukudi,East,Office Supplies,Notebook,1,10268,5,9754.6,7646.76,2107.84,Net Banking,Delivered
+11380,2025-07-05,Januja Upadhyay,Fatehpur,East,Fashion,Jacket,3,3361,20,8066.4,6538.87,1527.53,UPI,Delivered
+11381,2025-09-29,Ladli Rajagopalan,Vellore,Central,Electronics,Smartwatch,4,5514,15,18747.6,13476.42,5271.18,Debit Card,Delivered
+11382,2025-05-28,Mohammed Varkey,Shimla,West,Electronics,Headphones,1,8208,0,8208.0,6143.17,2064.83,UPI,Delivered
+11383,2025-08-17,Bina Lall,Warangal,North,Sports,Sports Shoes,3,3091,0,9273.0,5137.55,4135.45,Cash on Delivery,Returned
+11384,2025-01-01,Divya Sachdeva,Bhiwandi,East,Electronics,Smartwatch,8,7300,20,46720.0,31251.58,15468.42,Cash on Delivery,Delivered
+11385,2025-04-09,Ekavir Shetty,Mangalore,West,Home & Kitchen,Cookware Set,6,11254,20,54019.2,35042.65,18976.55,Cash on Delivery,Delivered
+11386,2025-05-27,Sai Doctor,Muzaffarnagar,South,Sports,Football,3,4093,20,9823.2,5747.04,4076.16,UPI,Delivered
+11387,2025-11-05,Yutika Chaudhuri,Nagpur,East,Office Supplies,Pen Set,2,4592,5,8724.8,5389.14,3335.66,Cash on Delivery,Delivered
+11388,2026-01-19,Ekaraj Agate,Udaipur,South,Sports,Sports Shoes,5,12950,5,61512.5,39278.49,22234.01,Net Banking,Delivered
+11389,2025-01-15,Tripti Khare,Hajipur,South,Electronics,Smartwatch,1,13512,5,12836.4,10454.9,2381.5,UPI,Delivered
+11390,2026-05-11,Tripti Luthra,Bhubaneswar,East,Fashion,Jeans,7,5784,0,40488.0,28522.31,11965.69,Credit Card,Delivered
+11391,2026-03-27,Baghyawati Ram,Surat,North,Sports,Dumbbell Set,8,4019,15,27329.2,19615.65,7713.55,Debit Card,Delivered
+11392,2026-05-15,Raagini Sandal,Panchkula,Central,Sports,Yoga Mat,6,3552,10,19180.8,12315.33,6865.47,Cash on Delivery,Delivered
+11393,2025-01-27,Suhani Sachdeva,Imphal,Central,Home & Kitchen,Lamp,5,1534,10,6903.0,4591.59,2311.41,Credit Card,Delivered
+11394,2025-12-22,Nakul More,Aurangabad,East,Office Supplies,Notebook,2,9518,10,17132.4,10007.05,7125.35,Cash on Delivery,Delivered
+11395,2025-08-16,Anvi Krishna,Gwalior,North,Electronics,Tablet,3,7013,20,16831.2,10142.77,6688.43,Credit Card,Delivered
+11396,2026-01-07,Harini Hegde,Hubli–Dharwad,Central,Home & Kitchen,Lamp,3,9722,20,23332.8,16140.75,7192.05,Credit Card,Delivered
+11397,2025-08-20,Bimala Shah,Jamshedpur,South,Sports,Football,6,3100,0,18600.0,13646.95,4953.05,Net Banking,Returned
+11398,2026-02-15,Yasti Palla,Ranchi,East,Sports,Dumbbell Set,4,5061,0,20244.0,16376.29,3867.71,Cash on Delivery,Cancelled
+11399,2025-11-04,Zashil Kumar,Hospet,North,Office Supplies,Desk Organizer,8,5774,5,43882.4,32684.4,11198.0,UPI,Delivered
+11400,2025-03-10,Diya Sastry,Kalyan-Dombivli,North,Sports,Yoga Mat,4,12517,20,40054.4,28453.68,11600.72,Cash on Delivery,Delivered
+11401,2026-02-05,Widisha Bera,Saharanpur,Central,Office Supplies,Printer,4,6910,5,26258.0,19022.42,7235.58,Credit Card,Delivered
+11402,2025-05-07,Pallavi Khosla,Jamalpur,Central,Home & Kitchen,Mixer,4,5025,5,19095.0,15104.38,3990.62,Credit Card,Delivered
+11403,2026-06-21,Yashica Dada,Siwan,North,Fashion,Shoes,6,676,0,4056.0,2800.94,1255.06,Net Banking,Delivered
+11404,2025-03-14,Lakshit Prabhu,Anand,East,Office Supplies,Pen Set,2,9367,20,14987.2,10081.58,4905.62,Debit Card,Returned
+11405,2025-06-22,Bhavika Ramanathan,Motihari,West,Electronics,Smartwatch,5,2348,15,9979.0,6635.99,3343.01,Debit Card,Delivered
+11406,2026-03-19,Vansha Kumar,Bahraich,West,Electronics,Laptop,6,4453,15,22710.3,17621.18,5089.12,UPI,Delivered
+11407,2025-09-15,Jacob Boase,Vijayawada,East,Home & Kitchen,Water Bottle,5,10990,20,43960.0,28080.95,15879.05,UPI,Delivered
+11408,2025-09-30,Anvi Mallick,Warangal,North,Office Supplies,Printer,8,4127,20,26412.8,17620.43,8792.37,Cash on Delivery,Delivered
+11409,2025-04-11,Yamini Sharma,Rohtak,Central,Sports,Dumbbell Set,7,1189,20,6658.4,3855.92,2802.48,UPI,Delivered
+11410,2025-02-10,Chameli Dua,Hyderabad,East,Fashion,Shoes,7,13857,15,82449.15,61337.06,21112.09,Cash on Delivery,Cancelled
+11411,2025-01-27,Hema Singhal,Phagwara,South,Sports,Sports Shoes,1,7032,15,5977.2,4367.23,1609.97,Net Banking,Delivered
+11412,2025-09-17,Faqid Gade,Jalgaon,East,Home & Kitchen,Mixer,5,7252,0,36260.0,27080.62,9179.38,Debit Card,Delivered
+11413,2025-09-27,Brijesh Ghosh,Vijayawada,South,Fashion,Shoes,8,13340,0,106720.0,68046.63,38673.37,Credit Card,Delivered
+11414,2025-06-26,Dayita Wason,Asansol,West,Sports,Yoga Mat,7,12842,10,80904.6,61557.19,19347.41,UPI,Delivered
+11415,2025-04-03,Leela Gulati,Karawal Nagar,West,Sports,Sports Shoes,4,5686,10,20469.6,11818.13,8651.47,Debit Card,Delivered
+11416,2026-03-25,Kavya Mukherjee,Buxar,East,Fashion,Jacket,4,4836,15,16442.4,10599.76,5842.64,Credit Card,Returned
+11417,2026-06-03,Leela Raval,Muzaffarpur,Central,Home & Kitchen,Mixer,2,3609,20,5774.4,3660.06,2114.34,Debit Card,Delivered
+11418,2025-04-03,Kavya Desai,Aizawl,Central,Sports,Football,7,10633,0,74431.0,44928.58,29502.42,Cash on Delivery,Cancelled
+11419,2025-04-17,Theodore Saraf,Berhampur,East,Fashion,Shoes,6,7000,5,39900.0,31869.72,8030.28,Net Banking,Delivered
+11420,2025-06-08,Chakradhar Vig,Jehanabad,East,Electronics,Headphones,4,7750,0,31000.0,19108.21,11891.79,UPI,Delivered
+11421,2025-10-31,Bhavna Swaminathan,Ajmer,South,Fashion,Jeans,4,7714,5,29313.2,17272.85,12040.35,UPI,Cancelled
+11422,2025-07-16,Om Mody,Davanagere,West,Office Supplies,Desk Organizer,7,9614,20,53838.4,44123.83,9714.57,Credit Card,Delivered
+11423,2026-01-08,Rayaan Choudhry,Udaipur,East,Sports,Dumbbell Set,7,12735,10,80230.5,59436.47,20794.03,Cash on Delivery,Delivered
+11424,2025-09-10,Laksh Krish,Vijayawada,Central,Fashion,Shoes,6,1762,5,10043.4,6396.13,3647.27,Net Banking,Delivered
+11425,2025-12-23,Harish Dhawan,Bellary,Central,Sports,Dumbbell Set,6,2217,20,10641.6,6507.47,4134.13,Credit Card,Delivered
+11426,2026-03-23,Dhruv Subramaniam,Ozhukarai,North,Sports,Cricket Bat,8,10638,15,72338.4,49495.81,22842.59,Credit Card,Delivered
+11427,2025-06-01,Triya Nagi,Danapur,North,Office Supplies,Office Chair,1,6195,15,5265.75,4129.64,1136.11,Debit Card,Delivered
+11428,2026-05-18,Hemangini Ravi,Rajkot,West,Home & Kitchen,Lamp,5,12423,0,62115.0,46131.28,15983.72,Credit Card,Returned
+11429,2026-06-05,Pooja Cherian,Bilaspur,West,Fashion,Jacket,5,9321,10,41944.5,26812.77,15131.73,Credit Card,Delivered
+11430,2026-01-02,Yatin Bahri,Alwar,Central,Sports,Yoga Mat,1,10487,0,10487.0,7784.19,2702.81,UPI,Delivered
+11431,2025-07-19,Jagdish Gera,Ballia,South,Electronics,Tablet,2,9179,15,15604.3,11659.57,3944.73,Net Banking,Delivered
+11432,2025-12-06,Udyati Jain,Haldia,North,Fashion,Jeans,1,11139,15,9468.15,7070.25,2397.9,UPI,Returned
+11433,2025-12-18,Waida Savant,Jodhpur,South,Sports,Dumbbell Set,7,6747,15,40144.65,23580.87,16563.78,UPI,Delivered
+11434,2026-02-16,Jagrati Borra,Ratlam,South,Fashion,Jacket,5,8686,0,43430.0,26050.74,17379.26,Credit Card,Delivered
+11435,2025-01-21,Parth Das,Bellary,Central,Electronics,Headphones,8,12817,0,102536.0,70897.92,31638.08,UPI,Returned
+11436,2025-01-13,Gagan Minhas,Warangal,North,Electronics,Headphones,2,3260,0,6520.0,5282.32,1237.68,Debit Card,Delivered
+11437,2025-07-13,Faris Patla,Fatehpur,Central,Electronics,Tablet,6,14579,0,87474.0,70682.68,16791.32,Cash on Delivery,Delivered
+11438,2025-07-01,Nimrat Maharaj,Thiruvananthapuram,West,Fashion,Shoes,2,14788,5,28097.2,20003.07,8094.13,Credit Card,Delivered
+11439,2025-11-16,Vedika Arya,Mira-Bhayandar,East,Office Supplies,Notebook,1,9307,0,9307.0,7147.27,2159.73,UPI,Delivered
+11440,2025-06-08,Owen Venkatesh,Kozhikode,Central,Fashion,Backpack,3,2133,15,5439.15,3275.2,2163.95,Debit Card,Returned
+11441,2025-09-10,Laksh Kohli,Kumbakonam,East,Sports,Dumbbell Set,8,2406,20,15398.4,8741.29,6657.11,Credit Card,Delivered
+11442,2026-05-07,Widisha Pandey,Mangalore,Central,Office Supplies,Printer,7,1181,10,7440.3,4209.93,3230.37,UPI,Delivered
+11443,2025-10-17,Jason Bail,Arrah,East,Electronics,Headphones,7,12901,20,72245.6,52281.51,19964.09,Credit Card,Delivered
+11444,2026-05-18,Chasmum Yogi,Davanagere,North,Fashion,Shoes,7,7123,15,42381.85,27624.83,14757.02,Cash on Delivery,Delivered
+11445,2025-10-22,Qadim Kaul,Pali,North,Sports,Dumbbell Set,7,5511,15,32790.45,26819.89,5970.56,Net Banking,Delivered
+11446,2025-11-18,Ekaraj Hari,Udaipur,North,Fashion,T-Shirt,5,10125,20,40500.0,28210.38,12289.62,Net Banking,Delivered
+11447,2026-03-21,Ekaja Setty,Kota,Central,Home & Kitchen,Chair,4,6263,20,20041.6,11306.62,8734.98,Net Banking,Delivered
+11448,2025-07-10,Chakradhar Vyas,Rewa,South,Sports,Yoga Mat,1,4014,0,4014.0,2703.24,1310.76,Debit Card,Delivered
+11449,2026-01-26,Qushi Madan,South Dumdum,South,Fashion,Jacket,4,9857,20,31542.4,17481.11,14061.29,UPI,Cancelled
+11450,2026-01-16,Pranav Srinivasan,Rourkela,West,Electronics,Smartphone,6,3400,15,17340.0,13406.85,3933.15,UPI,Delivered
+11451,2025-11-14,Pratyush Mittal,Pune,South,Sports,Football,5,14949,15,63533.25,46614.78,16918.47,Debit Card,Delivered
+11452,2025-07-14,Lipika Rai,Jaipur,West,Electronics,Smartwatch,7,6678,10,42071.4,32710.99,9360.41,Debit Card,Delivered
+11453,2025-04-28,Gauri Dada,Udupi,North,Office Supplies,Notebook,8,2611,5,19843.6,11291.83,8551.77,Credit Card,Cancelled
+11454,2025-09-20,Viraj Dara,Agartala,West,Office Supplies,Notebook,3,9297,10,25101.9,14940.38,10161.52,Debit Card,Delivered
+11455,2025-07-26,Chaman Dugar,Panipat,North,Home & Kitchen,Lamp,5,2277,0,11385.0,7475.67,3909.33,Net Banking,Delivered
+11456,2025-08-23,Libni Balay,Bally,North,Fashion,Jeans,1,8183,15,6955.55,4030.9,2924.65,Cash on Delivery,Delivered
+11457,2025-05-27,Shivani Khare,Jamshedpur,West,Electronics,Smartphone,7,10581,10,66660.3,44548.37,22111.93,Net Banking,Delivered
+11458,2025-01-15,Ekansh Chahal,Vasai-Virar,South,Sports,Football,4,12376,10,44553.6,25030.86,19522.74,Debit Card,Cancelled
+11459,2025-02-27,Jyoti Sarkar,Kolkata,West,Home & Kitchen,Cookware Set,6,8069,5,45993.3,36492.09,9501.21,Cash on Delivery,Delivered
+11460,2025-12-10,Oni Batra,Sagar,West,Home & Kitchen,Lamp,2,4190,5,7961.0,5726.73,2234.27,UPI,Cancelled
+11461,2025-11-22,Saksham Gaba,Allahabad,North,Electronics,Smartphone,5,9623,5,45709.25,26909.41,18799.84,UPI,Delivered
+11462,2025-11-26,Pushti Anand,North Dumdum,East,Office Supplies,Office Chair,1,10634,5,10102.3,7531.28,2571.02,UPI,Delivered
+11463,2026-02-01,Yatan Gill,Bhiwani,Central,Electronics,Smartphone,1,6745,0,6745.0,4734.53,2010.47,UPI,Cancelled
+11464,2026-01-31,Suhani Kalla,Chittoor,East,Electronics,Tablet,2,824,15,1400.8,1124.91,275.89,Net Banking,Delivered
+11465,2025-06-06,Omisha Soni,Kolkata,West,Fashion,Jacket,5,6154,15,26154.5,17768.45,8386.05,Net Banking,Cancelled
+11466,2026-02-02,Kala Tailor,Ajmer,East,Fashion,Jeans,5,10938,5,51955.5,42085.03,9870.47,Credit Card,Delivered
+11467,2025-08-21,Vaishnavi Bora,Bharatpur,West,Electronics,Smartwatch,5,2859,0,14295.0,9637.43,4657.57,Credit Card,Delivered
+11468,2026-04-09,Patrick Yadav,Bhiwandi,West,Home & Kitchen,Cookware Set,7,7399,15,44024.05,29687.93,14336.12,Cash on Delivery,Delivered
+11469,2025-08-11,Aahana Chadha,Raebareli,South,Home & Kitchen,Water Bottle,7,2680,20,15008.0,9088.8,5919.2,Net Banking,Delivered
+11470,2025-11-11,Sanaya Goswami,Vijayawada,South,Sports,Yoga Mat,8,9481,15,64470.8,41983.42,22487.38,Cash on Delivery,Delivered
+11471,2025-07-24,Lohit Konda,Ichalkaranji,South,Electronics,Tablet,8,5420,20,34688.0,22938.2,11749.8,Debit Card,Delivered
+11472,2025-07-31,Nimrat Mani,Dhule,West,Fashion,Jacket,7,3454,15,20551.3,11435.47,9115.83,Net Banking,Delivered
+11473,2025-07-22,Udarsh Desai,Anantapur,South,Home & Kitchen,Lamp,3,11006,15,28065.3,19793.58,8271.72,Cash on Delivery,Delivered
+11474,2025-02-06,Wridesh Parikh,Medininagar,North,Fashion,Jeans,8,5680,20,36352.0,29151.23,7200.77,UPI,Delivered
+11475,2026-01-01,Gabriel Kar,Kolhapur,South,Electronics,Laptop,6,14469,0,86814.0,55091.24,31722.76,Credit Card,Returned
+11476,2026-04-03,Hamsini Taneja,Indore,West,Home & Kitchen,Mixer,6,10711,10,57839.4,40923.17,16916.23,Debit Card,Delivered
+11477,2025-06-05,Raghav Shankar,Madanapalle,South,Home & Kitchen,Water Bottle,2,13645,20,21832.0,12949.64,8882.36,Cash on Delivery,Delivered
+11478,2025-10-15,Shivani Thakur,Jhansi,South,Sports,Dumbbell Set,3,9702,20,23284.8,16759.1,6525.7,UPI,Delivered
+11479,2026-01-26,Faras Sathe,Amroha,West,Fashion,Jacket,2,12880,0,25760.0,15111.12,10648.88,Cash on Delivery,Delivered
+11480,2026-04-04,Prisha Das,Gopalpur,North,Electronics,Tablet,6,7724,20,37075.2,26116.36,10958.84,Cash on Delivery,Returned
+11481,2025-05-19,Vivaan Sandal,Tezpur,Central,Sports,Yoga Mat,6,1892,10,10216.8,5809.28,4407.52,Debit Card,Delivered
+11482,2025-03-27,Niharika Deep,Saharanpur,East,Fashion,T-Shirt,4,10891,10,39207.6,24659.01,14548.59,Net Banking,Returned
+11483,2025-07-16,Ayush Acharya,Pallavaram,Central,Office Supplies,Notebook,7,3269,10,20594.7,16060.54,4534.16,Debit Card,Returned
+11484,2025-11-10,Kashish Hayre,Bardhaman,East,Electronics,Smartwatch,6,3234,0,19404.0,14074.49,5329.51,Cash on Delivery,Returned
+11485,2025-12-07,Qadim Kumar,Sikar,Central,Home & Kitchen,Mixer,5,12787,15,54344.75,39565.2,14779.55,UPI,Delivered
+11486,2026-04-27,Amaira Bhardwaj,Yamunanagar,West,Sports,Cricket Bat,1,5459,15,4640.15,2802.2,1837.95,Cash on Delivery,Delivered
+11487,2026-03-11,Jagdish Pall,Ambarnath,West,Home & Kitchen,Chair,6,6509,20,31243.2,24384.67,6858.53,Debit Card,Delivered
+11488,2026-04-06,Ekapad Kota,Hyderabad,North,Home & Kitchen,Water Bottle,4,8508,10,30628.8,19051.16,11577.64,Debit Card,Cancelled
+11489,2025-07-01,Krisha Karpe,Mirzapur,East,Electronics,Laptop,3,13709,0,41127.0,25317.76,15809.24,UPI,Delivered
+11490,2025-12-16,Baghyawati Kala,Dhule,Central,Fashion,T-Shirt,2,658,0,1316.0,985.49,330.51,UPI,Delivered
+11491,2025-05-23,Ishani Ravel,Coimbatore,South,Office Supplies,Pen Set,2,10536,0,21072.0,11909.16,9162.84,UPI,Delivered
+11492,2025-03-23,Brinda Srivastava,Cuttack,West,Electronics,Laptop,7,13469,5,89568.85,54346.72,35222.13,Debit Card,Delivered
+11493,2025-07-10,Guneet Doshi,Durg,West,Fashion,Jacket,4,12103,15,41150.2,29359.58,11790.62,Debit Card,Delivered
+11494,2025-06-30,Agastya Singh,Kalyan-Dombivli,South,Sports,Cricket Bat,8,3529,20,22585.6,12460.58,10125.02,Debit Card,Delivered
+11495,2025-03-19,Elijah Ramachandran,Shimla,South,Sports,Sports Shoes,4,11968,0,47872.0,35414.48,12457.52,Credit Card,Delivered
+11496,2026-02-27,Rushil Kulkarni,Ambarnath,Central,Fashion,Jeans,7,10908,20,61084.8,38490.4,22594.4,Debit Card,Delivered
+11497,2025-09-15,Pratyush Prabhu,Hapur,East,Home & Kitchen,Water Bottle,4,9192,0,36768.0,26723.25,10044.75,Credit Card,Delivered
+11498,2026-03-17,Ekansh Hora,Raiganj,North,Electronics,Smartwatch,6,12508,0,75048.0,53836.3,21211.7,Cash on Delivery,Delivered
+11499,2025-03-09,Kashvi Ganguly,Akola,Central,Electronics,Headphones,6,11937,20,57297.6,42005.6,15292.0,Debit Card,Delivered
+11500,2025-11-04,Lucky Kamdar,Ramagundam,West,Home & Kitchen,Chair,6,12660,15,64566.0,41969.17,22596.83,Debit Card,Delivered

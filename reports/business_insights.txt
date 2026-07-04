@@ -1,0 +1,8 @@
+Business Insights Report
+========================================
+
+- Top revenue category is Electronics with revenue of ₹8,916,222.30.
+- Top revenue region is Central with revenue of ₹9,304,581.00.
+- Best-performing product is Water Bottle with revenue of ₹2,114,840.20.
+- Highest revenue payment method is Cash on Delivery with revenue of ₹9,161,713.90.
+- Overall profit margin is 31.85%.

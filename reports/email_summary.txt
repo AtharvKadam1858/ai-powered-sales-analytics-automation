@@ -1,0 +1,17 @@
+
+Hello Team,
+
+The automated sales analytics workflow has been completed successfully.
+
+Key Summary:
+- Total Revenue: ₹41,186,997.20
+- Total Profit: ₹13,118,522.04
+- Profit Margin: 31.85%
+- Top Category: Electronics
+- Top Region: Central
+- Best Product: Water Bottle
+
+The cleaned dataset, Excel report, PDF report, charts, and business insights have been generated automatically.
+
+Regards,
+Analytics Automation System
